@@ -15049,12 +15049,12 @@
     "injPlayersHome": [],
     "injSkippedAway": [],
     "injSkippedHome": [],
-    "actualGoalsAway": null,
-    "actualGoalsHome": null,
-    "actualWinner": null,
-    "hit": null,
-    "mae": null,
-    "saved": false
+    "actualGoalsAway": 2,
+    "actualGoalsHome": 1,
+    "actualWinner": "TBL",
+    "hit": false,
+    "mae": 1.4000000000000001,
+    "saved": true
   },
   {
     "gameId": 2026020417,
@@ -15088,12 +15088,12 @@
         "gamesMissed": 25
       }
     ],
-    "actualGoalsAway": null,
-    "actualGoalsHome": null,
-    "actualWinner": null,
-    "hit": null,
-    "mae": null,
-    "saved": false
+    "actualGoalsAway": 3,
+    "actualGoalsHome": 2,
+    "actualWinner": "NSH",
+    "hit": true,
+    "mae": 0.25,
+    "saved": true
   },
   {
     "gameId": 2026020418,
@@ -15127,12 +15127,12 @@
       }
     ],
     "injSkippedHome": [],
-    "actualGoalsAway": null,
-    "actualGoalsHome": null,
-    "actualWinner": null,
-    "hit": null,
-    "mae": null,
-    "saved": false
+    "actualGoalsAway": 1,
+    "actualGoalsHome": 2,
+    "actualWinner": "NJD",
+    "hit": true,
+    "mae": 2.2,
+    "saved": true
   },
   {
     "gameId": 2026020419,
@@ -15179,12 +15179,12 @@
       }
     ],
     "injSkippedHome": [],
-    "actualGoalsAway": null,
-    "actualGoalsHome": null,
-    "actualWinner": null,
-    "hit": null,
-    "mae": null,
-    "saved": false
+    "actualGoalsAway": 0,
+    "actualGoalsHome": 1,
+    "actualWinner": "NYR",
+    "hit": true,
+    "mae": 2.0999999999999996,
+    "saved": true
   },
   {
     "gameId": 2026020420,
@@ -15225,12 +15225,12 @@
         "gamesMissed": 18
       }
     ],
-    "actualGoalsAway": null,
-    "actualGoalsHome": null,
-    "actualWinner": null,
-    "hit": null,
-    "mae": null,
-    "saved": false
+    "actualGoalsAway": 2,
+    "actualGoalsHome": 3,
+    "actualWinner": "PIT",
+    "hit": false,
+    "mae": 0.55,
+    "saved": true
   },
   {
     "gameId": 2026020421,
@@ -15271,12 +15271,12 @@
       }
     ],
     "injSkippedHome": [],
-    "actualGoalsAway": null,
-    "actualGoalsHome": null,
-    "actualWinner": null,
-    "hit": null,
-    "mae": null,
-    "saved": false
+    "actualGoalsAway": 2,
+    "actualGoalsHome": 3,
+    "actualWinner": "CAR",
+    "hit": true,
+    "mae": 0.5,
+    "saved": true
   },
   {
     "gameId": 2026020422,
@@ -15317,12 +15317,12 @@
       }
     ],
     "injSkippedHome": [],
-    "actualGoalsAway": null,
-    "actualGoalsHome": null,
-    "actualWinner": null,
-    "hit": null,
-    "mae": null,
-    "saved": false
+    "actualGoalsAway": 4,
+    "actualGoalsHome": 1,
+    "actualWinner": "WSH",
+    "hit": false,
+    "mae": 1.8499999999999999,
+    "saved": true
   },
   {
     "gameId": 2026020423,
@@ -15363,12 +15363,12 @@
       }
     ],
     "injSkippedHome": [],
-    "actualGoalsAway": null,
-    "actualGoalsHome": null,
-    "actualWinner": null,
-    "hit": null,
-    "mae": null,
-    "saved": false
+    "actualGoalsAway": 2,
+    "actualGoalsHome": 1,
+    "actualWinner": "NYI",
+    "hit": true,
+    "mae": 1.45,
+    "saved": true
   },
   {
     "gameId": 2026020424,
@@ -15414,12 +15414,12 @@
       }
     ],
     "injSkippedHome": [],
-    "actualGoalsAway": null,
-    "actualGoalsHome": null,
-    "actualWinner": null,
-    "hit": null,
-    "mae": null,
-    "saved": false
+    "actualGoalsAway": 4,
+    "actualGoalsHome": 7,
+    "actualWinner": "DAL",
+    "hit": true,
+    "mae": 2.65,
+    "saved": true
   },
   {
     "gameId": 2026020425,
@@ -15472,12 +15472,12 @@
     ],
     "injSkippedAway": [],
     "injSkippedHome": [],
-    "actualGoalsAway": null,
-    "actualGoalsHome": null,
-    "actualWinner": null,
-    "hit": null,
-    "mae": null,
-    "saved": false
+    "actualGoalsAway": 3,
+    "actualGoalsHome": 6,
+    "actualWinner": "COL",
+    "hit": true,
+    "mae": 1.5499999999999998,
+    "saved": true
   },
   {
     "gameId": 2026020426,
@@ -15518,12 +15518,12 @@
         "gamesMissed": 7
       }
     ],
-    "actualGoalsAway": null,
-    "actualGoalsHome": null,
-    "actualWinner": null,
-    "hit": null,
-    "mae": null,
-    "saved": false
+    "actualGoalsAway": 4,
+    "actualGoalsHome": 5,
+    "actualWinner": "LAK",
+    "hit": true,
+    "mae": 1.2,
+    "saved": true
   },
   {
     "gameId": 2026020427,
@@ -15570,11 +15570,11 @@
         "gamesMissed": 12
       }
     ],
-    "actualGoalsAway": null,
-    "actualGoalsHome": null,
-    "actualWinner": null,
-    "hit": null,
-    "mae": null,
-    "saved": false
+    "actualGoalsAway": 3,
+    "actualGoalsHome": 2,
+    "actualWinner": "EDM",
+    "hit": true,
+    "mae": 0.3999999999999999,
+    "saved": true
   }
 ]
