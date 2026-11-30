@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "generatedAt": "2026-11-30T00:43:51.347Z",
+ "generatedAt": "2026-11-30T02:15:54.804Z",
  "settings": {
   "BLEND": {
    "MODEL_WEIGHT": 0.6,
@@ -80,8 +80,8 @@
    "sport": "NHL",
    "mode": "standard-lines",
    "warning": "Odds feed returned no NHL props yet — fell back to standard lines",
-   "objectsUsed": 1,
-   "generatedAt": "2026-11-30T00:43:51.345Z",
+   "objectsUsed": 0,
+   "generatedAt": "2026-11-30T02:15:54.803Z",
    "windows": [
     5,
     10,
