@@ -15576,5 +15576,448 @@
     "hit": true,
     "mae": 0.3999999999999999,
     "saved": true
+  },
+  {
+    "gameId": 2026020436,
+    "date": "2026-12-01",
+    "away": "CGY",
+    "home": "DET",
+    "predWinner": "DET",
+    "predGoalsAway": 2.7,
+    "predGoalsHome": 2.9,
+    "winPctAway": 47,
+    "winPctHome": 53,
+    "confidence": "LOW CONFIDENCE",
+    "confidenceCls": "conf-low",
+    "modelVer": "v8.2",
+    "gpAway": 28,
+    "gpHome": 26,
+    "injAway": false,
+    "injHome": false,
+    "auto": true,
+    "injuryMode": "auto",
+    "awayB2B": false,
+    "homeB2B": false,
+    "injPlayersAway": [],
+    "injPlayersHome": [],
+    "injSkippedAway": [
+      {
+        "name": "Jonathan Huberdeau",
+        "role": "F2",
+        "status": "Injured Reserve",
+        "gamesMissed": 28
+      },
+      {
+        "name": "Kevin Bahl",
+        "role": "D1",
+        "status": "Injured Reserve",
+        "gamesMissed": 12
+      }
+    ],
+    "injSkippedHome": [
+      {
+        "name": "William Wallinder",
+        "role": "D4",
+        "status": "Out",
+        "gamesMissed": 10
+      }
+    ],
+    "actualGoalsAway": null,
+    "actualGoalsHome": null,
+    "actualWinner": null,
+    "hit": null,
+    "mae": null,
+    "saved": false
+  },
+  {
+    "gameId": 2026020438,
+    "date": "2026-12-01",
+    "away": "FLA",
+    "home": "NYI",
+    "predWinner": "NYI",
+    "predGoalsAway": 2.7,
+    "predGoalsHome": 2.8,
+    "winPctAway": 48,
+    "winPctHome": 52,
+    "confidence": "LOW CONFIDENCE",
+    "confidenceCls": "conf-low",
+    "modelVer": "v8.2",
+    "gpAway": 27,
+    "gpHome": 26,
+    "injAway": false,
+    "injHome": true,
+    "auto": true,
+    "injuryMode": "auto",
+    "awayB2B": false,
+    "homeB2B": false,
+    "injPlayersAway": [],
+    "injPlayersHome": [
+      {
+        "name": "Kyle Palmieri",
+        "role": "F4",
+        "status": "Injured Reserve",
+        "gamesMissed": 3
+      }
+    ],
+    "injSkippedAway": [],
+    "injSkippedHome": [
+      {
+        "name": "Ryan Pulock",
+        "role": "D3",
+        "status": "Out",
+        "gamesMissed": 9
+      }
+    ],
+    "actualGoalsAway": null,
+    "actualGoalsHome": null,
+    "actualWinner": null,
+    "hit": null,
+    "mae": null,
+    "saved": false
+  },
+  {
+    "gameId": 2026020439,
+    "date": "2026-12-01",
+    "away": "VAN",
+    "home": "WSH",
+    "predWinner": "WSH",
+    "predGoalsAway": 2.9,
+    "predGoalsHome": 4.3,
+    "winPctAway": 30,
+    "winPctHome": 70,
+    "confidence": "HIGH CONFIDENCE",
+    "confidenceCls": "conf-high",
+    "modelVer": "v8.2",
+    "gpAway": 29,
+    "gpHome": 24,
+    "injAway": true,
+    "injHome": true,
+    "auto": true,
+    "injuryMode": "auto",
+    "awayB2B": false,
+    "homeB2B": false,
+    "injPlayersAway": [
+      {
+        "name": "Elias Pettersson",
+        "role": "F1",
+        "status": "Injured Reserve",
+        "gamesMissed": 5
+      }
+    ],
+    "injPlayersHome": [
+      {
+        "name": "Jakob Chychrun",
+        "role": "D1",
+        "status": "Injured Reserve",
+        "gamesMissed": 0
+      }
+    ],
+    "injSkippedAway": [
+      {
+        "name": "Filip Chytil",
+        "role": "F4",
+        "status": "Injured Reserve",
+        "gamesMissed": 14
+      }
+    ],
+    "injSkippedHome": [
+      {
+        "name": "Rasmus Sandin",
+        "role": "D4",
+        "status": "Injured Reserve",
+        "gamesMissed": 24
+      }
+    ],
+    "actualGoalsAway": null,
+    "actualGoalsHome": null,
+    "actualWinner": null,
+    "hit": null,
+    "mae": null,
+    "saved": false
+  },
+  {
+    "gameId": 2026020437,
+    "date": "2026-12-01",
+    "away": "SJS",
+    "home": "NJD",
+    "predWinner": "NJD",
+    "predGoalsAway": 2.8,
+    "predGoalsHome": 4.3,
+    "winPctAway": 30,
+    "winPctHome": 70,
+    "confidence": "HIGH CONFIDENCE",
+    "confidenceCls": "conf-high",
+    "modelVer": "v8.2",
+    "gpAway": 29,
+    "gpHome": 27,
+    "injAway": false,
+    "injHome": false,
+    "auto": true,
+    "injuryMode": "auto",
+    "awayB2B": false,
+    "homeB2B": false,
+    "injPlayersAway": [],
+    "injPlayersHome": [],
+    "injSkippedAway": [
+      {
+        "name": "Kiefer Sherwood",
+        "role": "F6",
+        "status": "Injured Reserve",
+        "gamesMissed": 6
+      }
+    ],
+    "injSkippedHome": [],
+    "actualGoalsAway": null,
+    "actualGoalsHome": null,
+    "actualWinner": null,
+    "hit": null,
+    "mae": null,
+    "saved": false
+  },
+  {
+    "gameId": 2026020440,
+    "date": "2026-12-01",
+    "away": "COL",
+    "home": "BOS",
+    "predWinner": "COL",
+    "predGoalsAway": 3.6,
+    "predGoalsHome": 2.8,
+    "winPctAway": 61,
+    "winPctHome": 39,
+    "confidence": "MEDIUM CONFIDENCE",
+    "confidenceCls": "conf-med",
+    "modelVer": "v8.2",
+    "gpAway": 26,
+    "gpHome": 26,
+    "injAway": false,
+    "injHome": true,
+    "auto": true,
+    "injuryMode": "auto",
+    "awayB2B": false,
+    "homeB2B": false,
+    "injPlayersAway": [],
+    "injPlayersHome": [
+      {
+        "name": "Elias Lindholm",
+        "role": "F3",
+        "status": "Injured Reserve",
+        "gamesMissed": 0
+      },
+      {
+        "name": "David Pastrnak",
+        "role": "F1",
+        "status": "Injured Reserve",
+        "gamesMissed": 1
+      }
+    ],
+    "injSkippedAway": [
+      {
+        "name": "Nathan MacKinnon",
+        "role": "F1",
+        "status": "Injured Reserve",
+        "gamesMissed": 6
+      }
+    ],
+    "injSkippedHome": [],
+    "actualGoalsAway": null,
+    "actualGoalsHome": null,
+    "actualWinner": null,
+    "hit": null,
+    "mae": null,
+    "saved": false
+  },
+  {
+    "gameId": 2026020441,
+    "date": "2026-12-01",
+    "away": "BUF",
+    "home": "EDM",
+    "predWinner": "EDM",
+    "predGoalsAway": 2.9,
+    "predGoalsHome": 3.9,
+    "winPctAway": 35,
+    "winPctHome": 65,
+    "confidence": "MEDIUM CONFIDENCE",
+    "confidenceCls": "conf-med",
+    "modelVer": "v8.2",
+    "gpAway": 26,
+    "gpHome": 29,
+    "injAway": true,
+    "injHome": false,
+    "auto": true,
+    "injuryMode": "auto",
+    "awayB2B": false,
+    "homeB2B": false,
+    "injPlayersAway": [
+      {
+        "name": "Zach Benson",
+        "role": "F2",
+        "status": "Out",
+        "gamesMissed": 1
+      },
+      {
+        "name": "Noah Ostlund",
+        "role": "F3",
+        "status": "Injured Reserve",
+        "gamesMissed": 1
+      }
+    ],
+    "injPlayersHome": [],
+    "injSkippedAway": [],
+    "injSkippedHome": [
+      {
+        "name": "Zach Hyman",
+        "role": "F4",
+        "status": "Out",
+        "gamesMissed": 15
+      }
+    ],
+    "actualGoalsAway": null,
+    "actualGoalsHome": null,
+    "actualWinner": null,
+    "hit": null,
+    "mae": null,
+    "saved": false
+  },
+  {
+    "gameId": 2026020442,
+    "date": "2026-12-01",
+    "away": "DAL",
+    "home": "SEA",
+    "predWinner": "DAL",
+    "predGoalsAway": 3.2,
+    "predGoalsHome": 2.3,
+    "winPctAway": 64,
+    "winPctHome": 36,
+    "confidence": "MEDIUM CONFIDENCE",
+    "confidenceCls": "conf-med",
+    "modelVer": "v8.2",
+    "gpAway": 26,
+    "gpHome": 24,
+    "injAway": false,
+    "injHome": true,
+    "auto": true,
+    "injuryMode": "auto",
+    "awayB2B": false,
+    "homeB2B": false,
+    "injPlayersAway": [],
+    "injPlayersHome": [
+      {
+        "name": "Bobby McMann",
+        "role": "F4",
+        "status": "Injured Reserve",
+        "gamesMissed": 0
+      },
+      {
+        "name": "Philipp Grubauer",
+        "role": "starting G",
+        "status": "Injured Reserve"
+      }
+    ],
+    "injSkippedAway": [
+      {
+        "name": "Matt Duchene",
+        "role": "F5",
+        "status": "Injured Reserve",
+        "gamesMissed": 26
+      }
+    ],
+    "injSkippedHome": [],
+    "actualGoalsAway": null,
+    "actualGoalsHome": null,
+    "actualWinner": null,
+    "hit": null,
+    "mae": null,
+    "saved": false
+  },
+  {
+    "gameId": 2026020443,
+    "date": "2026-12-01",
+    "away": "MIN",
+    "home": "ANA",
+    "predWinner": "MIN",
+    "predGoalsAway": 4.3,
+    "predGoalsHome": 2.6,
+    "winPctAway": 74,
+    "winPctHome": 26,
+    "confidence": "HIGH CONFIDENCE",
+    "confidenceCls": "conf-high",
+    "modelVer": "v8.2",
+    "gpAway": 29,
+    "gpHome": 28,
+    "injAway": true,
+    "injHome": true,
+    "auto": true,
+    "injuryMode": "auto",
+    "awayB2B": false,
+    "homeB2B": false,
+    "injPlayersAway": [
+      {
+        "name": "Danila Yurov",
+        "role": "F6",
+        "status": "Out",
+        "gamesMissed": 1
+      },
+      {
+        "name": "Quinn Hughes",
+        "role": "D1",
+        "status": "Injured Reserve",
+        "gamesMissed": 5
+      }
+    ],
+    "injPlayersHome": [
+      {
+        "name": "Leo Carlsson",
+        "role": "F2",
+        "status": "Injured Reserve",
+        "gamesMissed": 4
+      }
+    ],
+    "injSkippedAway": [],
+    "injSkippedHome": [],
+    "actualGoalsAway": null,
+    "actualGoalsHome": null,
+    "actualWinner": null,
+    "hit": null,
+    "mae": null,
+    "saved": false
+  },
+  {
+    "gameId": 2026020444,
+    "date": "2026-12-01",
+    "away": "VGK",
+    "home": "LAK",
+    "predWinner": "VGK",
+    "predGoalsAway": 3.7,
+    "predGoalsHome": 3,
+    "winPctAway": 60,
+    "winPctHome": 40,
+    "confidence": "LOW CONFIDENCE",
+    "confidenceCls": "conf-low",
+    "modelVer": "v8.2",
+    "gpAway": 28,
+    "gpHome": 24,
+    "injAway": false,
+    "injHome": false,
+    "auto": true,
+    "injuryMode": "auto",
+    "awayB2B": false,
+    "homeB2B": false,
+    "injPlayersAway": [],
+    "injPlayersHome": [],
+    "injSkippedAway": [],
+    "injSkippedHome": [
+      {
+        "name": "Erik Gustafsson",
+        "role": "D4",
+        "status": "Injured Reserve",
+        "gamesMissed": 8
+      }
+    ],
+    "actualGoalsAway": null,
+    "actualGoalsHome": null,
+    "actualWinner": null,
+    "hit": null,
+    "mae": null,
+    "saved": false
   }
 ]
