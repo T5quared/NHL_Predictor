@@ -5539,8 +5539,8 @@
   "edge": 0.1458,
   "consistent": true,
   "loggedAt": "2026-12-03T17:22:38.146Z",
-  "actual": null,
-  "result": null
+  "actual": 4,
+  "result": "miss"
  },
  {
   "date": "2026-12-03",
@@ -5566,8 +5566,8 @@
   "edge": 0.1237,
   "consistent": true,
   "loggedAt": "2026-12-03T17:22:38.146Z",
-  "actual": null,
-  "result": null
+  "actual": 1,
+  "result": "miss"
  },
  {
   "date": "2026-12-03",
@@ -5593,8 +5593,8 @@
   "edge": 0.1148,
   "consistent": true,
   "loggedAt": "2026-12-03T17:22:38.146Z",
-  "actual": null,
-  "result": null
+  "actual": 2,
+  "result": "miss"
  },
  {
   "date": "2026-12-03",
@@ -5620,8 +5620,8 @@
   "edge": 0.1027,
   "consistent": true,
   "loggedAt": "2026-12-03T17:22:38.146Z",
-  "actual": null,
-  "result": null
+  "actual": 3,
+  "result": "hit"
  },
  {
   "date": "2026-12-03",
@@ -5647,8 +5647,8 @@
   "edge": 0.1001,
   "consistent": true,
   "loggedAt": "2026-12-03T17:22:38.146Z",
-  "actual": null,
-  "result": null
+  "actual": 0,
+  "result": "miss"
  },
  {
   "date": "2026-12-03",
@@ -5674,8 +5674,8 @@
   "edge": 0.0967,
   "consistent": true,
   "loggedAt": "2026-12-03T17:22:38.146Z",
-  "actual": null,
-  "result": null
+  "actual": 1,
+  "result": "miss"
  },
  {
   "date": "2026-12-03",
@@ -5701,8 +5701,8 @@
   "edge": 0.0955,
   "consistent": true,
   "loggedAt": "2026-12-03T17:22:38.146Z",
-  "actual": null,
-  "result": null
+  "actual": 0,
+  "result": "hit"
  },
  {
   "date": "2026-12-03",
@@ -5728,8 +5728,8 @@
   "edge": 0.0938,
   "consistent": true,
   "loggedAt": "2026-12-03T17:22:38.146Z",
-  "actual": null,
-  "result": null
+  "actual": 4,
+  "result": "hit"
  },
  {
   "date": "2026-12-03",
@@ -5755,8 +5755,8 @@
   "edge": 0.0909,
   "consistent": true,
   "loggedAt": "2026-12-03T17:22:38.146Z",
-  "actual": null,
-  "result": null
+  "actual": 4,
+  "result": "hit"
  },
  {
   "date": "2026-12-03",
@@ -5782,8 +5782,8 @@
   "edge": 0.0798,
   "consistent": true,
   "loggedAt": "2026-12-03T17:22:38.146Z",
-  "actual": null,
-  "result": null
+  "actual": 0,
+  "result": "hit"
  },
  {
   "date": "2026-12-03",
@@ -5809,8 +5809,8 @@
   "edge": 0.0795,
   "consistent": true,
   "loggedAt": "2026-12-03T17:22:38.146Z",
-  "actual": null,
-  "result": null
+  "actual": 4,
+  "result": "miss"
  },
  {
   "date": "2026-12-03",
@@ -5836,8 +5836,8 @@
   "edge": 0.0758,
   "consistent": false,
   "loggedAt": "2026-12-03T17:22:38.146Z",
-  "actual": null,
-  "result": null
+  "actual": 1,
+  "result": "miss"
  },
  {
   "date": "2026-12-03",
@@ -5863,8 +5863,8 @@
   "edge": 0.0736,
   "consistent": true,
   "loggedAt": "2026-12-03T17:22:38.146Z",
-  "actual": null,
-  "result": null
+  "actual": 2,
+  "result": "hit"
  },
  {
   "date": "2026-12-03",
@@ -5890,8 +5890,8 @@
   "edge": 0.0713,
   "consistent": true,
   "loggedAt": "2026-12-03T17:22:38.146Z",
-  "actual": null,
-  "result": null
+  "actual": 4,
+  "result": "miss"
  },
  {
   "date": "2026-12-03",
@@ -5917,8 +5917,8 @@
   "edge": 0.0708,
   "consistent": true,
   "loggedAt": "2026-12-03T17:22:38.146Z",
-  "actual": null,
-  "result": null
+  "actual": 0,
+  "result": "hit"
  },
  {
   "date": "2026-12-03",
@@ -5944,8 +5944,8 @@
   "edge": 0.0687,
   "consistent": false,
   "loggedAt": "2026-12-03T17:22:38.146Z",
-  "actual": null,
-  "result": null
+  "actual": 3,
+  "result": "hit"
  },
  {
   "date": "2026-12-03",
@@ -5971,8 +5971,8 @@
   "edge": 0.0664,
   "consistent": true,
   "loggedAt": "2026-12-03T17:22:38.146Z",
-  "actual": null,
-  "result": null
+  "actual": 0,
+  "result": "hit"
  },
  {
   "date": "2026-12-03",
@@ -5998,8 +5998,8 @@
   "edge": 0.0304,
   "consistent": true,
   "loggedAt": "2026-12-03T17:22:38.146Z",
-  "actual": null,
-  "result": null
+  "actual": 1,
+  "result": "miss"
  },
  {
   "date": "2026-12-03",
@@ -6027,8 +6027,8 @@
   "confidence": "HIGH CONFIDENCE",
   "consistent": false,
   "loggedAt": "2026-12-03T17:22:38.146Z",
-  "actual": null,
-  "result": null
+  "actual": "4-0",
+  "result": "hit"
  },
  {
   "date": "2026-12-03",
@@ -6056,8 +6056,8 @@
   "confidence": "MEDIUM CONFIDENCE",
   "consistent": false,
   "loggedAt": "2026-12-03T17:22:38.146Z",
-  "actual": null,
-  "result": null
+  "actual": "5-3",
+  "result": "hit"
  },
  {
   "date": "2026-12-03",
@@ -6084,8 +6084,8 @@
   "gameId": 2026020451,
   "consistent": false,
   "loggedAt": "2026-12-03T17:22:38.146Z",
-  "actual": null,
-  "result": null
+  "actual": "3-10",
+  "result": "miss"
  },
  {
   "date": "2026-12-03",
@@ -6113,8 +6113,8 @@
   "confidence": "MEDIUM CONFIDENCE",
   "consistent": false,
   "loggedAt": "2026-12-03T17:22:38.146Z",
-  "actual": null,
-  "result": null
+  "actual": "4-2",
+  "result": "hit"
  },
  {
   "date": "2026-12-03",
@@ -6141,8 +6141,8 @@
   "gameId": 2026020455,
   "consistent": false,
   "loggedAt": "2026-12-03T17:22:38.146Z",
-  "actual": null,
-  "result": null
+  "actual": "0-4",
+  "result": "miss"
  },
  {
   "date": "2026-12-03",
@@ -6169,8 +6169,8 @@
   "gameId": 2026020454,
   "consistent": false,
   "loggedAt": "2026-12-03T17:22:38.146Z",
-  "actual": null,
-  "result": null
+  "actual": "0-6",
+  "result": "miss"
  },
  {
   "date": "2026-12-03",
@@ -6198,8 +6198,8 @@
   "confidence": "MEDIUM CONFIDENCE",
   "consistent": false,
   "loggedAt": "2026-12-03T17:22:38.146Z",
-  "actual": null,
-  "result": null
+  "actual": "2-1",
+  "result": "hit"
  },
  {
   "date": "2026-12-03",
@@ -6227,8 +6227,8 @@
   "confidence": "LOW CONFIDENCE",
   "consistent": false,
   "loggedAt": "2026-12-03T17:22:38.146Z",
-  "actual": null,
-  "result": null
+  "actual": "3-2",
+  "result": "hit"
  },
  {
   "date": "2026-12-03",
@@ -6254,8 +6254,8 @@
   "edge": 0.0731,
   "consistent": true,
   "loggedAt": "2026-12-03T17:22:38.146Z",
-  "actual": null,
-  "result": null
+  "actual": 60,
+  "result": "miss"
  },
  {
   "date": "2026-12-03",
@@ -6281,8 +6281,8 @@
   "edge": 0.0657,
   "consistent": true,
   "loggedAt": "2026-12-03T17:22:38.146Z",
-  "actual": null,
-  "result": null
+  "actual": 29,
+  "result": "miss"
  },
  {
   "date": "2026-12-03",
@@ -6308,6 +6308,60 @@
   "edge": 0.0615,
   "consistent": true,
   "loggedAt": "2026-12-03T17:22:38.146Z",
+  "actual": 3,
+  "result": "hit"
+ },
+ {
+  "date": "2026-12-04",
+  "sport": "NHL",
+  "mode": "odds",
+  "eventId": "hMohdsSYedEnUNDre4G3",
+  "startsAt": "2026-12-05T03:00:00.000Z",
+  "season": null,
+  "week": null,
+  "playerId": 8474586,
+  "playerName": "Jordan Eberle",
+  "team": "SEA",
+  "opp": "ANA",
+  "market": "assists",
+  "stat": "assists",
+  "line": 0.5,
+  "side": "under",
+  "bookOdds": -222,
+  "implied": 0.6377,
+  "modelProb": 0.7512,
+  "hitShrunk": 0.7366,
+  "finalProb": 0.7454,
+  "edge": 0.1077,
+  "consistent": true,
+  "loggedAt": "2026-12-04T10:27:13.285Z",
+  "actual": null,
+  "result": null
+ },
+ {
+  "date": "2026-12-04",
+  "sport": "NHL",
+  "mode": "odds",
+  "eventId": "fr0jPAGlcCCGuTQFPqV4",
+  "startsAt": "2026-12-05T00:00:00.000Z",
+  "season": null,
+  "week": null,
+  "playerId": 8475170,
+  "playerName": "Brayden Schenn",
+  "team": "NYI",
+  "opp": "SJS",
+  "market": "assists",
+  "stat": "assists",
+  "line": 0.5,
+  "side": "under",
+  "bookOdds": -180,
+  "implied": 0.5918,
+  "modelProb": 0.6853,
+  "hitShrunk": 0.6322,
+  "finalProb": 0.6641,
+  "edge": 0.0723,
+  "consistent": true,
+  "loggedAt": "2026-12-04T10:27:13.285Z",
   "actual": null,
   "result": null
  }
