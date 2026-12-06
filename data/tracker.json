@@ -17003,12 +17003,12 @@
     "injPlayersHome": [],
     "injSkippedAway": [],
     "injSkippedHome": [],
-    "actualGoalsAway": null,
-    "actualGoalsHome": null,
-    "actualWinner": null,
-    "hit": null,
-    "mae": null,
-    "saved": false
+    "actualGoalsAway": 0,
+    "actualGoalsHome": 4,
+    "actualWinner": "OTT",
+    "hit": true,
+    "mae": 1.5999999999999999,
+    "saved": true
   },
   {
     "gameId": 2026020470,
@@ -17062,12 +17062,12 @@
         "gamesMissed": 28
       }
     ],
-    "actualGoalsAway": null,
-    "actualGoalsHome": null,
-    "actualWinner": null,
-    "hit": null,
-    "mae": null,
-    "saved": false
+    "actualGoalsAway": 4,
+    "actualGoalsHome": 3,
+    "actualWinner": "COL",
+    "hit": true,
+    "mae": 0.6000000000000001,
+    "saved": true
   },
   {
     "gameId": 2026020471,
@@ -17107,12 +17107,12 @@
     ],
     "injSkippedAway": [],
     "injSkippedHome": [],
-    "actualGoalsAway": null,
-    "actualGoalsHome": null,
-    "actualWinner": null,
-    "hit": null,
-    "mae": null,
-    "saved": false
+    "actualGoalsAway": 3,
+    "actualGoalsHome": 4,
+    "actualWinner": "CAR",
+    "hit": true,
+    "mae": 0.5,
+    "saved": true
   },
   {
     "gameId": 2026020472,
@@ -17153,12 +17153,12 @@
       }
     ],
     "injSkippedHome": [],
-    "actualGoalsAway": null,
-    "actualGoalsHome": null,
-    "actualWinner": null,
-    "hit": null,
-    "mae": null,
-    "saved": false
+    "actualGoalsAway": 2,
+    "actualGoalsHome": 3,
+    "actualWinner": "VGK",
+    "hit": true,
+    "mae": 0.9000000000000001,
+    "saved": true
   },
   {
     "gameId": 2026020473,
@@ -17192,12 +17192,12 @@
     ],
     "injSkippedAway": [],
     "injSkippedHome": [],
-    "actualGoalsAway": null,
-    "actualGoalsHome": null,
-    "actualWinner": null,
-    "hit": null,
-    "mae": null,
-    "saved": false
+    "actualGoalsAway": 1,
+    "actualGoalsHome": 2,
+    "actualWinner": "MIN",
+    "hit": true,
+    "mae": 1.75,
+    "saved": true
   },
   {
     "gameId": 2026020474,
@@ -17257,12 +17257,12 @@
         "gamesMissed": 10
       }
     ],
-    "actualGoalsAway": null,
-    "actualGoalsHome": null,
-    "actualWinner": null,
-    "hit": null,
-    "mae": null,
-    "saved": false
+    "actualGoalsAway": 1,
+    "actualGoalsHome": 4,
+    "actualWinner": "LAK",
+    "hit": true,
+    "mae": 1.2000000000000002,
+    "saved": true
   },
   {
     "gameId": 2026020475,
@@ -17314,6 +17314,213 @@
         "role": "F1",
         "status": "Injured Reserve",
         "gamesMissed": 7
+      }
+    ],
+    "actualGoalsAway": 5,
+    "actualGoalsHome": 2,
+    "actualWinner": "DAL",
+    "hit": true,
+    "mae": 0.5000000000000002,
+    "saved": true
+  },
+  {
+    "gameId": 2026020478,
+    "date": "2026-12-06",
+    "away": "OTT",
+    "home": "MTL",
+    "predWinner": "OTT",
+    "predGoalsAway": 2.8,
+    "predGoalsHome": 2,
+    "winPctAway": 65,
+    "winPctHome": 35,
+    "confidence": "MEDIUM CONFIDENCE",
+    "confidenceCls": "conf-med",
+    "modelVer": "v8.2",
+    "gpAway": 31,
+    "gpHome": 30,
+    "injAway": false,
+    "injHome": false,
+    "auto": true,
+    "injuryMode": "auto",
+    "awayB2B": true,
+    "homeB2B": true,
+    "injPlayersAway": [],
+    "injPlayersHome": [],
+    "injSkippedAway": [],
+    "injSkippedHome": [
+      {
+        "name": "Kaiden Guhle",
+        "role": "D4",
+        "status": "Out",
+        "gamesMissed": 8
+      },
+      {
+        "name": "Mike Matheson",
+        "role": "D2",
+        "status": "Injured Reserve",
+        "gamesMissed": 21
+      },
+      {
+        "name": "Chris Kreider",
+        "role": "F5",
+        "status": "Injured Reserve",
+        "gamesMissed": 30
+      }
+    ],
+    "actualGoalsAway": null,
+    "actualGoalsHome": null,
+    "actualWinner": null,
+    "hit": null,
+    "mae": null,
+    "saved": false
+  },
+  {
+    "gameId": 2026020479,
+    "date": "2026-12-06",
+    "away": "EDM",
+    "home": "CHI",
+    "predWinner": "EDM",
+    "predGoalsAway": 4,
+    "predGoalsHome": 2.8,
+    "winPctAway": 66,
+    "winPctHome": 34,
+    "confidence": "MEDIUM CONFIDENCE",
+    "confidenceCls": "conf-med",
+    "modelVer": "v8.2",
+    "gpAway": 31,
+    "gpHome": 30,
+    "injAway": false,
+    "injHome": false,
+    "auto": true,
+    "injuryMode": "auto",
+    "awayB2B": false,
+    "homeB2B": false,
+    "injPlayersAway": [],
+    "injPlayersHome": [],
+    "injSkippedAway": [
+      {
+        "name": "Zach Hyman",
+        "role": "F4",
+        "status": "Injured Reserve",
+        "gamesMissed": 17
+      }
+    ],
+    "injSkippedHome": [
+      {
+        "name": "Patrick Kane",
+        "role": "F4",
+        "status": "Injured Reserve",
+        "gamesMissed": 8
+      },
+      {
+        "name": "Connor Bedard",
+        "role": "F1",
+        "status": "Injured Reserve",
+        "gamesMissed": 15
+      },
+      {
+        "name": "Bowen Byram",
+        "role": "D1",
+        "status": "Injured Reserve",
+        "gamesMissed": 24
+      }
+    ],
+    "actualGoalsAway": null,
+    "actualGoalsHome": null,
+    "actualWinner": null,
+    "hit": null,
+    "mae": null,
+    "saved": false
+  },
+  {
+    "gameId": 2026020480,
+    "date": "2026-12-06",
+    "away": "WPG",
+    "home": "ANA",
+    "predWinner": "ANA",
+    "predGoalsAway": 3.8,
+    "predGoalsHome": 4.1,
+    "winPctAway": 45,
+    "winPctHome": 55,
+    "confidence": "LOW CONFIDENCE",
+    "confidenceCls": "conf-low",
+    "modelVer": "v8.2",
+    "gpAway": 31,
+    "gpHome": 30,
+    "injAway": false,
+    "injHome": false,
+    "auto": true,
+    "injuryMode": "auto",
+    "awayB2B": true,
+    "homeB2B": false,
+    "injPlayersAway": [],
+    "injPlayersHome": [],
+    "injSkippedAway": [
+      {
+        "name": "Dylan DeMelo",
+        "role": "D4",
+        "status": "Injured Reserve",
+        "gamesMissed": 11
+      }
+    ],
+    "injSkippedHome": [],
+    "actualGoalsAway": null,
+    "actualGoalsHome": null,
+    "actualWinner": null,
+    "hit": null,
+    "mae": null,
+    "saved": false
+  },
+  {
+    "gameId": 2026020481,
+    "date": "2026-12-06",
+    "away": "BUF",
+    "home": "SEA",
+    "predWinner": "BUF",
+    "predGoalsAway": 3.7,
+    "predGoalsHome": 3.1,
+    "winPctAway": 58,
+    "winPctHome": 42,
+    "confidence": "LOW CONFIDENCE",
+    "confidenceCls": "conf-low",
+    "modelVer": "v8.2",
+    "gpAway": 29,
+    "gpHome": 27,
+    "injAway": true,
+    "injHome": true,
+    "auto": true,
+    "injuryMode": "auto",
+    "awayB2B": false,
+    "homeB2B": false,
+    "injPlayersAway": [
+      {
+        "name": "Mattias Samuelsson",
+        "role": "D3",
+        "status": "Injured Reserve",
+        "gamesMissed": 1
+      },
+      {
+        "name": "Noah Ostlund",
+        "role": "F3",
+        "status": "Injured Reserve",
+        "gamesMissed": 4
+      }
+    ],
+    "injPlayersHome": [
+      {
+        "name": "Bobby McMann",
+        "role": "F4",
+        "status": "Injured Reserve",
+        "gamesMissed": 3
+      }
+    ],
+    "injSkippedAway": [],
+    "injSkippedHome": [
+      {
+        "name": "Jared McCann",
+        "role": "F5",
+        "status": "Injured Reserve",
+        "gamesMissed": 16
       }
     ],
     "actualGoalsAway": null,
