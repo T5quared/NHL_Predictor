@@ -6500,8 +6500,8 @@
   "edge": 0.1303,
   "consistent": true,
   "loggedAt": "2026-12-05T22:24:02.234Z",
-  "actual": null,
-  "result": null
+  "actual": 0,
+  "result": "hit"
  },
  {
   "date": "2026-12-05",
@@ -6527,8 +6527,8 @@
   "edge": 0.1129,
   "consistent": true,
   "loggedAt": "2026-12-05T22:24:02.234Z",
-  "actual": null,
-  "result": null
+  "actual": 1,
+  "result": "hit"
  },
  {
   "date": "2026-12-05",
@@ -6554,8 +6554,8 @@
   "edge": 0.1039,
   "consistent": true,
   "loggedAt": "2026-12-05T22:24:02.234Z",
-  "actual": null,
-  "result": null
+  "actual": 0,
+  "result": "hit"
  },
  {
   "date": "2026-12-05",
@@ -6581,8 +6581,8 @@
   "edge": 0.0938,
   "consistent": true,
   "loggedAt": "2026-12-05T22:24:02.234Z",
-  "actual": null,
-  "result": null
+  "actual": 0,
+  "result": "miss"
  },
  {
   "date": "2026-12-05",
@@ -6608,8 +6608,8 @@
   "edge": 0.0705,
   "consistent": true,
   "loggedAt": "2026-12-05T22:24:02.234Z",
-  "actual": null,
-  "result": null
+  "actual": 2,
+  "result": "hit"
  },
  {
   "date": "2026-12-05",
@@ -6635,8 +6635,8 @@
   "edge": 0.0699,
   "consistent": false,
   "loggedAt": "2026-12-05T22:24:02.234Z",
-  "actual": null,
-  "result": null
+  "actual": 1,
+  "result": "miss"
  },
  {
   "date": "2026-12-05",
@@ -6662,8 +6662,8 @@
   "edge": 0.0627,
   "consistent": true,
   "loggedAt": "2026-12-05T22:24:02.234Z",
-  "actual": null,
-  "result": null
+  "actual": 1,
+  "result": "miss"
  },
  {
   "date": "2026-12-05",
@@ -6689,8 +6689,8 @@
   "edge": 0.0571,
   "consistent": true,
   "loggedAt": "2026-12-05T22:24:02.234Z",
-  "actual": null,
-  "result": null
+  "actual": 1,
+  "result": "miss"
  },
  {
   "date": "2026-12-05",
@@ -6716,8 +6716,8 @@
   "edge": 0.0527,
   "consistent": false,
   "loggedAt": "2026-12-05T22:24:02.234Z",
-  "actual": null,
-  "result": null
+  "actual": 0,
+  "result": "hit"
  },
  {
   "date": "2026-12-05",
@@ -6743,8 +6743,8 @@
   "edge": 0.0485,
   "consistent": false,
   "loggedAt": "2026-12-05T22:24:02.234Z",
-  "actual": null,
-  "result": null
+  "actual": 1,
+  "result": "miss"
  },
  {
   "date": "2026-12-05",
@@ -6770,8 +6770,8 @@
   "edge": 0.0406,
   "consistent": true,
   "loggedAt": "2026-12-05T22:24:02.234Z",
-  "actual": null,
-  "result": null
+  "actual": 0,
+  "result": "miss"
  },
  {
   "date": "2026-12-05",
@@ -6797,8 +6797,8 @@
   "edge": 0.0339,
   "consistent": false,
   "loggedAt": "2026-12-05T22:24:02.234Z",
-  "actual": null,
-  "result": null
+  "actual": 3,
+  "result": "hit"
  },
  {
   "date": "2026-12-05",
@@ -6826,8 +6826,8 @@
   "confidence": "LOW CONFIDENCE",
   "consistent": false,
   "loggedAt": "2026-12-05T22:24:02.234Z",
-  "actual": null,
-  "result": null
+  "actual": "4-1",
+  "result": "hit"
  },
  {
   "date": "2026-12-05",
@@ -6855,8 +6855,8 @@
   "confidence": "HIGH CONFIDENCE",
   "consistent": false,
   "loggedAt": "2026-12-05T22:24:02.234Z",
-  "actual": null,
-  "result": null
+  "actual": "2-1",
+  "result": "hit"
  },
  {
   "date": "2026-12-05",
@@ -6884,8 +6884,8 @@
   "confidence": "MEDIUM CONFIDENCE",
   "consistent": false,
   "loggedAt": "2026-12-05T22:24:02.234Z",
-  "actual": null,
-  "result": null
+  "actual": "4-3",
+  "result": "hit"
  },
  {
   "date": "2026-12-05",
@@ -6912,8 +6912,8 @@
   "gameId": 2026020472,
   "consistent": false,
   "loggedAt": "2026-12-05T22:24:02.234Z",
-  "actual": null,
-  "result": null
+  "actual": "2-3",
+  "result": "miss"
  },
  {
   "date": "2026-12-06",
@@ -7749,6 +7749,141 @@
   "edge": 0.0537,
   "consistent": false,
   "loggedAt": "2026-12-06T20:22:48.656Z",
+  "actual": null,
+  "result": null
+ },
+ {
+  "date": "2026-12-06",
+  "sport": "NHL",
+  "mode": "odds",
+  "eventId": "v9kqQ1kT81gICAc05Mfu",
+  "startsAt": "2026-12-07T01:00:00.000Z",
+  "season": null,
+  "week": null,
+  "playerId": 8475798,
+  "playerName": "Mikael Granlund",
+  "team": "ANA",
+  "opp": "WPG",
+  "market": "assists",
+  "stat": "assists",
+  "line": 0.5,
+  "side": "over",
+  "bookOdds": -102,
+  "implied": 0.4808,
+  "modelProb": 0.5972,
+  "hitShrunk": 0.5856,
+  "finalProb": 0.5926,
+  "edge": 0.1118,
+  "consistent": true,
+  "loggedAt": "2026-12-06T22:25:09.376Z",
+  "actual": null,
+  "result": null
+ },
+ {
+  "date": "2026-12-06",
+  "sport": "NHL",
+  "mode": "odds",
+  "eventId": "v9kqQ1kT81gICAc05Mfu",
+  "startsAt": "2026-12-07T01:00:00.000Z",
+  "season": null,
+  "week": null,
+  "playerId": 8473986,
+  "playerName": "Alex Killorn",
+  "team": "ANA",
+  "opp": "WPG",
+  "market": "shots",
+  "stat": "shots",
+  "line": 1.5,
+  "side": "under",
+  "bookOdds": -115,
+  "implied": 0.5,
+  "modelProb": 0.5538,
+  "hitShrunk": 0.6282,
+  "finalProb": 0.5836,
+  "edge": 0.0836,
+  "consistent": true,
+  "loggedAt": "2026-12-06T22:25:09.376Z",
+  "actual": null,
+  "result": null
+ },
+ {
+  "date": "2026-12-06",
+  "sport": "NHL",
+  "mode": "odds",
+  "eventId": "MNRu4unfCgYaT3KLLCFq",
+  "startsAt": "2026-12-07T01:00:00.000Z",
+  "season": null,
+  "week": null,
+  "playerId": 8474586,
+  "playerName": "Jordan Eberle",
+  "team": "SEA",
+  "opp": "BUF",
+  "market": "assists",
+  "stat": "assists",
+  "line": 0.5,
+  "side": "under",
+  "bookOdds": -215,
+  "implied": 0.639,
+  "modelProb": 0.7278,
+  "hitShrunk": 0.6866,
+  "finalProb": 0.7113,
+  "edge": 0.0723,
+  "consistent": true,
+  "loggedAt": "2026-12-06T22:25:09.376Z",
+  "actual": null,
+  "result": null
+ },
+ {
+  "date": "2026-12-06",
+  "sport": "NHL",
+  "mode": "odds",
+  "eventId": "v9kqQ1kT81gICAc05Mfu",
+  "startsAt": "2026-12-07T01:00:00.000Z",
+  "season": null,
+  "week": null,
+  "playerId": 8476460,
+  "playerName": "Mark Scheifele",
+  "team": "WPG",
+  "opp": "ANA",
+  "market": "shots",
+  "stat": "shots",
+  "line": 1.5,
+  "side": "over",
+  "bookOdds": -169,
+  "implied": 0.591,
+  "modelProb": 0.5935,
+  "hitShrunk": 0.7535,
+  "finalProb": 0.6575,
+  "edge": 0.0665,
+  "consistent": true,
+  "loggedAt": "2026-12-06T22:25:09.376Z",
+  "actual": null,
+  "result": null
+ },
+ {
+  "date": "2026-12-06",
+  "sport": "NHL",
+  "mode": "odds",
+  "eventId": "v9kqQ1kT81gICAc05Mfu",
+  "startsAt": "2026-12-07T01:00:00.000Z",
+  "season": null,
+  "week": null,
+  "playerId": 8476460,
+  "playerName": "Mark Scheifele",
+  "team": "WPG",
+  "opp": "ANA",
+  "market": "assists",
+  "stat": "assists",
+  "line": 0.5,
+  "side": "over",
+  "bookOdds": -123,
+  "implied": 0.5169,
+  "modelProb": 0.5764,
+  "hitShrunk": 0.5155,
+  "finalProb": 0.552,
+  "edge": 0.0351,
+  "consistent": false,
+  "loggedAt": "2026-12-06T22:25:09.376Z",
   "actual": null,
   "result": null
  }
