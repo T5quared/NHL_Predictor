@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-08",
   "modelVer": "v8.2",
   "weights": {
     "BASE_GOALS": 3.35,
@@ -25,39 +25,39 @@
   },
   "games": [
     {
-      "gameId": 2026020478,
-      "away": "OTT",
+      "gameId": 2026020486,
+      "away": "VGK",
       "home": "MTL",
-      "pick": "OTT",
-      "winPctAway": 0.6484689875242159,
-      "winPctHome": 0.3515310124757841,
-      "lambdaAway": 2.806703285490197,
-      "lambdaHome": 1.954578338783308,
+      "pick": "VGK",
+      "winPctAway": 0.6370644406256727,
+      "winPctHome": 0.36293555937432737,
+      "lambdaAway": 3.329920145072408,
+      "lambdaHome": 2.4685433075579915,
       "confidence": "MEDIUM CONFIDENCE",
-      "awayB2B": true,
-      "homeB2B": true,
+      "awayB2B": false,
+      "homeB2B": false,
       "injAway": false,
       "injHome": false,
       "awayStats": {
-        "name": "Ottawa Senators",
-        "gfPG": 3.225806451612903,
-        "gaPG": 2.838709677419355,
-        "gf": 100,
-        "ga": 88,
+        "name": "Vegas Golden Knights",
+        "gfPG": 3.5161290322580645,
+        "gaPG": 2.935483870967742,
+        "gf": 109,
+        "ga": 91,
         "gp": 31,
         "ppPct": 0,
         "pkPct": 0,
         "pim": 8.5,
-        "recentGF": 3.2,
+        "recentGF": 3.8,
         "recentN": 10
       },
       "homeStats": {
         "name": "Montréal Canadiens",
-        "gfPG": 2.8333333333333335,
-        "gaPG": 3,
-        "gf": 85,
-        "ga": 90,
-        "gp": 30,
+        "gfPG": 2.774193548387097,
+        "gaPG": 2.967741935483871,
+        "gf": 86,
+        "ga": 92,
+        "gp": 31,
         "ppPct": 0,
         "pkPct": 0,
         "pim": 8.5,
@@ -65,11 +65,11 @@
         "recentN": 10
       },
       "awayGoalie": {
-        "name": "Linus Ullmark",
-        "savePct": 0.93071,
-        "rawSavePct": 0.93071,
+        "name": "Carter Hart",
+        "savePct": 0.88811,
+        "rawSavePct": 0.88811,
         "priorWt": 0,
-        "gs": 18
+        "gs": 17
       },
       "homeGoalie": {
         "name": "Jacob Fowler",
@@ -80,81 +80,191 @@
       }
     },
     {
-      "gameId": 2026020479,
-      "away": "EDM",
-      "home": "CHI",
-      "pick": "EDM",
-      "winPctAway": 0.6620010259528425,
-      "winPctHome": 0.3379989740471575,
-      "lambdaAway": 3.9538809666666666,
-      "lambdaHome": 2.846466338340875,
+      "gameId": 2026020487,
+      "away": "ANA",
+      "home": "OTT",
+      "pick": "OTT",
+      "winPctAway": 0.351076695838623,
+      "winPctHome": 0.648923304161377,
+      "lambdaAway": 3.1454558520843006,
+      "lambdaHome": 4.197615279977375,
       "confidence": "MEDIUM CONFIDENCE",
       "awayB2B": false,
       "homeB2B": false,
       "injAway": false,
       "injHome": false,
       "awayStats": {
-        "name": "Edmonton Oilers",
-        "gfPG": 3.7419354838709675,
-        "gaPG": 2.967741935483871,
-        "gf": 116,
-        "ga": 92,
+        "name": "Anaheim Ducks",
+        "gfPG": 3.806451612903226,
+        "gaPG": 3.774193548387097,
+        "gf": 118,
+        "ga": 117,
         "gp": 31,
         "ppPct": 0,
         "pkPct": 0,
         "pim": 8.5,
-        "recentGF": 3.4,
+        "recentGF": 3.9,
         "recentN": 10
       },
       "homeStats": {
-        "name": "Chicago Blackhawks",
-        "gfPG": 2.5,
-        "gaPG": 3.7,
-        "gf": 75,
-        "ga": 111,
+        "name": "Ottawa Senators",
+        "gfPG": 3.1875,
+        "gaPG": 2.78125,
+        "gf": 102,
+        "ga": 89,
+        "gp": 32,
+        "ppPct": 0,
+        "pkPct": 0,
+        "pim": 8.5,
+        "recentGF": 3.2,
+        "recentN": 10
+      },
+      "awayGoalie": {
+        "name": "Lukas Dostal",
+        "savePct": 0.85323,
+        "rawSavePct": 0.85323,
+        "priorWt": 0,
+        "gs": 16
+      },
+      "homeGoalie": {
+        "name": "Linus Ullmark",
+        "savePct": 0.93071,
+        "rawSavePct": 0.93071,
+        "priorWt": 0,
+        "gs": 18
+      }
+    },
+    {
+      "gameId": 2026020488,
+      "away": "BOS",
+      "home": "FLA",
+      "pick": "FLA",
+      "winPctAway": 0.4595509671899404,
+      "winPctHome": 0.5404490328100596,
+      "lambdaAway": 2.79557465224359,
+      "lambdaHome": 3.046576569252138,
+      "confidence": "LOW CONFIDENCE",
+      "awayB2B": false,
+      "homeB2B": false,
+      "injAway": true,
+      "injHome": false,
+      "awayStats": {
+        "name": "Boston Bruins",
+        "gfPG": 3.5357142857142856,
+        "gaPG": 2.857142857142857,
+        "gf": 99,
+        "ga": 80,
+        "gp": 28,
+        "ppPct": 0,
+        "pkPct": 0,
+        "pim": 8.5,
+        "recentGF": 3.1,
+        "recentN": 10
+      },
+      "homeStats": {
+        "name": "Florida Panthers",
+        "gfPG": 3.1666666666666665,
+        "gaPG": 2.8666666666666667,
+        "gf": 95,
+        "ga": 86,
         "gp": 30,
         "ppPct": 0,
         "pkPct": 0,
         "pim": 8.5,
-        "recentGF": 2.9,
+        "recentGF": 3,
         "recentN": 10
       },
       "awayGoalie": {
-        "name": "Devon Levi",
-        "savePct": 0.89934,
-        "rawSavePct": 0.89934,
+        "name": "Jeremy Swayman",
+        "savePct": 0.89911,
+        "rawSavePct": 0.89911,
         "priorWt": 0,
-        "gs": 17
+        "gs": 21
       },
       "homeGoalie": {
-        "name": "Spencer Knight",
-        "savePct": 0.89104,
-        "rawSavePct": 0.89104,
+        "name": "Jacob Markstrom",
+        "savePct": 0.9,
+        "rawSavePct": 0.9,
         "priorWt": 0,
-        "gs": 23
+        "gs": 17
       }
     },
     {
-      "gameId": 2026020480,
-      "away": "WPG",
-      "home": "ANA",
-      "pick": "ANA",
-      "winPctAway": 0.44881297086446037,
-      "winPctHome": 0.5511870291355396,
-      "lambdaAway": 3.7722136128959276,
-      "lambdaHome": 4.139987181674208,
-      "confidence": "LOW CONFIDENCE",
+      "gameId": 2026020490,
+      "away": "NYR",
+      "home": "CAR",
+      "pick": "CAR",
+      "winPctAway": 0.2513639182363504,
+      "winPctHome": 0.7486360817636496,
+      "lambdaAway": 2.1367751299843007,
+      "lambdaHome": 3.789297040663265,
+      "confidence": "HIGH CONFIDENCE",
       "awayB2B": true,
       "homeB2B": false,
       "injAway": false,
       "injHome": false,
       "awayStats": {
-        "name": "Winnipeg Jets",
-        "gfPG": 3.096774193548387,
-        "gaPG": 3.2580645161290325,
-        "gf": 96,
-        "ga": 101,
-        "gp": 31,
+        "name": "New York Rangers",
+        "gfPG": 2.9,
+        "gaPG": 3.033333333333333,
+        "gf": 87,
+        "ga": 91,
+        "gp": 30,
+        "ppPct": 0,
+        "pkPct": 0,
+        "pim": 8.5,
+        "recentGF": 2.8,
+        "recentN": 10
+      },
+      "homeStats": {
+        "name": "Carolina Hurricanes",
+        "gfPG": 4.0344827586206895,
+        "gaPG": 2.206896551724138,
+        "gf": 117,
+        "ga": 64,
+        "gp": 29,
+        "ppPct": 0,
+        "pkPct": 0,
+        "pim": 8.5,
+        "recentGF": 3.9,
+        "recentN": 10
+      },
+      "awayGoalie": {
+        "name": "Dylan Garand",
+        "savePct": 0.90249,
+        "rawSavePct": 0.90249,
+        "priorWt": 0,
+        "gs": 16
+      },
+      "homeGoalie": {
+        "name": "Pyotr Kochetkov",
+        "savePct": 0.90985,
+        "rawSavePct": 0.90985,
+        "priorWt": 0,
+        "gs": 17
+      }
+    },
+    {
+      "gameId": 2026020492,
+      "away": "PHI",
+      "home": "WPG",
+      "pick": "WPG",
+      "winPctAway": 0.43645109438638063,
+      "winPctHome": 0.5635489056136194,
+      "lambdaAway": 3.0888824724340016,
+      "lambdaHome": 3.5077508137872666,
+      "confidence": "LOW CONFIDENCE",
+      "awayB2B": false,
+      "homeB2B": false,
+      "injAway": false,
+      "injHome": false,
+      "awayStats": {
+        "name": "Philadelphia Flyers",
+        "gfPG": 2.53125,
+        "gaPG": 3.34375,
+        "gf": 81,
+        "ga": 107,
+        "gp": 32,
         "ppPct": 0,
         "pkPct": 0,
         "pim": 8.5,
@@ -162,11 +272,108 @@
         "recentN": 10
       },
       "homeStats": {
-        "name": "Anaheim Ducks",
-        "gfPG": 3.8,
-        "gaPG": 3.8,
-        "gf": 114,
-        "ga": 114,
+        "name": "Winnipeg Jets",
+        "gfPG": 3.09375,
+        "gaPG": 3.28125,
+        "gf": 99,
+        "ga": 105,
+        "gp": 32,
+        "ppPct": 0,
+        "pkPct": 0,
+        "pim": 8.5,
+        "recentGF": 3.2,
+        "recentN": 10
+      },
+      "awayGoalie": {
+        "name": "Joseph Woll",
+        "savePct": 0.88865,
+        "rawSavePct": 0.88865,
+        "priorWt": 0,
+        "gs": 17
+      },
+      "homeGoalie": {
+        "name": "Stuart Skinner",
+        "savePct": 0.88624,
+        "rawSavePct": 0.88624,
+        "priorWt": 0,
+        "gs": 22
+      }
+    },
+    {
+      "gameId": 2026020489,
+      "away": "CHI",
+      "home": "PIT",
+      "pick": "PIT",
+      "winPctAway": 0.42725292103523327,
+      "winPctHome": 0.5727470789647667,
+      "lambdaAway": 3.106423931794871,
+      "lambdaHome": 3.589960356842634,
+      "confidence": "LOW CONFIDENCE",
+      "awayB2B": false,
+      "homeB2B": false,
+      "injAway": false,
+      "injHome": false,
+      "awayStats": {
+        "name": "Chicago Blackhawks",
+        "gfPG": 2.4838709677419355,
+        "gaPG": 3.7096774193548385,
+        "gf": 77,
+        "ga": 115,
+        "gp": 31,
+        "ppPct": 0,
+        "pkPct": 0,
+        "pim": 8.5,
+        "recentGF": 2.5,
+        "recentN": 10
+      },
+      "homeStats": {
+        "name": "Pittsburgh Penguins",
+        "gfPG": 3.066666666666667,
+        "gaPG": 3.6,
+        "gf": 92,
+        "ga": 108,
+        "gp": 30,
+        "ppPct": 0,
+        "pkPct": 0,
+        "pim": 8.5,
+        "recentGF": 3,
+        "recentN": 10
+      },
+      "awayGoalie": {
+        "name": "Spencer Knight",
+        "savePct": 0.89204,
+        "rawSavePct": 0.89204,
+        "priorWt": 0,
+        "gs": 24
+      },
+      "homeGoalie": {
+        "name": "Arturs Silovs",
+        "savePct": 0.87366,
+        "rawSavePct": 0.87366,
+        "priorWt": 0,
+        "gs": 18
+      }
+    },
+    {
+      "gameId": 2026020491,
+      "away": "COL",
+      "home": "STL",
+      "pick": "STL",
+      "winPctAway": 0.44182118364446377,
+      "winPctHome": 0.5581788163555362,
+      "lambdaAway": 3.161981882564102,
+      "lambdaHome": 3.5483751444230776,
+      "confidence": "LOW CONFIDENCE",
+      "awayB2B": true,
+      "homeB2B": false,
+      "injAway": true,
+      "injHome": false,
+      "awayStats": {
+        "name": "Colorado Avalanche",
+        "gfPG": 4.066666666666666,
+        "gaPG": 2.7,
+        "gf": 122,
+        "ga": 81,
         "gp": 30,
         "ppPct": 0,
         "pkPct": 0,
@@ -174,106 +381,376 @@
         "recentGF": 4.1,
         "recentN": 10
       },
+      "homeStats": {
+        "name": "St. Louis Blues",
+        "gfPG": 3.3333333333333335,
+        "gaPG": 3.1333333333333333,
+        "gf": 100,
+        "ga": 94,
+        "gp": 30,
+        "ppPct": 0,
+        "pkPct": 0,
+        "pim": 8.5,
+        "recentGF": 4.5,
+        "recentN": 10
+      },
       "awayGoalie": {
-        "name": "Stuart Skinner",
-        "savePct": 0.8879,
-        "rawSavePct": 0.8879,
+        "name": "Mackenzie Blackwood",
+        "savePct": 0.90625,
+        "rawSavePct": 0.90625,
+        "priorWt": 0,
+        "gs": 19
+      },
+      "homeGoalie": {
+        "name": "Joel Hofer",
+        "savePct": 0.92,
+        "rawSavePct": 0.92,
+        "priorWt": 0,
+        "gs": 21
+      }
+    },
+    {
+      "gameId": 2026020493,
+      "away": "NSH",
+      "home": "CGY",
+      "pick": "NSH",
+      "winPctAway": 0.6901156933932633,
+      "winPctHome": 0.3098843066067367,
+      "lambdaAway": 3.7812230452991447,
+      "lambdaHome": 2.5160809697335345,
+      "confidence": "HIGH CONFIDENCE",
+      "awayB2B": false,
+      "homeB2B": false,
+      "injAway": false,
+      "injHome": false,
+      "awayStats": {
+        "name": "Nashville Predators",
+        "gfPG": 3.1666666666666665,
+        "gaPG": 2.933333333333333,
+        "gf": 95,
+        "ga": 88,
+        "gp": 30,
+        "ppPct": 0,
+        "pkPct": 0,
+        "pim": 8.5,
+        "recentGF": 3.3,
+        "recentN": 10
+      },
+      "homeStats": {
+        "name": "Calgary Flames",
+        "gfPG": 2.4516129032258065,
+        "gaPG": 3.5483870967741935,
+        "gf": 76,
+        "ga": 110,
+        "gp": 31,
+        "ppPct": 0,
+        "pkPct": 0,
+        "pim": 8.5,
+        "recentGF": 2.5,
+        "recentN": 10
+      },
+      "awayGoalie": {
+        "name": "Juuse Saros",
+        "savePct": 0.9152,
+        "rawSavePct": 0.9152,
         "priorWt": 0,
         "gs": 21
       },
       "homeGoalie": {
-        "name": "Lukas Dostal",
-        "savePct": 0.85145,
-        "rawSavePct": 0.85145,
+        "name": "Dustin Wolf",
+        "savePct": 0.87265,
+        "rawSavePct": 0.87265,
         "priorWt": 0,
-        "gs": 15
+        "gs": 16
       }
     },
     {
-      "gameId": 2026020481,
-      "away": "BUF",
-      "home": "SEA",
-      "pick": "BUF",
-      "winPctAway": 0.5826694913643304,
-      "winPctHome": 0.41733050863566956,
-      "lambdaAway": 3.6672117425531914,
-      "lambdaHome": 3.113592794156453,
+      "gameId": 2026020494,
+      "away": "EDM",
+      "home": "MIN",
+      "pick": "MIN",
+      "winPctAway": 0.37997662290499234,
+      "winPctHome": 0.6200233770950077,
+      "lambdaAway": 2.814064472832272,
+      "lambdaHome": 3.6025223584338506,
+      "confidence": "MEDIUM CONFIDENCE",
+      "awayB2B": false,
+      "homeB2B": false,
+      "injAway": false,
+      "injHome": false,
+      "awayStats": {
+        "name": "Edmonton Oilers",
+        "gfPG": 3.75,
+        "gaPG": 2.9375,
+        "gf": 120,
+        "ga": 94,
+        "gp": 32,
+        "ppPct": 0,
+        "pkPct": 0,
+        "pim": 8.5,
+        "recentGF": 3.3,
+        "recentN": 10
+      },
+      "homeStats": {
+        "name": "Minnesota Wild",
+        "gfPG": 3.59375,
+        "gaPG": 2.40625,
+        "gf": 115,
+        "ga": 77,
+        "gp": 32,
+        "ppPct": 0,
+        "pkPct": 0,
+        "pim": 8.5,
+        "recentGF": 3.9,
+        "recentN": 10
+      },
+      "awayGoalie": {
+        "name": "Devon Levi",
+        "savePct": 0.90082,
+        "rawSavePct": 0.90082,
+        "priorWt": 0,
+        "gs": 18
+      },
+      "homeGoalie": {
+        "name": "Jesper Wallstedt",
+        "savePct": 0.91458,
+        "rawSavePct": 0.91458,
+        "priorWt": 0,
+        "gs": 26
+      }
+    },
+    {
+      "gameId": 2026020495,
+      "away": "SEA",
+      "home": "SJS",
+      "pick": "SEA",
+      "winPctAway": 0.5574557449228076,
+      "winPctHome": 0.4425442550771924,
+      "lambdaAway": 3.557545528140623,
+      "lambdaHome": 3.1753692772813866,
       "confidence": "LOW CONFIDENCE",
       "awayB2B": false,
       "homeB2B": false,
       "injAway": true,
-      "injHome": true,
+      "injHome": false,
       "awayStats": {
-        "name": "Buffalo Sabres",
-        "gfPG": 3.206896551724138,
-        "gaPG": 3.3448275862068964,
-        "gf": 93,
-        "ga": 97,
-        "gp": 29,
+        "name": "Seattle Kraken",
+        "gfPG": 3.2857142857142856,
+        "gaPG": 3.5,
+        "gf": 92,
+        "ga": 98,
+        "gp": 28,
         "ppPct": 0,
         "pkPct": 0,
         "pim": 8.5,
-        "recentGF": 3.8,
+        "recentGF": 3.3,
         "recentN": 10
       },
       "homeStats": {
-        "name": "Seattle Kraken",
-        "gfPG": 3.2222222222222223,
-        "gaPG": 3.5185185185185186,
-        "gf": 87,
-        "ga": 95,
-        "gp": 27,
+        "name": "San Jose Sharks",
+        "gfPG": 2.6666666666666665,
+        "gaPG": 3.878787878787879,
+        "gf": 88,
+        "ga": 128,
+        "gp": 33,
         "ppPct": 0,
         "pkPct": 0,
         "pim": 8.5,
-        "recentGF": 2.9,
+        "recentGF": 2.5,
         "recentN": 10
       },
       "awayGoalie": {
-        "name": "Ukko-Pekka Luukkonen",
-        "savePct": 0.88738,
-        "rawSavePct": 0.88738,
-        "priorWt": 0,
-        "gs": 16
-      },
-      "homeGoalie": {
         "name": "Joey Daccord",
-        "savePct": 0.8776740000000001,
-        "rawSavePct": 0.87626,
+        "savePct": 0.8779633333333333,
+        "rawSavePct": 0.87657,
         "priorWt": 0.06666666666666665,
         "gs": 14
+      },
+      "homeGoalie": {
+        "name": "Yaroslav Askarov",
+        "savePct": 0.89116,
+        "rawSavePct": 0.89116,
+        "priorWt": 0,
+        "gs": 21
       }
     }
   ],
   "injuries": {
     "byTeam": {
-      "OTT": {
+      "VGK": {
         "active": false,
         "players": [],
-        "skipped": [],
-        "outCount": 2
+        "outCount": 0
       },
       "MTL": {
         "active": false,
         "players": [],
         "skipped": [
           {
-            "name": "Kaiden Guhle",
-            "role": "D4",
-            "status": "Out",
-            "gamesMissed": 8
-          },
-          {
             "name": "Mike Matheson",
             "role": "D2",
             "status": "Injured Reserve",
-            "gamesMissed": 21
+            "gamesMissed": 22
+          }
+        ],
+        "outCount": 3
+      },
+      "ANA": {
+        "active": false,
+        "players": [],
+        "outCount": 0
+      },
+      "OTT": {
+        "active": false,
+        "players": [],
+        "skipped": [
+          {
+            "name": "William Eklund",
+            "role": "F3",
+            "status": "Injured Reserve",
+            "gamesMissed": 28
+          }
+        ],
+        "outCount": 2
+      },
+      "BOS": {
+        "active": true,
+        "players": [
+          {
+            "name": "Elias Lindholm",
+            "role": "F3",
+            "status": "Injured Reserve",
+            "gamesMissed": 2
+          }
+        ],
+        "skipped": [],
+        "outCount": 1
+      },
+      "FLA": {
+        "active": false,
+        "players": [],
+        "skipped": [],
+        "outCount": 2
+      },
+      "NYR": {
+        "active": false,
+        "players": [],
+        "skipped": [
+          {
+            "name": "Pavel Dorofeyev",
+            "role": "F4",
+            "status": "Injured Reserve",
+            "gamesMissed": 8
           },
           {
-            "name": "Chris Kreider",
-            "role": "F5",
+            "name": "Gabe Perreault",
+            "role": "F6",
             "status": "Injured Reserve",
-            "gamesMissed": 30
+            "gamesMissed": 6
+          }
+        ],
+        "outCount": 9
+      },
+      "CAR": {
+        "active": false,
+        "players": [],
+        "outCount": 0
+      },
+      "PHI": {
+        "active": false,
+        "players": [],
+        "skipped": [],
+        "outCount": 2
+      },
+      "WPG": {
+        "active": false,
+        "players": [],
+        "skipped": [
+          {
+            "name": "Dylan DeMelo",
+            "role": "D4",
+            "status": "Injured Reserve",
+            "gamesMissed": 12
+          }
+        ],
+        "outCount": 3
+      },
+      "CHI": {
+        "active": false,
+        "players": [],
+        "skipped": [
+          {
+            "name": "Bowen Byram",
+            "role": "D1",
+            "status": "Injured Reserve",
+            "gamesMissed": 25
+          },
+          {
+            "name": "Patrick Kane",
+            "role": "F4",
+            "status": "Injured Reserve",
+            "gamesMissed": 9
+          },
+          {
+            "name": "Connor Bedard",
+            "role": "F1",
+            "status": "Injured Reserve",
+            "gamesMissed": 16
+          }
+        ],
+        "outCount": 4
+      },
+      "PIT": {
+        "active": false,
+        "players": [],
+        "skipped": [],
+        "outCount": 4
+      },
+      "COL": {
+        "active": true,
+        "players": [
+          {
+            "name": "Mackenzie Blackwood",
+            "role": "starting G",
+            "status": "Out"
+          }
+        ],
+        "skipped": [
+          {
+            "name": "Nathan MacKinnon",
+            "role": "F1",
+            "status": "Injured Reserve",
+            "gamesMissed": 10
+          }
+        ],
+        "outCount": 5
+      },
+      "STL": {
+        "active": false,
+        "players": [],
+        "skipped": [],
+        "outCount": 3
+      },
+      "NSH": {
+        "active": false,
+        "players": [],
+        "outCount": 0
+      },
+      "CGY": {
+        "active": false,
+        "players": [],
+        "skipped": [
+          {
+            "name": "Jonathan Huberdeau",
+            "role": "F3",
+            "status": "Injured Reserve",
+            "gamesMissed": 31
+          },
+          {
+            "name": "Kevin Bahl",
+            "role": "D1",
+            "status": "Injured Reserve",
+            "gamesMissed": 15
           }
         ],
         "outCount": 3
@@ -286,72 +763,16 @@
             "name": "Zach Hyman",
             "role": "F4",
             "status": "Injured Reserve",
-            "gamesMissed": 17
+            "gamesMissed": 18
           }
         ],
         "outCount": 5
       },
-      "CHI": {
+      "MIN": {
         "active": false,
         "players": [],
-        "skipped": [
-          {
-            "name": "Patrick Kane",
-            "role": "F4",
-            "status": "Injured Reserve",
-            "gamesMissed": 8
-          },
-          {
-            "name": "Connor Bedard",
-            "role": "F1",
-            "status": "Injured Reserve",
-            "gamesMissed": 15
-          },
-          {
-            "name": "Bowen Byram",
-            "role": "D1",
-            "status": "Injured Reserve",
-            "gamesMissed": 24
-          }
-        ],
-        "outCount": 5
-      },
-      "WPG": {
-        "active": false,
-        "players": [],
-        "skipped": [
-          {
-            "name": "Dylan DeMelo",
-            "role": "D4",
-            "status": "Injured Reserve",
-            "gamesMissed": 11
-          }
-        ],
-        "outCount": 3
-      },
-      "ANA": {
-        "active": false,
-        "players": [],
-        "outCount": 0
-      },
-      "BUF": {
-        "active": true,
-        "players": [
-          {
-            "name": "Mattias Samuelsson",
-            "role": "D3",
-            "status": "Injured Reserve",
-            "gamesMissed": 1
-          },
-          {
-            "name": "Noah Ostlund",
-            "role": "F3",
-            "status": "Injured Reserve",
-            "gamesMissed": 4
-          }
-        ],
         "skipped": [],
-        "outCount": 4
+        "outCount": 2
       },
       "SEA": {
         "active": true,
@@ -360,7 +781,7 @@
             "name": "Bobby McMann",
             "role": "F4",
             "status": "Injured Reserve",
-            "gamesMissed": 3
+            "gamesMissed": 4
           }
         ],
         "skipped": [
@@ -368,14 +789,20 @@
             "name": "Jared McCann",
             "role": "F5",
             "status": "Injured Reserve",
-            "gamesMissed": 16
+            "gamesMissed": 17
           }
         ],
         "outCount": 4
+      },
+      "SJS": {
+        "active": false,
+        "players": [],
+        "skipped": [],
+        "outCount": 3
       }
     },
     "warning": null,
-    "feedTimestamp": "2026-12-06T22:19:27Z"
+    "feedTimestamp": "2026-12-08T05:27:15Z"
   },
-  "message": "🏒 **NHL Picks — Sun, Dec 6** (4 games)\n🟡 OTT @ MTL → **OTT** 65% · MED · 7:00 PM\n🟡 EDM @ CHI → **EDM** 66% · MED · 7:00 PM\n⚪ WPG @ ANA → **ANA** 55% · LOW · 8:00 PM\n⚪ BUF @ SEA → **BUF** 58% · LOW · 🏥 BUF, SEA · 8:00 PM\n-# 🏥 BUF: Samuelsson (D3), Ostlund (F3) · SEA: McMann (F4)\n-# 📊 Last results: 7/7 · Auto-run record: 234/388 (60%)"
+  "message": "🏒 **NHL Picks — Tue, Dec 8** (10 games)\n🟡 VGK @ MTL → **VGK** 64% · MED · 7:00 PM\n🟡 ANA @ OTT → **OTT** 65% · MED · 7:00 PM\n⚪ BOS @ FLA → **FLA** 54% · LOW · 🏥 BOS · 7:00 PM\n🟢 NYR @ CAR → **CAR** 75% · HIGH · 7:00 PM\n⚪ PHI @ WPG → **WPG** 56% · LOW · 7:00 PM\n⚪ CHI @ PIT → **PIT** 57% · LOW · 7:30 PM\n⚪ COL @ STL → **STL** 56% · LOW · 🏥 COL · 8:00 PM\n🟢 NSH @ CGY → **NSH** 69% · HIGH · 8:00 PM\n🟡 EDM @ MIN → **MIN** 62% · MED · 8:00 PM\n⚪ SEA @ SJS → **SEA** 56% · LOW · 🏥 SEA · 10:00 PM\n-# 🏥 BOS: Lindholm (F3) · COL: Blackwood (starting G) · SEA: McMann (F4)"
 }
