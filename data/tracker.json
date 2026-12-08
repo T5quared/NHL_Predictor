@@ -17367,12 +17367,12 @@
         "gamesMissed": 30
       }
     ],
-    "actualGoalsAway": null,
-    "actualGoalsHome": null,
-    "actualWinner": null,
-    "hit": null,
-    "mae": null,
-    "saved": false
+    "actualGoalsAway": 2,
+    "actualGoalsHome": 1,
+    "actualWinner": "OTT",
+    "hit": true,
+    "mae": 0.8999999999999999,
+    "saved": true
   },
   {
     "gameId": 2026020479,
@@ -17425,12 +17425,12 @@
         "gamesMissed": 24
       }
     ],
-    "actualGoalsAway": null,
-    "actualGoalsHome": null,
-    "actualWinner": null,
-    "hit": null,
-    "mae": null,
-    "saved": false
+    "actualGoalsAway": 4,
+    "actualGoalsHome": 2,
+    "actualWinner": "EDM",
+    "hit": true,
+    "mae": 0.3999999999999999,
+    "saved": true
   },
   {
     "gameId": 2026020480,
@@ -17464,12 +17464,12 @@
       }
     ],
     "injSkippedHome": [],
-    "actualGoalsAway": null,
-    "actualGoalsHome": null,
-    "actualWinner": null,
-    "hit": null,
-    "mae": null,
-    "saved": false
+    "actualGoalsAway": 3,
+    "actualGoalsHome": 4,
+    "actualWinner": "ANA",
+    "hit": true,
+    "mae": 0.44999999999999973,
+    "saved": true
   },
   {
     "gameId": 2026020481,
@@ -17523,11 +17523,11 @@
         "gamesMissed": 16
       }
     ],
-    "actualGoalsAway": null,
-    "actualGoalsHome": null,
-    "actualWinner": null,
-    "hit": null,
-    "mae": null,
-    "saved": false
+    "actualGoalsAway": 3,
+    "actualGoalsHome": 5,
+    "actualWinner": "SEA",
+    "hit": false,
+    "mae": 1.3,
+    "saved": true
   }
 ]
