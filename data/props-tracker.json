@@ -7911,8 +7911,8 @@
   "edge": 0.1421,
   "consistent": true,
   "loggedAt": "2026-12-08T05:41:06.412Z",
-  "actual": null,
-  "result": null
+  "actual": 0,
+  "result": "hit"
  },
  {
   "date": "2026-12-08",
@@ -7938,8 +7938,8 @@
   "edge": 0.0689,
   "consistent": false,
   "loggedAt": "2026-12-08T05:41:06.412Z",
-  "actual": null,
-  "result": null
+  "actual": 6,
+  "result": "hit"
  },
  {
   "date": "2026-12-08",
@@ -7965,8 +7965,8 @@
   "edge": 0.0646,
   "consistent": false,
   "loggedAt": "2026-12-08T05:41:06.412Z",
-  "actual": null,
-  "result": null
+  "actual": 0,
+  "result": "miss"
  },
  {
   "date": "2026-12-08",
@@ -7992,8 +7992,8 @@
   "edge": 0.0609,
   "consistent": true,
   "loggedAt": "2026-12-08T05:41:06.412Z",
-  "actual": null,
-  "result": null
+  "actual": 0,
+  "result": "miss"
  },
  {
   "date": "2026-12-08",
@@ -8019,8 +8019,8 @@
   "edge": 0.0566,
   "consistent": false,
   "loggedAt": "2026-12-08T05:41:06.412Z",
-  "actual": null,
-  "result": null
+  "actual": 4,
+  "result": "hit"
  },
  {
   "date": "2026-12-08",
@@ -8046,8 +8046,8 @@
   "edge": 0.0451,
   "consistent": true,
   "loggedAt": "2026-12-08T05:41:06.412Z",
-  "actual": null,
-  "result": null
+  "actual": 0,
+  "result": "hit"
  },
  {
   "date": "2026-12-08",
@@ -8073,8 +8073,8 @@
   "edge": 0.0403,
   "consistent": true,
   "loggedAt": "2026-12-08T05:41:06.412Z",
-  "actual": null,
-  "result": null
+  "actual": 3,
+  "result": "miss"
  },
  {
   "date": "2026-12-08",
@@ -8100,8 +8100,8 @@
   "edge": 0.0402,
   "consistent": true,
   "loggedAt": "2026-12-08T05:41:06.412Z",
-  "actual": null,
-  "result": null
+  "actual": 1,
+  "result": "miss"
  },
  {
   "date": "2026-12-08",
@@ -8127,8 +8127,8 @@
   "edge": 0.0367,
   "consistent": false,
   "loggedAt": "2026-12-08T05:41:06.412Z",
-  "actual": null,
-  "result": null
+  "actual": 1,
+  "result": "miss"
  },
  {
   "date": "2026-12-08",
@@ -8154,8 +8154,8 @@
   "edge": 0.0355,
   "consistent": true,
   "loggedAt": "2026-12-08T05:41:06.412Z",
-  "actual": null,
-  "result": null
+  "actual": 2,
+  "result": "hit"
  },
  {
   "date": "2026-12-08",
@@ -8181,8 +8181,8 @@
   "edge": 0.0323,
   "consistent": true,
   "loggedAt": "2026-12-08T05:41:06.412Z",
-  "actual": null,
-  "result": null
+  "actual": 1,
+  "result": "hit"
  },
  {
   "date": "2026-12-08",
@@ -8208,8 +8208,8 @@
   "edge": 0.0314,
   "consistent": true,
   "loggedAt": "2026-12-08T05:41:06.412Z",
-  "actual": null,
-  "result": null
+  "actual": 1,
+  "result": "hit"
  },
  {
   "date": "2026-12-08",
@@ -8237,8 +8237,8 @@
   "confidence": "MEDIUM CONFIDENCE",
   "consistent": false,
   "loggedAt": "2026-12-08T05:41:06.412Z",
-  "actual": null,
-  "result": null
+  "actual": "5-3",
+  "result": "hit"
  },
  {
   "date": "2026-12-08",
@@ -8266,8 +8266,8 @@
   "confidence": "HIGH CONFIDENCE",
   "consistent": false,
   "loggedAt": "2026-12-08T05:41:06.412Z",
-  "actual": null,
-  "result": null
+  "actual": "5-6",
+  "result": "miss"
  },
  {
   "date": "2026-12-08",
@@ -8323,8 +8323,8 @@
   "gameId": 2026020489,
   "consistent": false,
   "loggedAt": "2026-12-08T05:41:06.412Z",
-  "actual": null,
-  "result": null
+  "actual": "3-5",
+  "result": "miss"
  },
  {
   "date": "2026-12-08",
@@ -8352,8 +8352,8 @@
   "confidence": "LOW CONFIDENCE",
   "consistent": false,
   "loggedAt": "2026-12-08T05:41:06.412Z",
-  "actual": null,
-  "result": null
+  "actual": "5-2",
+  "result": "hit"
  },
  {
   "date": "2026-12-08",
@@ -8380,6 +8380,141 @@
   "gameId": 2026020488,
   "consistent": false,
   "loggedAt": "2026-12-08T05:41:06.412Z",
+  "actual": "3-7",
+  "result": "miss"
+ },
+ {
+  "date": "2026-12-10",
+  "sport": "NFL",
+  "mode": "odds",
+  "eventId": "ZEXRCQOB5vnw3EpEs1Zl",
+  "startsAt": "2026-12-11T01:15:00.000Z",
+  "season": 2026,
+  "week": 14,
+  "playerId": "00-0033555",
+  "playerName": "Mack Hollins",
+  "team": "NE",
+  "opp": "MIN",
+  "market": "receptions",
+  "stat": "receptions",
+  "line": 2.5,
+  "side": "over",
+  "bookOdds": -164,
+  "implied": 0.5851,
+  "modelProb": 0.6658,
+  "hitShrunk": 0.8159,
+  "finalProb": 0.6555,
+  "edge": 0.0704,
+  "consistent": true,
+  "loggedAt": "2026-12-09T05:09:48.633Z",
+  "actual": null,
+  "result": null
+ },
+ {
+  "date": "2026-12-10",
+  "sport": "NFL",
+  "mode": "odds",
+  "eventId": "ZEXRCQOB5vnw3EpEs1Zl",
+  "startsAt": "2026-12-11T01:15:00.000Z",
+  "season": 2026,
+  "week": 14,
+  "playerId": "00-0033090",
+  "playerName": "Hunter Henry",
+  "team": "NE",
+  "opp": "MIN",
+  "market": "receiving_yards",
+  "stat": "receiving_yards",
+  "line": 28.5,
+  "side": "over",
+  "bookOdds": -114,
+  "implied": 0.5,
+  "modelProb": 0.5982,
+  "hitShrunk": 0.7006,
+  "finalProb": 0.5696,
+  "edge": 0.0696,
+  "consistent": true,
+  "loggedAt": "2026-12-09T05:09:48.633Z",
+  "actual": null,
+  "result": null
+ },
+ {
+  "date": "2026-12-10",
+  "sport": "NFL",
+  "mode": "odds",
+  "eventId": "ZEXRCQOB5vnw3EpEs1Zl",
+  "startsAt": "2026-12-11T01:15:00.000Z",
+  "season": 2026,
+  "week": 14,
+  "playerId": "00-0035229",
+  "playerName": "T.J. Hockenson",
+  "team": "MIN",
+  "opp": "NE",
+  "market": "receptions",
+  "stat": "receptions",
+  "line": 4.5,
+  "side": "under",
+  "bookOdds": -115,
+  "implied": 0.505,
+  "modelProb": 0.6745,
+  "hitShrunk": 0.5907,
+  "finalProb": 0.573,
+  "edge": 0.068,
+  "consistent": true,
+  "loggedAt": "2026-12-09T05:09:48.633Z",
+  "actual": null,
+  "result": null
+ },
+ {
+  "date": "2026-12-10",
+  "sport": "NFL",
+  "mode": "odds",
+  "eventId": "ZEXRCQOB5vnw3EpEs1Zl",
+  "startsAt": "2026-12-11T01:15:00.000Z",
+  "season": 2026,
+  "week": 14,
+  "playerId": "00-0033090",
+  "playerName": "Hunter Henry",
+  "team": "NE",
+  "opp": "MIN",
+  "market": "receptions",
+  "stat": "receptions",
+  "line": 3.5,
+  "side": "under",
+  "bookOdds": -140,
+  "implied": 0.5455,
+  "modelProb": 0.6931,
+  "hitShrunk": 0.6514,
+  "finalProb": 0.6109,
+  "edge": 0.0655,
+  "consistent": true,
+  "loggedAt": "2026-12-09T05:09:48.633Z",
+  "actual": null,
+  "result": null
+ },
+ {
+  "date": "2026-12-10",
+  "sport": "NFL",
+  "mode": "odds",
+  "eventId": "ZEXRCQOB5vnw3EpEs1Zl",
+  "startsAt": "2026-12-11T01:15:00.000Z",
+  "season": 2026,
+  "week": 14,
+  "playerId": "00-0038476",
+  "playerName": "Tommy DeVito",
+  "team": "NE",
+  "opp": "MIN",
+  "market": "passing_yards",
+  "stat": "passing_yards",
+  "line": 180.5,
+  "side": "under",
+  "bookOdds": -114,
+  "implied": 0.499,
+  "modelProb": 0.6922,
+  "hitShrunk": 0.5329,
+  "finalProb": 0.5637,
+  "edge": 0.0647,
+  "consistent": true,
+  "loggedAt": "2026-12-09T05:09:48.633Z",
   "actual": null,
   "result": null
  }
