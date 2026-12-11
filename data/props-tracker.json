@@ -8407,8 +8407,8 @@
   "edge": 0.1317,
   "consistent": true,
   "loggedAt": "2026-12-10T05:49:29.926Z",
-  "actual": null,
-  "result": null
+  "actual": 1,
+  "result": "hit"
  },
  {
   "date": "2026-12-10",
@@ -8434,8 +8434,8 @@
   "edge": 0.0734,
   "consistent": true,
   "loggedAt": "2026-12-10T05:49:29.926Z",
-  "actual": null,
-  "result": null
+  "actual": 2,
+  "result": "hit"
  },
  {
   "date": "2026-12-10",
@@ -8461,8 +8461,8 @@
   "edge": 0.0732,
   "consistent": true,
   "loggedAt": "2026-12-10T05:49:29.926Z",
-  "actual": null,
-  "result": null
+  "actual": 2,
+  "result": "hit"
  },
  {
   "date": "2026-12-10",
@@ -8488,8 +8488,8 @@
   "edge": 0.059,
   "consistent": false,
   "loggedAt": "2026-12-10T05:49:29.926Z",
-  "actual": null,
-  "result": null
+  "actual": 3,
+  "result": "hit"
  },
  {
   "date": "2026-12-10",
@@ -8515,8 +8515,8 @@
   "edge": 0.0576,
   "consistent": true,
   "loggedAt": "2026-12-10T05:49:29.926Z",
-  "actual": null,
-  "result": null
+  "actual": 0,
+  "result": "miss"
  },
  {
   "date": "2026-12-10",
@@ -8542,8 +8542,8 @@
   "edge": 0.0546,
   "consistent": true,
   "loggedAt": "2026-12-10T05:49:29.926Z",
-  "actual": null,
-  "result": null
+  "actual": 2,
+  "result": "hit"
  },
  {
   "date": "2026-12-10",
@@ -8569,8 +8569,8 @@
   "edge": 0.0516,
   "consistent": false,
   "loggedAt": "2026-12-10T05:49:29.926Z",
-  "actual": null,
-  "result": null
+  "actual": 1,
+  "result": "hit"
  },
  {
   "date": "2026-12-10",
@@ -8596,8 +8596,8 @@
   "edge": 0.047,
   "consistent": true,
   "loggedAt": "2026-12-10T05:49:29.926Z",
-  "actual": null,
-  "result": null
+  "actual": 2,
+  "result": "hit"
  },
  {
   "date": "2026-12-10",
@@ -8623,8 +8623,8 @@
   "edge": 0.0349,
   "consistent": false,
   "loggedAt": "2026-12-10T05:49:29.926Z",
-  "actual": null,
-  "result": null
+  "actual": 3,
+  "result": "hit"
  },
  {
   "date": "2026-12-10",
@@ -8650,8 +8650,8 @@
   "edge": 0.0305,
   "consistent": false,
   "loggedAt": "2026-12-10T05:49:29.926Z",
-  "actual": null,
-  "result": null
+  "actual": 3,
+  "result": "hit"
  },
  {
   "date": "2026-12-10",
@@ -8679,8 +8679,8 @@
   "confidence": "HIGH CONFIDENCE",
   "consistent": false,
   "loggedAt": "2026-12-10T05:49:29.926Z",
-  "actual": null,
-  "result": null
+  "actual": "5-1",
+  "result": "hit"
  },
  {
   "date": "2026-12-10",
@@ -8708,8 +8708,8 @@
   "confidence": "LOW CONFIDENCE",
   "consistent": false,
   "loggedAt": "2026-12-10T05:49:29.926Z",
-  "actual": null,
-  "result": null
+  "actual": "4-3",
+  "result": "hit"
  },
  {
   "date": "2026-12-10",
@@ -8737,8 +8737,8 @@
   "confidence": "LOW CONFIDENCE",
   "consistent": false,
   "loggedAt": "2026-12-10T05:49:29.926Z",
-  "actual": null,
-  "result": null
+  "actual": "3-1",
+  "result": "hit"
  },
  {
   "date": "2026-12-10",
@@ -8765,8 +8765,8 @@
   "gameId": 2026020509,
   "consistent": false,
   "loggedAt": "2026-12-10T05:49:29.926Z",
-  "actual": null,
-  "result": null
+  "actual": "3-6",
+  "result": "miss"
  },
  {
   "date": "2026-12-10",
@@ -8794,8 +8794,8 @@
   "confidence": "MEDIUM CONFIDENCE",
   "consistent": false,
   "loggedAt": "2026-12-10T05:49:29.926Z",
-  "actual": null,
-  "result": null
+  "actual": "4-7",
+  "result": "miss"
  },
  {
   "date": "2026-12-10",
@@ -8822,8 +8822,8 @@
   "gameId": 2026020506,
   "consistent": false,
   "loggedAt": "2026-12-10T05:49:29.926Z",
-  "actual": null,
-  "result": null
+  "actual": "2-5",
+  "result": "miss"
  },
  {
   "date": "2026-12-10",
@@ -8849,8 +8849,8 @@
   "edge": 0.0749,
   "consistent": true,
   "loggedAt": "2026-12-10T05:49:29.926Z",
-  "actual": null,
-  "result": null
+  "actual": 0,
+  "result": "miss"
  },
  {
   "date": "2026-12-10",
@@ -8876,6 +8876,92 @@
   "edge": 0.0728,
   "consistent": true,
   "loggedAt": "2026-12-10T05:49:29.926Z",
+  "actual": 2,
+  "result": "miss"
+ },
+ {
+  "date": "2026-12-11",
+  "sport": "NHL_ML",
+  "mode": "odds",
+  "eventId": "Ysf0GzUoOIRuAPyT0ggb",
+  "startsAt": "2026-12-12T03:00:00.000Z",
+  "season": null,
+  "week": null,
+  "playerId": "LAK",
+  "playerName": "LAK",
+  "team": "LAK",
+  "opp": "SJS",
+  "market": "moneyline",
+  "stat": "win",
+  "line": null,
+  "side": "win",
+  "bookOdds": -133,
+  "implied": 0.5455,
+  "modelProb": 0.6645,
+  "hitShrunk": null,
+  "finalProb": 0.6645,
+  "edge": 0.119,
+  "gameId": 2026020513,
+  "confidence": "MEDIUM CONFIDENCE",
+  "consistent": false,
+  "loggedAt": "2026-12-11T07:41:46.379Z",
+  "actual": null,
+  "result": null
+ },
+ {
+  "date": "2026-12-11",
+  "sport": "NHL_ML",
+  "mode": "odds",
+  "eventId": "HZqyVt5C7NCiCJk5SuqB",
+  "startsAt": "2026-12-12T00:00:00.000Z",
+  "season": null,
+  "week": null,
+  "playerId": "NYR",
+  "playerName": "NYR",
+  "team": "NYR",
+  "opp": "DET",
+  "market": "moneyline",
+  "stat": "win",
+  "line": null,
+  "side": "win",
+  "bookOdds": -105,
+  "implied": 0.4878,
+  "modelProb": 0.5872,
+  "hitShrunk": null,
+  "finalProb": 0.5872,
+  "edge": 0.0994,
+  "gameId": 2026020510,
+  "confidence": "LOW CONFIDENCE",
+  "consistent": false,
+  "loggedAt": "2026-12-11T07:41:46.379Z",
+  "actual": null,
+  "result": null
+ },
+ {
+  "date": "2026-12-11",
+  "sport": "NHL_ML",
+  "mode": "odds",
+  "eventId": "HpCX2pgD45KYLCb8Yvtd",
+  "startsAt": "2026-12-12T00:00:00.000Z",
+  "season": null,
+  "week": null,
+  "playerId": "CGY",
+  "playerName": "CGY",
+  "team": "CGY",
+  "opp": "PHI",
+  "market": "moneyline",
+  "stat": "win",
+  "line": null,
+  "side": "win",
+  "bookOdds": 155,
+  "implied": 0.3759,
+  "modelProb": 0.4069,
+  "hitShrunk": null,
+  "finalProb": 0.4069,
+  "edge": 0.0309,
+  "gameId": 2026020511,
+  "consistent": false,
+  "loggedAt": "2026-12-11T07:41:46.379Z",
   "actual": null,
   "result": null
  }
