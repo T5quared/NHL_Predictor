@@ -5,7 +5,8 @@
 //  To tune the model, edit MODEL_WEIGHTS (and the dashboard to match).
 // ════════════════════════════════════════════════════════════════════
 // v8.2 = v8.1 model maths + injury toggle ignores long-absent skaters (src/injuries.js)
-const MODEL_VERSION = 'v8.2';
+// v8.3 = same maths + tonight's starting goalie picked automatically (src/goalies.js)
+const MODEL_VERSION = 'v8.3';
 
 const MODEL_WEIGHTS = {
   BASE_GOALS: 3.35,

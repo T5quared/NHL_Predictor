@@ -20,6 +20,17 @@ const ROOT = path.join(__dirname, '..', '..');
 const PROPS_FILE = path.join(ROOT, 'data', 'props.json');
 const TRACKER_FILE = path.join(ROOT, 'data', 'props-tracker.json');
 const LAST_RUN_FILE = path.join(ROOT, 'data', 'last-run.json');
+// v8.3: the latest pre-game moneyline for EVERY NHL game, so reviews can compare the model with the market
+function logMarket(log, events, games, today, now) {
+  for (const l of moneyline.parseMoneylines(events, games, now)) {
+    const g = games.find(x => x.awayTeam?.abbrev === l.away && x.homeTeam?.abbrev === l.home);
+    if (!g) continue;
+    log[g.id] = { date: today, away: l.away, home: l.home, pHome: Math.round(l.pHome * 10000) / 10000,
+      homeOdds: l.homeOdds, awayOdds: l.awayOdds, books: l.books, at: new Date(now).toISOString() };
+  }
+  return log;
+}
+const MARKET_LOG_FILE = path.join(ROOT, 'data', 'market-log.json');
 const STATE_FILE = path.join(ROOT, 'data', 'props-state.json');
 const TEMPLATE = path.join(ROOT, 'dashboard', 'props-template.html');
 const DASHBOARD = path.join(ROOT, 'dashboard', 'props.html');
@@ -164,6 +175,7 @@ async function main() {
       if (sport === 'NHL') {
         console.log(`[NHL ML] graded ${await moneyline.grade(tracker, today)} earlier pick(s)`);
         if (section.nhlGames?.length && section.events?.length) {
+          if (!DRY_RUN) writeJson(MARKET_LOG_FILE, logMarket(readJson(MARKET_LOG_FILE, {}), section.events, section.nhlGames, today, now));
           const ml = moneyline.build({ events: section.events, games: section.nhlGames, lastRun: readJson(LAST_RUN_FILE, null), today, now });
           mlOk = ml.props.length > 0;
           if (!DRY_RUN && mlOk) tracker = logPicks(tracker, ml, today, now);

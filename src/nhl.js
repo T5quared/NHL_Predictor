@@ -70,14 +70,20 @@ async function fetchTeamStats(season) {
   return lookup;
 }
 
-// ── Goalies (starter = most games started; SV% blended with last season early on) ──
-async function fetchGoalies(season, prior) {
+// ── Goalies ──────────────────────────────────────────────────────────
+// Season goalie stats for every goalie, keyed by team and by player id. SV% is blended with
+// last season over a goalie's first PRIOR_GOALIE_FADE_STARTS starts (same rule as v8.2).
+async function fetchGoalieStats(season, prior) {
   const [cur, pri] = await Promise.all([
     fetchJson(`${API_STATS}/goalie/summary?cayenneExp=seasonId=${season}&sort=gamesStarted&dir=DESC&limit=100`).catch(() => null),
     fetchJson(`${API_STATS}/goalie/summary?cayenneExp=seasonId=${prior}%20and%20gameTypeId=2&sort=gamesStarted&dir=DESC&limit=100`).catch(() => null),
   ]);
   if (!cur && !pri) throw new Error('goalie stats unavailable');
-  const lookup = {};
+  return goalieStatsFrom(cur?.data || [], pri?.data || []);
+}
+
+// Pure part of fetchGoalieStats (testable): rows are the stats API's goalie/summary rows.
+function goalieStatsFrom(curRows, priRows) {
   const nameStr = val => (val && typeof val === 'object') ? (val.default || '') : (val || '');
   const teamOf = g => {
     const raw = nameStr(g.teamAbbrevs) || g.teamAbbrevs || '';
@@ -90,33 +96,74 @@ async function fetchGoalies(season, prior) {
   };
   const MIN_PRIOR_STARTS = 10;
   const priorById = {}, priorStarter = {};
-  (pri?.data || []).forEach(g => {
+  priRows.forEach(g => {
     const gs = g.gamesStarted || 0;
-    if (g.playerId != null) priorById[g.playerId] = { savePct: g.savePct, gs };
+    if (g.playerId != null) priorById[g.playerId] = { savePct: g.savePct, gs, name: fullName(g), team: teamOf(g) };
     const abbrev = teamOf(g);
     if (abbrev && (!priorStarter[abbrev] || gs > priorStarter[abbrev].gs)) priorStarter[abbrev] = { g, gs };
   });
-  const priorSv = g => {
-    const p = priorById[g.playerId];
+  const priorSvOf = id => {
+    const p = priorById[id];
     return (p && p.gs >= MIN_PRIOR_STARTS && p.savePct) ? p.savePct : W.LEAGUE_AVG_SAVE_PCT;
   };
-  (cur?.data || []).forEach(g => {
+  const byId = {}, byTeam = {};
+  curRows.forEach(g => {
     const abbrev = teamOf(g);
-    if (!abbrev) return;
-    if (!lookup[abbrev] || (g.gamesStarted || 0) > (lookup[abbrev]?.gs || 0)) {
-      const gs = g.gamesStarted || 0;
-      const rawSv = g.savePct || W.LEAGUE_AVG_SAVE_PCT;
-      const w = priorShare(gs, W.PRIOR_GOALIE_FADE_STARTS);
-      lookup[abbrev] = { name: fullName(g), savePct: w * priorSv(g) + (1 - w) * rawSv, rawSavePct: rawSv, priorWt: w, gs };
-    }
+    const gs = g.gamesStarted || 0;
+    const rawSv = g.savePct || W.LEAGUE_AVG_SAVE_PCT;
+    const w = priorShare(gs, W.PRIOR_GOALIE_FADE_STARTS);
+    const row = { id: g.playerId, name: fullName(g), team: abbrev, savePct: w * priorSvOf(g.playerId) + (1 - w) * rawSv,
+      rawSavePct: rawSv, priorWt: w, gs, priorGs: priorById[g.playerId]?.gs || 0 };
+    if (g.playerId != null) byId[g.playerId] = row;
+    if (abbrev) (byTeam[abbrev] ||= []).push(row);
   });
+  for (const list of Object.values(byTeam)) list.sort((a, b) => (b.gs - a.gs) || (b.priorGs - a.priorGs));
+  // A goalie with no games yet this season: last season's numbers (or league average)
+  const statsFor = (id, name, team) => byId[id] || { id, name, team, savePct: priorSvOf(id), rawSavePct: null, priorWt: 1, gs: 0, priorGs: priorById[id]?.gs || 0 };
+  // Old v8.2 rule, kept as the last-resort fallback: most starts this season, else last season's leader
+  const leaders = {};
+  for (const [abbrev, list] of Object.entries(byTeam)) leaders[abbrev] = list[0];
   if (W.PRIOR_GOALIE_FADE_STARTS > 0) {
     Object.entries(priorStarter).forEach(([abbrev, { g }]) => {
-      if (lookup[abbrev]) return;
-      lookup[abbrev] = { name: fullName(g), savePct: priorSv(g), rawSavePct: null, priorWt: 1, gs: 0 };
+      if (!leaders[abbrev]) leaders[abbrev] = statsFor(g.playerId, fullName(g), abbrev);
     });
   }
+  const byName = name => Object.values(byId).find(r => sameGoalieName(r.name, name))
+    || Object.entries(priorById).map(([id, p]) => ({ id: Number(id), ...p })).find(p => sameGoalieName(p.name, name)) || null;
+  return { byId, byTeam, leaders, statsFor, byName };
+}
+
+const normName = s => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z ]/g, '').replace(/\s+/g, ' ').trim();
+// Same goalie: full names match, or same last name and first initial ("Sam Montembeault" / "Samuel Montembeault")
+function sameGoalieName(a, b) {
+  const x = normName(a), y = normName(b);
+  if (!x || !y) return false;
+  if (x.replace(/ /g, '') === y.replace(/ /g, '')) return true;
+  const px = x.split(' '), py = y.split(' ');
+  return px.length > 1 && py.length > 1 && px.slice(1).join('') === py.slice(1).join('') && px[0][0] === py[0][0];
+}
+
+// v8.2 behaviour (season leader per team), still used by the dashboard parity tests and as a fallback
+async function fetchGoalies(season, prior) {
+  const stats = await fetchGoalieStats(season, prior);
+  const lookup = {};
+  for (const [abbrev, g] of Object.entries(stats.leaders)) lookup[abbrev] = { name: g.name, savePct: g.savePct, rawSavePct: g.rawSavePct, priorWt: g.priorWt, gs: g.gs };
   return lookup;
+}
+
+// Who started in goal, from the NHL boxscore (filled in once the game has begun).
+// Returns { away: {id, name} | null, home: {id, name} | null }.
+async function fetchStartingGoalies(gameId) {
+  const data = await fetchJson(`${API_WEB}/gamecenter/${gameId}/boxscore`);
+  return startersFromBoxscore(data);
+}
+function startersFromBoxscore(data) {
+  const pick = side => {
+    const list = data?.playerByGameStats?.[side]?.goalies || [];
+    const g = list.find(x => x.starter === true) || null;
+    return g ? { id: g.playerId, name: g.name?.default || '' } : null;
+  };
+  return { away: pick('awayTeam'), home: pick('homeTeam') };
 }
 
 // ── Completed games for the 45 days before `today` (newest first) ────
@@ -170,5 +217,6 @@ function teamsPlayedOn(games, dateStr) {
 
 module.exports = {
   API_WEB, API_STATS, TZ, etDate, addDays, seasonFor, fetchJson,
-  fetchGamesOn, fetchTeamStats, fetchGoalies, fetchRecentGames, recentFormFrom, teamsPlayedOn,
+  fetchGamesOn, fetchTeamStats, fetchGoalies, fetchGoalieStats, goalieStatsFrom, sameGoalieName, fetchStartingGoalies, startersFromBoxscore,
+  fetchRecentGames, recentFormFrom, teamsPlayedOn,
 };
