@@ -51,7 +51,23 @@ const ML = {
   MIN_EDGE: 0.03,
   MIN_ODDS: -250,
   MAX_ODDS: 200,             // underdogs up to +200
+  // Review 1 (Dec 12 2026): underdog value sides went 6-21 (-12.6 units) while favourites went 20-9.
+  // The game model rates underdogs well above the market and the market has been right, so underdogs
+  // are shown on the dashboard but are never value picks until this is re-checked with v8.3 goalie data.
+  ALLOW_UNDERDOGS: false,
 };
+
+// When a run may make the day's picks (Eastern time). GitHub's scheduler has been starting runs 10-16 hours
+// late, i.e. overnight, when lines are opening lines set before lineups, scratches and starting goalies.
+// A run before these times exits without using odds credits; the first run after it makes the picks.
+// Manual runs with Force ignore this.
+const RUN_AFTER_ET = { NHL: '11:00', NFL: '07:00' };   // NFL: Sunday-morning runs stay allowed
+
+// Pre-game line check: a later run the same day re-reads the price of each logged pick whose game starts
+// within WITHIN_HOURS, and saves it on the pick (closeOdds / closeImplied / closeLine / closeAt) so reviews
+// can see whether lines moved toward or away from our picks. Each check costs one odds object per game,
+// so it is limited to MAX_PER_DAY checks per sport, at least MIN_GAP_MINUTES apart.
+const CLOSE = { WITHIN_HOURS: 5, MAX_PER_DAY: 2, MIN_GAP_MINUTES: 90 };
 
 const TOP_N_DISCORD = 5;     // picks listed per sport in the Discord post
 const MAX_TOP_PICKS = 20;    // per sport per run — the best N by edge that pass every filter
@@ -110,4 +126,4 @@ const FALLBACK = {
   LINES: { points: [0.5], assists: [0.5], goals: [0.5], shots: [1.5, 2.5, 3.5] },
 };
 
-module.exports = { ML, BLEND, SPORTS, FILTERS, TOP_N_DISCORD, MAX_TOP_PICKS, RATE, NFL_RATE, MARKETS, FALLBACK };
+module.exports = { RUN_AFTER_ET, CLOSE, ML, BLEND, SPORTS, FILTERS, TOP_N_DISCORD, MAX_TOP_PICKS, RATE, NFL_RATE, MARKETS, FALLBACK };

@@ -106,11 +106,22 @@ Stats: NHL API (free, unofficial); NFL from nflverse (free CSVs on GitHub, updat
 The props run also compares your game model's win % (from the picks run) with the no-vig consensus moneyline,
 using the same odds download (no extra credits). Value sides (edge +3%, odds −250 to +200, 2+ books) show on the
 **NHL Moneyline** tab, go to Discord under the NHL props, and are logged and graded from final scores.
+Since Dec 12, 2026 underdogs are never value sides (`ML.ALLOW_UNDERDOGS` in `src/props/config.js`): they went 6-21
+in the first review while favourites went 20-9. They still show on the tab, flagged as paused.
 
 ### Scheduling
-GitHub's own scheduler has been running these jobs 3–8 hours late or not at all, so the times that matter are
+GitHub's own scheduler has been running these jobs 10–16 hours late (overnight), so the times that matter must be
 triggered from cron-job.org through the GitHub API (`workflow_dispatch`). The GitHub crons stay as a backup.
-Each sport runs once a day; extra triggers exit in seconds. Tick **Force** on a manual run to run again.
+Each sport makes its picks once a day; extra triggers exit in seconds. Tick **Force** on a manual run to run again.
+
+- **No picks overnight.** A run before 11:00 AM Eastern (NHL) or 7:00 AM Eastern (NFL) exits without using odds
+  credits, so picks are never made on opening lines before lineups and goalies are known (`RUN_AFTER_ET`).
+- **Pre-game line check.** A later run the same day re-reads the price of every logged pick whose game starts within
+  5 hours and saves it on the pick (`closeOdds`, `closeImplied`, `closeLine`, `closeAt`), plus the latest moneyline
+  in `data/market-log.json`. At most 2 checks per sport per day, 90+ minutes apart (`CLOSE`). Reviews use this to
+  see whether lines moved toward our picks.
+- Suggested cron-job.org jobs (Eastern): props at **1:07 PM** daily, a line check at **6:15 PM** daily, and on
+  Sundays props at **9:30 AM** plus a line check at **12:15 PM**.
 
 ## Changing the model
 

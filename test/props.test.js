@@ -181,22 +181,77 @@ const mlEvent = (homeOdds, awayOdds, extra = {}) => ({
   } });
 const mlGames = [{ awayTeam: { abbrev: 'LAK' }, homeTeam: { abbrev: 'BOS' } }];
 
-test('moneyline: no-vig price and value side (can be the underdog)', () => {
+test('moneyline: no-vig price and value side; underdogs are paused as value picks', () => {
   const lines = ml.parseMoneylines([mlEvent('-150', '+130')], mlGames, 0);
   assert.equal(lines.length, 1);
   near(lines[0].pHome, sc.devig(-150, 130));
-  // Model likes BOS to win (53%) but the market has BOS at ~58% → value is on the LAK underdog
+  // Model likes BOS to win (53%) but the market has BOS at ~58% → the edge is on the LAK underdog
   const lastRun = { date: '2026-11-23', games: [{ gameId: 7, away: 'LAK', home: 'BOS', pick: 'BOS', winPctHome: 0.53, winPctAway: 0.47, confidence: 'LOW CONFIDENCE' }] };
   const sec = ml.build({ events: [mlEvent('-150', '+130')], games: mlGames, lastRun, today: '2026-11-23', now: 0 });
   assert.equal(sec.props.length, 2);
   const lak = sec.props.find(p => p.team === 'LAK'), bos = sec.props.find(p => p.team === 'BOS');
-  assert.ok(lak.topPick && !lak.modelPick, 'LAK underdog value');
+  assert.ok(lak.edge > 0.03 && !lak.modelPick, 'LAK has the edge');
+  assert.ok(!lak.topPick && lak.failed.includes('underdog'), 'underdogs are not value picks (ML.ALLOW_UNDERDOGS false)');
   assert.ok(!bos.topPick && bos.modelPick && bos.confidence === 'LOW CONFIDENCE');
   near(lak.edge + bos.edge, 0, 1e-9);
+  // A favourite with the edge is still a value pick
+  const fav = ml.build({ events: [mlEvent('-150', '+130')], games: mlGames, lastRun: { ...lastRun, games: [{ ...lastRun.games[0], winPctHome: 0.66, winPctAway: 0.34 }] }, today: '2026-11-23', now: 0 });
+  assert.ok(fav.props.find(p => p.team === 'BOS').topPick);
 });
 
 test('moneyline: waits for today’s game picks, skips started games', () => {
   const stale = ml.build({ events: [mlEvent('-150', '+130')], games: mlGames, lastRun: { date: '2026-11-22', games: [] }, today: '2026-11-23', now: 0 });
   assert.equal(stale.props.length, 0); assert.ok(/Waiting/.test(stale.warning));
   assert.equal(ml.parseMoneylines([mlEvent('-150', '+130')], mlGames, Date.parse('2026-11-24T00:05:00Z')).length, 0);
+});
+
+// ── Run timing + pre-game line check ────────────────────────────────
+const closing = require('../src/props/closing');
+
+test('run timing: overnight runs are too early, afternoon runs are not (Eastern, DST-aware)', () => {
+  assert.equal(closing.etMinutes(Date.parse('2026-12-12T07:45:00Z')), 2 * 60 + 45);   // 2:45 AM EST
+  assert.ok(closing.tooEarly('NHL', Date.parse('2026-12-12T07:45:00Z')));
+  assert.ok(closing.tooEarly('NHL', Date.parse('2026-12-12T15:59:00Z')));            // 10:59 AM
+  assert.ok(!closing.tooEarly('NHL', Date.parse('2026-12-12T18:07:00Z')));           // 1:07 PM
+  assert.ok(!closing.tooEarly('NHL', Date.parse('2026-10-15T15:30:00Z')));           // 11:30 AM EDT
+  assert.ok(!closing.tooEarly('NFL', Date.parse('2026-12-13T12:07:00Z')));           // Sunday 7:07 AM
+  assert.ok(!closing.tooEarly('NHL_ML', 0));
+});
+
+test('line check: limited per day and spaced out', () => {
+  const state = {}, t0 = Date.parse('2026-12-12T22:00:00Z');
+  assert.ok(closing.closeDue(state, 'NHL', '2026-12-12', t0));
+  closing.markClose(state, 'NHL', '2026-12-12', t0);
+  assert.ok(!closing.closeDue(state, 'NHL', '2026-12-12', t0 + 30 * 60e3), 'too soon');
+  assert.ok(closing.closeDue(state, 'NHL', '2026-12-12', t0 + 100 * 60e3));
+  closing.markClose(state, 'NHL', '2026-12-12', t0 + 100 * 60e3);
+  assert.ok(!closing.closeDue(state, 'NHL', '2026-12-12', t0 + 300 * 60e3), 'max per day');
+  assert.ok(closing.closeDue(state, 'NHL', '2026-12-13', t0 + 1440 * 60e3), 'new day');
+});
+
+test('line check: only pending picks starting soon; prices saved on the same line, else the nearest', () => {
+  const now = Date.parse('2026-12-12T22:00:00Z');
+  const pick = (extra) => ({ sport: 'NHL', eventId: 'E1', playerName: 'A B', market: 'shots', side: 'over', line: 2.5, result: null, startsAt: '2026-12-13T00:00:00Z', ...extra });
+  const tracker = [pick(), pick({ result: 'hit' }), pick({ startsAt: '2026-12-13T05:00:00Z' }), pick({ startsAt: '2026-12-12T21:00:00Z' }), pick({ playerName: 'C D' })];
+  const soon = closing.pendingSoon(tracker, 'NHL', now);
+  assert.equal(soon.length, 2);
+  const rows = [
+    { eventId: 'E1', playerName: 'A B', market: 'shots', side: 'over', line: 2.5, bookOdds: -140, implied: 0.571234 },
+    { eventId: 'E1', playerName: 'A B', market: 'shots', side: 'under', line: 2.5, bookOdds: 110, implied: 0.43 },
+    { eventId: 'E1', playerName: 'C D', market: 'shots', side: 'over', line: 3.5, bookOdds: 105, implied: 0.48 },
+    { eventId: 'E1', playerName: 'C D', market: 'shots', side: 'over', line: 1.5, bookOdds: -300, implied: 0.74 },
+  ];
+  assert.equal(closing.applyPropCloses(soon, rows, now), 2);
+  assert.equal(soon[0].closeOdds, -140); assert.equal(soon[0].closeImplied, 0.5712); assert.equal(soon[0].closeLine, 2.5);
+  assert.ok([1.5, 3.5].includes(soon[1].closeLine), 'line moved: nearest line kept');
+  assert.equal(tracker[1].closeOdds, undefined, 'graded picks untouched');
+});
+
+test('line check: moneyline picks get the closing price of their side', () => {
+  const lines = [{ eventId: 'G1', home: 'BOS', away: 'LAK', homeOdds: -160, awayOdds: 140, pHome: 0.6 }];
+  const picks = [{ eventId: 'G1', team: 'LAK' }, { eventId: 'X', team: 'BOS' }, { eventId: 'Y', team: 'TOR' }];
+  assert.equal(closing.applyMlCloses(picks, lines, 0), 2);
+  assert.equal(picks[0].closeOdds, 140); assert.equal(picks[0].closeImplied, 0.4);
+  assert.equal(picks[1].closeOdds, -160);
+  assert.equal(picks[2].closeOdds, undefined);
 });

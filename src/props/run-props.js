@@ -13,8 +13,9 @@ const nhl = require('../nhl');
 const nhlProps = require('./nhlProps');
 const nflProps = require('./nfl');
 const moneyline = require('./moneyline');
+const closing = require('./closing');
 const { probToAmerican } = require('./scoring');
-const { MARKETS, SPORTS, TOP_N_DISCORD, BLEND, FILTERS, NFL_RATE, MAX_TOP_PICKS, ML } = require('./config');
+const { MARKETS, SPORTS, TOP_N_DISCORD, BLEND, FILTERS, NFL_RATE, MAX_TOP_PICKS, ML, RUN_AFTER_ET } = require('./config');
 
 const ROOT = path.join(__dirname, '..', '..');
 const PROPS_FILE = path.join(ROOT, 'data', 'props.json');
@@ -155,9 +156,30 @@ async function main() {
   console.log(`Props — ${today} · ${RUN_SPORTS.join('+')}${DRY_RUN ? ' [DRY RUN]' : ''}${SGO_KEY ? '' : ' [no odds key]'}`);
 
   const state = readJson(STATE_FILE, { done: {}, posted: {} });
-  const todo = RUN_SPORTS.filter(sp => FORCE || DRY_RUN || state.done?.[sp] !== today);
-  if (!todo.length) { console.log(`Already ran ${RUN_SPORTS.join('+')} today — nothing to do (run manually to force).`); return; }
+  // Overnight runs (GitHub's scheduler is often 10+ hours late) may not make the day's picks: see RUN_AFTER_ET
+  const early = RUN_SPORTS.filter(sp => !FORCE && !DRY_RUN && state.done?.[sp] !== today && closing.tooEarly(sp, now));
+  for (const sp of early) console.log(`[${sp}] too early (before ${RUN_AFTER_ET[sp]} ET) — today's picks wait for a later run.`);
+  const todo = RUN_SPORTS.filter(sp => !early.includes(sp) && (FORCE || DRY_RUN || state.done?.[sp] !== today));
   let tracker = readJson(TRACKER_FILE, []);
+
+  // Pre-game line check for sports whose picks are already made today
+  const closeTodo = SGO_KEY && !FORCE && !DRY_RUN ? RUN_SPORTS.filter(sp => state.done?.[sp] === today && closing.closeDue(state, sp, today, now)) : [];
+  let closed = 0;
+  for (const sp of closeTodo) {
+    try {
+      const res = await closing.check({ sport: sp, tracker, sgoKey: SGO_KEY, today, now });
+      if (!res) continue;
+      closing.markClose(state, sp, today, now);
+      closed++;
+      if (sp === 'NHL' && res.games.length) writeJson(MARKET_LOG_FILE, logMarket(readJson(MARKET_LOG_FILE, {}), res.events, res.games, today, now));
+      console.log(`[${sp}] pre-game line check: saved prices on ${res.saved} of ${res.checked} pending pick(s) · ${res.events.length} odds objects`);
+    } catch (e) { console.error(`[${sp}] pre-game line check failed:`, e.message); }
+  }
+  if (closed) { writeJson(TRACKER_FILE, tracker); writeJson(STATE_FILE, state); }
+  if (!todo.length) {
+    if (!early.length && !closed) console.log(`Already ran ${RUN_SPORTS.join('+')} today — nothing to do (run manually to force).`);
+    return;
+  }
   const prev = readJson(PROPS_FILE, {});
   const sports = prev.sports || {};
   const ran = {};

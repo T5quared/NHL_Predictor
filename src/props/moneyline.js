@@ -51,6 +51,7 @@ function build({ events, games, lastRun, today, now = Date.now() }) {
       if (edge < ML.MIN_EDGE) failed.push('edge');
       if (edge > FILTERS.MAX_EDGE) failed.push('too-good');
       if (odds < ML.MIN_ODDS || odds > ML.MAX_ODDS) failed.push('odds');
+      if (!ML.ALLOW_UNDERDOGS && odds > 0) failed.push('underdog');
       section.props.push({
         eventId: l.eventId, gameId: g.gameId, startsAt: l.startsAt, gameDate: today,
         playerName: team, playerId: team, team, opp, home, logo: logo(team),
