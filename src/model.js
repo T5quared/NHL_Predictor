@@ -20,12 +20,6 @@ const MODEL_WEIGHTS = {
   CONF_MED_THRESHOLD: 0.20,
   LEAGUE_AVG_SAVE_PCT: 0.901,
   GOALIE_SENSITIVITY: 3.0,
-  LEAGUE_AVG_PP_PCT: 0.197,
-  LEAGUE_AVG_PK_PCT: 0.798,
-  LEAGUE_AVG_PIM: 8.5,
-  PP_SENSITIVITY: 3.5,
-  PK_SENSITIVITY: 1.5,
-  PIM_SENSITIVITY: 0.02,
   BACK_TO_BACK_PENALTY: 0.20,
   INJURY_PENALTY: 0.30,
   PRIOR_GOALIE_FADE_STARTS: 15,
@@ -91,14 +85,8 @@ function calcLambda(team, isHome, opponentGoalie, opts = {}) {
   }
   lambda *= goalieAdj;
 
-  // PP / PK
-  const ppPct = team.ppPct || W.LEAGUE_AVG_PP_PCT;
-  const pkPct = team.pkPct || W.LEAGUE_AVG_PK_PCT;
-  const pim = team.pim || W.LEAGUE_AVG_PIM;
-  const ppMod = 1 + (ppPct - W.LEAGUE_AVG_PP_PCT) * W.PP_SENSITIVITY;
-  const pkMod = 1 + (pkPct - W.LEAGUE_AVG_PK_PCT) * W.PK_SENSITIVITY;
-  const pimMod = 1 - (pim - W.LEAGUE_AVG_PIM) * W.PIM_SENSITIVITY;
-  lambda *= ppMod * pkMod * pimMod;
+  // PP/PK term removed Dec 2026: no gain in a 5-season backtest; the old formula hurt accuracy with real data
+
 
   if (isHome) lambda += W.HOME_ICE_BONUS;
   if (isB2B) lambda -= W.BACK_TO_BACK_PENALTY;
@@ -141,12 +129,12 @@ function buildPrediction(game, teamStatLookup, goalieLookup, inj = {}) {
   const homeR = shrunkRatings(homeStats);
 
   const { lambda: lambdaAway } = calcLambda(
-    { seasonGF: awayR.gf, recentGF: awayStats.recentGF ?? awayR.gf, recentN: awayStats.recentN, ppPct: awayStats.ppPct, pkPct: awayStats.pkPct, pim: awayStats.pim },
+    { seasonGF: awayR.gf, recentGF: awayStats.recentGF ?? awayR.gf, recentN: awayStats.recentN },
     false, homeGoalie,
     { injuryActive: !!inj.away, isB2B: game.awayB2B, opponentGA: homeR.ga }
   );
   const { lambda: lambdaHome } = calcLambda(
-    { seasonGF: homeR.gf, recentGF: homeStats.recentGF ?? homeR.gf, recentN: homeStats.recentN, ppPct: homeStats.ppPct, pkPct: homeStats.pkPct, pim: homeStats.pim },
+    { seasonGF: homeR.gf, recentGF: homeStats.recentGF ?? homeR.gf, recentN: homeStats.recentN },
     true, awayGoalie,
     { injuryActive: !!inj.home, isB2B: game.homeB2B, opponentGA: awayR.ga }
   );

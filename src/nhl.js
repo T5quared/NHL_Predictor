@@ -63,7 +63,6 @@ async function fetchTeamStats(season) {
       gp: curGP,
       ppPct: (t.powerPlayPct || 0) / 100,
       pkPct: (t.penaltyKillPct || 0) / 100,
-      pim: W.LEAGUE_AVG_PIM,
       recentGF: null,
     };
   }

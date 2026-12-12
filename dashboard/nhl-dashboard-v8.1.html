@@ -910,12 +910,6 @@ const MODEL_WEIGHTS = {
   GOALIE_SENSITIVITY: 3.0,
 
   // Power play / penalty kill adjustment
-  LEAGUE_AVG_PP_PCT: 0.197,
-  LEAGUE_AVG_PK_PCT: 0.798,
-  LEAGUE_AVG_PIM: 8.5,
-  PP_SENSITIVITY: 3.5,   // optimizer best: 3.5
-  PK_SENSITIVITY: 1.5,
-  PIM_SENSITIVITY: 0.02,
 
   // Back-to-back fatigue penalty
   // v8: 0.10 -> 0.20 (backtest: home won 61% when only the away team was on a B2B, vs 50% baseline)
@@ -1117,7 +1111,7 @@ function scoreMatrix(lambdaA, lambdaB, maxGoals = 7) {
 //  Computes λ (expected goals) for one team in one game.
 //
 //  Inputs:
-//    team         — { seasonGF, recentGF, recentN, ppPct, pkPct, pim }
+//    team         — { seasonGF, recentGF, recentN }
 //    isHome       — boolean, adds HOME_ICE_BONUS if true
 //    opponentGoalie — { savePct } of the opposing goalie
 //    opts         — { injuryActive, isB2B, opponentGA } situational flags + opponent's shrunk GA/GP
@@ -1174,15 +1168,7 @@ function calcLambda(team, isHome, opponentGoalie, opts = {}) {
   lambda *= goalieAdj;
 
   // PP/PK adjustment
-  const ppPct = team.ppPct || W.LEAGUE_AVG_PP_PCT;
-  const pkPct = team.pkPct || W.LEAGUE_AVG_PK_PCT;
-  const pim = team.pim || W.LEAGUE_AVG_PIM;
-  const ppMod = 1 + (ppPct - W.LEAGUE_AVG_PP_PCT) * W.PP_SENSITIVITY;
-  const pkMod = 1 + (pkPct - W.LEAGUE_AVG_PK_PCT) * W.PK_SENSITIVITY;
-  const pimMod = 1 - (pim - W.LEAGUE_AVG_PIM) * W.PIM_SENSITIVITY;
-  const ppPkMod = ppMod * pkMod * pimMod;
-  factors.push({ label: 'PP/PK Efficiency', raw: `PP:${(ppPct*100).toFixed(1)}% PK:${(pkPct*100).toFixed(1)}%`, contrib: ((ppPkMod - 1) * lambda).toFixed(3), sign: ppPkMod > 1 ? 'pos' : ppPkMod < 1 ? 'neg' : 'neu' });
-  lambda *= ppPkMod;
+  // PP/PK term removed Dec 2026: a 5-season backtest showed no gain, and the old formula hurt accuracy with real data
 
   // Home ice
   let homeBonus = 0;
@@ -1544,14 +1530,14 @@ function buildPrediction(game) {
   const homeR = shrunkRatings(homeStats);
 
   const { lambda: lambdaAway, factors: factorsAway } = calcLambda(
-    { seasonGF: awayR.gf, recentGF: awayStats.recentGF ?? awayR.gf, recentN: awayStats.recentN, ppPct: awayStats.ppPct, pkPct: awayStats.pkPct, pim: awayStats.pim },
+    { seasonGF: awayR.gf, recentGF: awayStats.recentGF ?? awayR.gf, recentN: awayStats.recentN },
     false,
     homeGoalie,
     { injuryActive: awayInjury, isB2B: game.awayB2B, opponentGA: homeR.ga }
   );
 
   const { lambda: lambdaHome, factors: factorsHome } = calcLambda(
-    { seasonGF: homeR.gf, recentGF: homeStats.recentGF ?? homeR.gf, recentN: homeStats.recentN, ppPct: homeStats.ppPct, pkPct: homeStats.pkPct, pim: homeStats.pim },
+    { seasonGF: homeR.gf, recentGF: homeStats.recentGF ?? homeR.gf, recentN: homeStats.recentN },
     true,
     awayGoalie,
     { injuryActive: homeInjury, isB2B: game.homeB2B, opponentGA: awayR.ga }
@@ -1908,8 +1894,8 @@ function renderStandings() {
               <td style="color:var(--ice);font-weight:600">${t.points}</td>
               <td class="${t.gfPG > avgGF ? 'stat-good' : 'stat-bad'}">${t.gfPG.toFixed(2)}</td>
               <td class="${t.gaPG < avgGA ? 'stat-good' : 'stat-bad'}">${t.gaPG.toFixed(2)}</td>
-              <td class="${t.ppPct > W.LEAGUE_AVG_PP_PCT ? 'stat-good' : ''}">${(t.ppPct * 100).toFixed(1)}%</td>
-              <td class="${t.pkPct > W.LEAGUE_AVG_PK_PCT ? 'stat-good' : ''}">${(t.pkPct * 100).toFixed(1)}%</td>
+              <td>${(t.ppPct * 100).toFixed(1)}%</td>
+              <td>${(t.pkPct * 100).toFixed(1)}%</td>
               <td>${t.l10}</td>
               <td style="color:var(--text3)">${t.streak}</td>
             </tr>`).join('')}
@@ -1931,12 +1917,6 @@ const WEIGHT_DESCRIPTIONS = {
   HOME_ICE_BONUS: 'Goals added to home team λ. Reflects home-ice advantage (~54.5% home win rate).',
   LEAGUE_AVG_SAVE_PCT: 'League average goalie save%. Used as baseline for goalie adjustments.',
   GOALIE_SENSITIVITY: 'How strongly a goalie\'s save% difference from average scales into λ change.',
-  LEAGUE_AVG_PP_PCT: 'League average power play success rate (NHL 2023-24).',
-  LEAGUE_AVG_PK_PCT: 'League average penalty kill success rate.',
-  LEAGUE_AVG_PIM: 'League average penalty minutes per game.',
-  PP_SENSITIVITY: 'How strongly PP% above/below average scales into λ multiplier.',
-  PK_SENSITIVITY: 'How strongly PK% above/below average scales into λ multiplier.',
-  PIM_SENSITIVITY: 'How strongly raw penalty minutes deviate from average scales into λ.',
   BACK_TO_BACK_PENALTY: 'Goals subtracted from λ when a team played yesterday. v8: 0.10 → 0.20.',
   INJURY_PENALTY: 'Goals subtracted from λ when injury toggle is active (manual entry).',
   PRIOR_GOALIE_FADE_STARTS: 'Early-season blend for goalie SV%: last season\'s number fades to zero by this many starts. 0 = off.',
@@ -1979,7 +1959,6 @@ const SLIDER_CONFIGS = [
   { key: 'GOALIE_SENSITIVITY', label: 'GOALIE SENSITIVITY', min: 0, max: 8, step: 0.1 },
   { key: 'BACK_TO_BACK_PENALTY', label: 'B2B FATIGUE PENALTY', min: 0, max: 0.5, step: 0.01 },
   { key: 'INJURY_PENALTY', label: 'INJURY PENALTY', min: 0, max: 1, step: 0.05 },
-  { key: 'PP_SENSITIVITY', label: 'PP SENSITIVITY', min: 0, max: 5, step: 0.1 },
   { key: 'LEAGUE_AVG_GOALS', label: 'LEAGUE AVG GOALS', min: 2.5, max: 3.6, step: 0.01 },
   { key: 'SHRINK_GAMES', label: 'SHRINK GAMES', min: 0, max: 60, step: 1 },
   { key: 'DEFENSE_WEIGHT', label: 'DEFENSE WEIGHT', min: 0, max: 1.5, step: 0.05 },
@@ -2534,7 +2513,6 @@ function loadMockData() {
     teamStatLookup[t.abbrev] = {
       gfPG: t.gfPG, gaPG: t.gaPG,
       ppPct: t.ppPct, pkPct: t.pkPct,
-      pim: W.LEAGUE_AVG_PIM,
       recentGF: t.gfPG,
     };
   });
@@ -2745,7 +2723,7 @@ async function init() {
       // v8: raw totals for shrunkRatings(); zeroed if the feed is still showing last season
       gf: live ? t.gf : 0, ga: live ? t.ga : 0, gp: t.curGP,
       ppPct: t.ppPct, pkPct: t.pkPct,
-      pim: W.LEAGUE_AVG_PIM, recentGF: null,
+      recentGF: null,
     };
   });
 
