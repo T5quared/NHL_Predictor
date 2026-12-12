@@ -215,6 +215,7 @@ function flag(p) {
   const f = p.failed || [];
   if (f.includes('role')) return '<div class="flag">⚠ Line far from his history — likely role/injury change</div>';
   if (f.includes('too-good')) return '<div class="flag">⚠ Edge too big — books likely know something</div>';
+  if (f.includes('underdog')) return '<div class="flag">Underdog — paused as a value pick (6-21 through Dec 11)</div>';
   return '';
 }
 
