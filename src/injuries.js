@@ -13,7 +13,8 @@
 //  v8.2: skaters only count while their absence is recent. A skater who has
 //  missed more than MAX_GAMES_MISSED of his team's games this season is
 //  already missing from the team's GF/GA, so penalising again double-counts.
-//  (Goalies are unchanged: the model keeps using the injured starter's SV%.)
+//  v8.3: the model now picks a healthy goalie (src/goalies.js), so the goalie
+//  it uses is never on the out list and no longer switches the toggle on.
 // ════════════════════════════════════════════════════════════════════
 const { API_WEB, API_STATS, fetchJson } = require('./nhl');
 
@@ -84,8 +85,10 @@ async function fetchSkaterToi(season) {
   return byId;
 }
 
+const rosterCache = new Map();
 async function fetchRoster(abbrev) {
-  const data = await fetchJson(`${API_WEB}/roster/${abbrev}/current`);
+  if (!rosterCache.has(abbrev)) rosterCache.set(abbrev, fetchJson(`${API_WEB}/roster/${abbrev}/current`).catch(e => { rosterCache.delete(abbrev); throw e; }));
+  const data = await rosterCache.get(abbrev);
   const one = (p, pos) => ({ id: p.id, name: `${p.firstName?.default || ''} ${p.lastName?.default || ''}`.trim(), pos });
   return [
     ...(data.forwards || []).map(p => one(p, 'F')),
@@ -147,17 +150,29 @@ function evaluateTeam(abbrev, injured, roster, curToi, priorToi, starterName, te
   return { active: players.length > 0, players, skipped, outCount: out.length };
 }
 
-// Everything for today's slate. Never throws: if the feed is down, no toggles are applied.
-async function autoInjuries(teams, { season, prior, teamStats, goalies }) {
-  const result = { byTeam: {}, warning: null, feedTimestamp: null };
+// The injury feed keyed by NHL abbreviation. Never throws: { feed, warning }.
+async function loadInjuryFeed(teamStats) {
   try {
     const nameToAbbrev = {};
     for (const [abbrev, t] of Object.entries(teamStats)) if (t.name) nameToAbbrev[norm(t.name)] = abbrev;
     const feed = await fetchInjuryFeed(nameToAbbrev);
-    result.feedTimestamp = feed.timestamp;
-    if (feed.ageHours != null && feed.ageHours > INJURY_RULES.STALE_HOURS)
-      result.warning = `injury feed last updated ${Math.round(feed.ageHours / 24)} days ago`;
+    const warning = (feed.ageHours != null && feed.ageHours > INJURY_RULES.STALE_HOURS)
+      ? `injury feed last updated ${Math.round(feed.ageHours / 24)} days ago` : null;
+    return { feed, warning };
+  } catch (e) {
+    return { feed: null, warning: `injury feed unavailable — no injury toggles applied (${e.message})` };
+  }
+}
 
+// Everything for today's slate. Never throws: if the feed is down, no toggles are applied.
+// `feedResult` = loadInjuryFeed's answer, when already loaded.
+async function autoInjuries(teams, { season, prior, teamStats, goalies, feedResult = null }) {
+  const result = { byTeam: {}, warning: null, feedTimestamp: null };
+  const { feed, warning } = feedResult || await loadInjuryFeed(teamStats);
+  result.warning = warning;
+  if (!feed) return result;
+  result.feedTimestamp = feed.timestamp;
+  try {
     const [curToi, priorToi] = await Promise.all([fetchSkaterToi(season), fetchSkaterToi(prior)]);
     for (const abbrev of teams) {
       try {
@@ -168,9 +183,9 @@ async function autoInjuries(teams, { season, prior, teamStats, goalies }) {
       }
     }
   } catch (e) {
-    result.warning = `injury feed unavailable — no injury toggles applied (${e.message})`;
+    result.warning = `ice-time stats unavailable — no injury toggles applied (${e.message})`;
   }
   return result;
 }
 
-module.exports = { INJURY_RULES, autoInjuries, evaluateTeam, blendedToi, sameName, norm };
+module.exports = { INJURY_RULES, autoInjuries, loadInjuryFeed, fetchRoster, evaluateTeam, blendedToi, sameName, norm };

@@ -1,6 +1,6 @@
 # NHL Predictor
 
-Runs the v8.2 prediction model every day on GitHub, sets the injury toggle automatically,
+Runs the v8.3 prediction model every day on GitHub, sets the injury toggle automatically,
 posts the picks to Discord and saves picks and results in this repo. Nothing needs to be
 running on your PC.
 
@@ -22,16 +22,38 @@ Until that secret exists, runs fail on purpose and nothing is posted or saved.
 Each run:
 
 1. Fills in final scores for earlier picks.
-2. Predicts today's games with the v8.2 model (v8.1 maths + smarter injury toggle).
+2. Picks tonight's starting goalie for each team, then predicts today's games with the v8.3 model
+   (v8.1 maths + smarter injury toggle + automatic starting goalie).
 3. Posts to Discord, in the same format as the dashboard's Send to Discord button, plus a line
    naming the players behind each 🏥 and a results line.
 4. Saves to `data/tracker.json` (same fields as the dashboard tracker) and `data/last-run.json`
    (every input behind today's numbers).
 
+## Automatic starting goalie (v8.3)
+
+Each team's goalie is chosen automatically every run; nothing needs checking by hand.
+
+1. **Daily Faceoff's starting-goalie report** (dailyfaceoff.com/starting-goalies): Confirmed, Likely or
+   their projection, unless that goalie is listed out on the injury feed.
+2. If there is no report: the team's healthy goalie with the most starts this season. On the second night of
+   a back-to-back, if last night's starter is that goalie, his partner is used instead.
+3. The chosen goalie's own save % goes into the model (blended with last season over his first 15 starts;
+   league average if he has no NHL record). Until v8.2 the season leader was used every night, even when injured.
+
+The Discord post lists each goalie: ✅ confirmed, ☑️ likely, ❔ projected. Later runs the same day check the
+report again: if a **confirmed** goalie differs from the one a pick used, the pick is recalculated, the tracker
+entry is updated (the morning numbers are kept in `origPredWinner` / `origWinPct*`) and a 🔄 Goalie change line
+is posted. When each game is graded, the real starters are read from the NHL boxscore and saved
+(`actualGoalieAway/Home`, `goalieOkAway/Home`); the results line shows the season's goalie-call record.
+
+The props run also saves the latest pre-game moneyline for every NHL game to `data/market-log.json`,
+so the model can be compared with the market in reviews.
+
 ## Automatic injury toggle
 
 A team's toggle is on when a player listed as out is one of its top 6 forwards or top 4
-defensemen by ice time, or its starting goalie. Rules are in `INJURY_RULES` at the top of
+defensemen by ice time. (Since v8.3 an injured goalie is replaced instead, so goalies no longer switch the
+toggle on.) Rules are in `INJURY_RULES` at the top of
 `src/injuries.js`.
 
 - Injury list: ESPN's public NHL injuries feed (unofficial).
