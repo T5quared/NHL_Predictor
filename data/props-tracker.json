@@ -10255,7 +10255,11 @@
   "consistent": true,
   "loggedAt": "2026-12-13T17:15:16.997Z",
   "actual": null,
-  "result": null
+  "result": null,
+  "closeLine": 2.5,
+  "closeOdds": -161,
+  "closeImplied": 0.5763,
+  "closeAt": "2026-12-13T18:07:11.850Z"
  },
  {
   "date": "2026-12-13",
@@ -10336,7 +10340,11 @@
   "consistent": true,
   "loggedAt": "2026-12-13T17:15:16.997Z",
   "actual": null,
-  "result": null
+  "result": null,
+  "closeLine": 0.5,
+  "closeOdds": -224,
+  "closeImplied": 0.6516,
+  "closeAt": "2026-12-13T18:07:11.850Z"
  },
  {
   "date": "2026-12-13",
@@ -10417,7 +10425,11 @@
   "consistent": true,
   "loggedAt": "2026-12-13T17:15:16.997Z",
   "actual": null,
-  "result": null
+  "result": null,
+  "closeLine": 0.5,
+  "closeOdds": -142,
+  "closeImplied": 0.5475,
+  "closeAt": "2026-12-13T18:07:11.850Z"
  },
  {
   "date": "2026-12-13",
@@ -10444,7 +10456,11 @@
   "consistent": true,
   "loggedAt": "2026-12-13T17:15:16.997Z",
   "actual": null,
-  "result": null
+  "result": null,
+  "closeLine": 1.5,
+  "closeOdds": -175,
+  "closeImplied": 0.5941,
+  "closeAt": "2026-12-13T18:07:11.850Z"
  },
  {
   "date": "2026-12-13",
