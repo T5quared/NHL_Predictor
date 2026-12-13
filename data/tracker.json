@@ -19346,10 +19346,10 @@
     "away": "CBJ",
     "home": "NYR",
     "predWinner": "NYR",
-    "predGoalsAway": 2.8,
-    "predGoalsHome": 2.8,
-    "winPctAway": 50,
-    "winPctHome": 50,
+    "predGoalsAway": 2.7,
+    "predGoalsHome": 2.9,
+    "winPctAway": 47,
+    "winPctHome": 53,
     "confidence": "LOW CONFIDENCE",
     "confidenceCls": "conf-low",
     "modelVer": "v8.3",
@@ -19372,26 +19372,30 @@
         "gamesMissed": 10
       }
     ],
-    "goalieAway": "Cam Talbot",
-    "goalieHome": "Joonas Korpisalo",
+    "goalieAway": "Jet Greaves",
+    "goalieHome": "Dylan Garand",
     "goalieInfoAway": {
-      "name": "Cam Talbot",
+      "name": "Jet Greaves",
       "source": "report",
-      "status": "Unconfirmed",
-      "savePct": 0.904
+      "status": "Confirmed",
+      "savePct": 0.894
     },
     "goalieInfoHome": {
-      "name": "Joonas Korpisalo",
+      "name": "Dylan Garand",
       "source": "report",
-      "status": "Unconfirmed",
-      "savePct": 0.893
+      "status": "Confirmed",
+      "savePct": 0.901
     },
     "actualGoalsAway": null,
     "actualGoalsHome": null,
     "actualWinner": null,
     "hit": null,
     "mae": null,
-    "saved": false
+    "saved": false,
+    "origPredWinner": "NYR",
+    "origWinPctAway": 50,
+    "origWinPctHome": 50,
+    "goalieUpdatedAt": "2026-12-13T22:30:30.432Z"
   },
   {
     "gameId": 2026020529,
@@ -19399,10 +19403,10 @@
     "away": "ANA",
     "home": "TOR",
     "predWinner": "ANA",
-    "predGoalsAway": 3.5,
-    "predGoalsHome": 3.1,
-    "winPctAway": 56,
-    "winPctHome": 44,
+    "predGoalsAway": 3.8,
+    "predGoalsHome": 3.3,
+    "winPctAway": 57,
+    "winPctHome": 43,
     "confidence": "LOW CONFIDENCE",
     "confidenceCls": "conf-low",
     "modelVer": "v8.3",
@@ -19432,26 +19436,30 @@
       }
     ],
     "injSkippedHome": [],
-    "goalieAway": "Ville Husso",
-    "goalieHome": "Anthony Stolarz",
+    "goalieAway": "Lukas Dostal",
+    "goalieHome": "Sergei Bobrovsky",
     "goalieInfoAway": {
-      "name": "Ville Husso",
+      "name": "Lukas Dostal",
       "source": "report",
       "status": "Unconfirmed",
-      "savePct": 0.872
+      "savePct": 0.847
     },
     "goalieInfoHome": {
-      "name": "Anthony Stolarz",
+      "name": "Sergei Bobrovsky",
       "source": "report",
-      "status": "Unconfirmed",
-      "savePct": 0.907
+      "status": "Confirmed",
+      "savePct": 0.88
     },
     "actualGoalsAway": null,
     "actualGoalsHome": null,
     "actualWinner": null,
     "hit": null,
     "mae": null,
-    "saved": false
+    "saved": false,
+    "origPredWinner": "ANA",
+    "origWinPctAway": 56,
+    "origWinPctHome": 44,
+    "goalieUpdatedAt": "2026-12-13T22:30:30.433Z"
   },
   {
     "gameId": 2026020530,

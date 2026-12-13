@@ -82,10 +82,10 @@
       "away": "CBJ",
       "home": "NYR",
       "pick": "NYR",
-      "winPctAway": 0.49738938748952033,
-      "winPctHome": 0.5026106125104797,
-      "lambdaAway": 2.8103014289398422,
-      "lambdaHome": 2.8262035253550297,
+      "winPctAway": 0.4727005504470352,
+      "winPctHome": 0.5272994495529648,
+      "lambdaAway": 2.740600439635109,
+      "lambdaHome": 2.907160444991124,
       "confidence": "LOW CONFIDENCE",
       "awayB2B": true,
       "homeB2B": false,
@@ -116,24 +116,24 @@
         "recentN": 10
       },
       "awayGoalie": {
-        "id": 8475660,
-        "name": "Cam Talbot",
-        "savePct": 0.90358,
-        "rawSavePct": 0.90358,
-        "priorWt": 0,
-        "gs": 16,
+        "id": 8482982,
+        "name": "Jet Greaves",
+        "savePct": 0.893758,
+        "rawSavePct": 0.89276,
+        "priorWt": 0.06666666666666665,
+        "gs": 14,
         "source": "report",
-        "status": "Unconfirmed"
+        "status": "Confirmed"
       },
       "homeGoalie": {
-        "id": 8476914,
-        "name": "Joonas Korpisalo",
-        "savePct": 0.89271,
-        "rawSavePct": 0.89169,
-        "priorWt": 0.4,
-        "gs": 9,
+        "id": 8482193,
+        "name": "Dylan Garand",
+        "savePct": 0.90062,
+        "rawSavePct": 0.90062,
+        "priorWt": 0,
+        "gs": 17,
         "source": "report",
-        "status": "Unconfirmed"
+        "status": "Confirmed"
       }
     },
     {
@@ -141,10 +141,10 @@
       "away": "ANA",
       "home": "TOR",
       "pick": "ANA",
-      "winPctAway": 0.5614234405743526,
-      "winPctHome": 0.43857655942564744,
-      "lambdaAway": 3.50576127642495,
-      "lambdaHome": 3.10071420435145,
+      "winPctAway": 0.5693589037584451,
+      "winPctHome": 0.4306410962415549,
+      "lambdaAway": 3.815090327424789,
+      "lambdaHome": 3.339384334011989,
       "confidence": "LOW CONFIDENCE",
       "awayB2B": true,
       "homeB2B": true,
@@ -175,24 +175,24 @@
         "recentN": 10
       },
       "awayGoalie": {
-        "id": 8478024,
-        "name": "Ville Husso",
-        "savePct": 0.871956,
-        "rawSavePct": 0.864,
-        "priorWt": 0.4,
-        "gs": 9,
+        "id": 8480843,
+        "name": "Lukas Dostal",
+        "savePct": 0.84725,
+        "rawSavePct": 0.84725,
+        "priorWt": 0,
+        "gs": 17,
         "source": "report",
         "status": "Unconfirmed"
       },
       "homeGoalie": {
-        "id": 8476932,
-        "name": "Anthony Stolarz",
-        "savePct": 0.90692,
-        "rawSavePct": 0.90692,
+        "id": 8475683,
+        "name": "Sergei Bobrovsky",
+        "savePct": 0.87959,
+        "rawSavePct": 0.87959,
         "priorWt": 0,
-        "gs": 16,
+        "gs": 17,
         "source": "report",
-        "status": "Unconfirmed"
+        "status": "Confirmed"
       }
     },
     {
