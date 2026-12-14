@@ -19669,12 +19669,12 @@
     "away": "EDM",
     "home": "MTL",
     "predWinner": "EDM",
-    "predGoalsAway": 3.2,
+    "predGoalsAway": 3.6,
     "predGoalsHome": 2.4,
-    "winPctAway": 64,
-    "winPctHome": 36,
-    "confidence": "MEDIUM CONFIDENCE",
-    "confidenceCls": "conf-med",
+    "winPctAway": 69,
+    "winPctHome": 31,
+    "confidence": "HIGH CONFIDENCE",
+    "confidenceCls": "conf-high",
     "modelVer": "v8.3",
     "gpAway": 35,
     "gpHome": 34,
@@ -19703,7 +19703,7 @@
       }
     ],
     "goalieAway": "Devon Levi",
-    "goalieHome": "Jacob Fowler",
+    "goalieHome": "Jakub Dobes",
     "goalieInfoAway": {
       "name": "Devon Levi",
       "source": "report",
@@ -19711,17 +19711,21 @@
       "savePct": 0.907
     },
     "goalieInfoHome": {
-      "name": "Jacob Fowler",
+      "name": "Jakub Dobes",
       "source": "report",
-      "status": "Unconfirmed",
-      "savePct": 0.907
+      "status": "Confirmed",
+      "savePct": 0.871
     },
     "actualGoalsAway": null,
     "actualGoalsHome": null,
     "actualWinner": null,
     "hit": null,
     "mae": null,
-    "saved": false
+    "saved": false,
+    "origPredWinner": "EDM",
+    "origWinPctAway": 64,
+    "origWinPctHome": 36,
+    "goalieUpdatedAt": "2026-12-14T16:07:28.884Z"
   },
   {
     "gameId": 2026020534,

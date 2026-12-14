@@ -141,11 +141,11 @@
       "away": "EDM",
       "home": "MTL",
       "pick": "EDM",
-      "winPctAway": 0.6368405370335952,
-      "winPctHome": 0.36315946296640483,
-      "lambdaAway": 3.2360839268518515,
+      "winPctAway": 0.6851820646797842,
+      "winPctHome": 0.3148179353202159,
+      "lambdaAway": 3.5879007535185186,
       "lambdaHome": 2.388590591452992,
-      "confidence": "MEDIUM CONFIDENCE",
+      "confidence": "HIGH CONFIDENCE",
       "awayB2B": false,
       "homeB2B": false,
       "injAway": false,
@@ -185,14 +185,14 @@
         "status": "Unconfirmed"
       },
       "homeGoalie": {
-        "id": 8484170,
-        "name": "Jacob Fowler",
-        "savePct": 0.90673,
-        "rawSavePct": 0.90673,
-        "priorWt": 0,
-        "gs": 21,
+        "id": 8482487,
+        "name": "Jakub Dobes",
+        "savePct": 0.871114,
+        "rawSavePct": 0.86645,
+        "priorWt": 0.1333333333333333,
+        "gs": 13,
         "source": "report",
-        "status": "Unconfirmed"
+        "status": "Confirmed"
       }
     },
     {
