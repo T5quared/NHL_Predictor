@@ -19623,16 +19623,16 @@
     "away": "FLA",
     "home": "PHI",
     "predWinner": "FLA",
-    "predGoalsAway": 3.6,
-    "predGoalsHome": 2.8,
-    "winPctAway": 62,
-    "winPctHome": 38,
-    "confidence": "MEDIUM CONFIDENCE",
-    "confidenceCls": "conf-med",
+    "predGoalsAway": 3.3,
+    "predGoalsHome": 3,
+    "winPctAway": 56,
+    "winPctHome": 44,
+    "confidence": "LOW CONFIDENCE",
+    "confidenceCls": "conf-low",
     "modelVer": "v8.3",
     "gpAway": 33,
     "gpHome": 34,
-    "injAway": false,
+    "injAway": true,
     "injHome": false,
     "auto": true,
     "injuryMode": "auto",
@@ -19642,18 +19642,18 @@
     "injPlayersHome": [],
     "injSkippedAway": [],
     "injSkippedHome": [],
-    "goalieAway": "Jacob Markstrom",
+    "goalieAway": "Akira Schmid",
     "goalieHome": "Joseph Woll",
     "goalieInfoAway": {
-      "name": "Jacob Markstrom",
+      "name": "Akira Schmid",
       "source": "report",
-      "status": "Unconfirmed",
-      "savePct": 0.904
+      "status": "Confirmed",
+      "savePct": 0.889
     },
     "goalieInfoHome": {
       "name": "Joseph Woll",
       "source": "report",
-      "status": "Unconfirmed",
+      "status": "Confirmed",
       "savePct": 0.892
     },
     "actualGoalsAway": null,
@@ -19661,7 +19661,11 @@
     "actualWinner": null,
     "hit": null,
     "mae": null,
-    "saved": false
+    "saved": false,
+    "origPredWinner": "FLA",
+    "origWinPctAway": 62,
+    "origWinPctHome": 38,
+    "goalieUpdatedAt": "2026-12-14T22:30:23.224Z"
   },
   {
     "gameId": 2026020533,
@@ -19767,25 +19771,29 @@
       }
     ],
     "goalieAway": "Karel Vejmelka",
-    "goalieHome": "Ilya Nabokov",
+    "goalieHome": "Scott Wedgewood",
     "goalieInfoAway": {
       "name": "Karel Vejmelka",
       "source": "report",
-      "status": "Unconfirmed",
+      "status": "Likely",
       "savePct": 0.882
     },
     "goalieInfoHome": {
-      "name": "Ilya Nabokov",
+      "name": "Scott Wedgewood",
       "source": "report",
-      "status": "Unconfirmed",
-      "savePct": 0.902
+      "status": "Confirmed",
+      "savePct": 0.904
     },
     "actualGoalsAway": null,
     "actualGoalsHome": null,
     "actualWinner": null,
     "hit": null,
     "mae": null,
-    "saved": false
+    "saved": false,
+    "origPredWinner": "COL",
+    "origWinPctAway": 34,
+    "origWinPctHome": 66,
+    "goalieUpdatedAt": "2026-12-14T22:30:23.224Z"
   },
   {
     "gameId": 2026020535,

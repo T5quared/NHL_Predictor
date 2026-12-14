@@ -82,14 +82,14 @@
       "away": "FLA",
       "home": "PHI",
       "pick": "FLA",
-      "winPctAway": 0.623063094494512,
-      "winPctHome": 0.376936905505488,
-      "lambdaAway": 3.6395117672418418,
-      "lambdaHome": 2.827456352470032,
-      "confidence": "MEDIUM CONFIDENCE",
+      "winPctAway": 0.5599358525703017,
+      "winPctHome": 0.44006414742969835,
+      "lambdaAway": 3.339511767241842,
+      "lambdaHome": 2.953443051510509,
+      "confidence": "LOW CONFIDENCE",
       "awayB2B": false,
       "homeB2B": false,
-      "injAway": false,
+      "injAway": true,
       "injHome": false,
       "awayStats": {
         "name": "Florida Panthers",
@@ -116,14 +116,14 @@
         "recentN": 10
       },
       "awayGoalie": {
-        "id": 8474593,
-        "name": "Jacob Markstrom",
-        "savePct": 0.9038,
-        "rawSavePct": 0.9038,
-        "priorWt": 0,
-        "gs": 20,
+        "id": 8481033,
+        "name": "Akira Schmid",
+        "savePct": 0.8885320000000001,
+        "rawSavePct": 0.88753,
+        "priorWt": 0.19999999999999996,
+        "gs": 12,
         "source": "report",
-        "status": "Unconfirmed"
+        "status": "Confirmed"
       },
       "homeGoalie": {
         "id": 8479361,
@@ -133,7 +133,7 @@
         "priorWt": 0,
         "gs": 19,
         "source": "report",
-        "status": "Unconfirmed"
+        "status": "Confirmed"
       }
     },
     {
@@ -200,9 +200,9 @@
       "away": "UTA",
       "home": "COL",
       "pick": "COL",
-      "winPctAway": 0.3425209700890427,
-      "winPctHome": 0.6574790299109573,
-      "lambdaAway": 3.126773508072175,
+      "winPctAway": 0.33949350115193777,
+      "winPctHome": 0.6605064988480622,
+      "lambdaAway": 3.1057373223025793,
       "lambdaHome": 4.244428859686609,
       "confidence": "MEDIUM CONFIDENCE",
       "awayB2B": false,
@@ -241,17 +241,17 @@
         "priorWt": 0,
         "gs": 22,
         "source": "report",
-        "status": "Unconfirmed"
+        "status": "Likely"
       },
       "homeGoalie": {
-        "id": 8484996,
-        "name": "Ilya Nabokov",
-        "savePct": 0.90188,
-        "rawSavePct": 0.9054,
-        "priorWt": 0.8,
-        "gs": 3,
+        "id": 8475809,
+        "name": "Scott Wedgewood",
+        "savePct": 0.9041166666666667,
+        "rawSavePct": 0.89552,
+        "priorWt": 0.33333333333333337,
+        "gs": 10,
         "source": "report",
-        "status": "Unconfirmed"
+        "status": "Confirmed"
       }
     },
     {
