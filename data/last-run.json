@@ -82,11 +82,11 @@
       "away": "CGY",
       "home": "BUF",
       "pick": "BUF",
-      "winPctAway": 0.43179528991018545,
-      "winPctHome": 0.5682047100898145,
-      "lambdaAway": 2.8924219239889624,
-      "lambdaHome": 3.3298177478318927,
-      "confidence": "LOW CONFIDENCE",
+      "winPctAway": 0.3978259183394812,
+      "winPctHome": 0.6021740816605188,
+      "lambdaAway": 2.869454676996543,
+      "lambdaHome": 3.537612385376912,
+      "confidence": "MEDIUM CONFIDENCE",
       "awayB2B": false,
       "homeB2B": true,
       "injAway": false,
@@ -116,24 +116,24 @@
         "recentN": 10
       },
       "awayGoalie": {
-        "id": 8482445,
-        "name": "Devin Cooley",
-        "savePct": 0.8976,
-        "rawSavePct": 0.8976,
+        "id": 8481692,
+        "name": "Dustin Wolf",
+        "savePct": 0.87884,
+        "rawSavePct": 0.87884,
         "priorWt": 0,
-        "gs": 16,
+        "gs": 17,
         "source": "report",
-        "status": "Unconfirmed"
+        "status": "Confirmed"
       },
       "homeGoalie": {
-        "id": 8481551,
-        "name": "Colten Ellis",
-        "savePct": 0.882214,
-        "rawSavePct": 0.87455,
-        "priorWt": 0.2666666666666667,
-        "gs": 11,
+        "id": 8480045,
+        "name": "Ukko-Pekka Luukkonen",
+        "savePct": 0.88501,
+        "rawSavePct": 0.88501,
+        "priorWt": 0,
+        "gs": 18,
         "source": "report",
-        "status": "Unconfirmed"
+        "status": "Likely"
       }
     },
     {
@@ -141,10 +141,10 @@
       "away": "NYR",
       "home": "NJD",
       "pick": "NJD",
-      "winPctAway": 0.26848487994416925,
-      "winPctHome": 0.7315151200558307,
+      "winPctAway": 0.25338868588129904,
+      "winPctHome": 0.746611314118701,
       "lambdaAway": 2.519039165413826,
-      "lambdaHome": 4.131292978229319,
+      "lambdaHome": 4.267964645500726,
       "confidence": "HIGH CONFIDENCE",
       "awayB2B": false,
       "homeB2B": false,
@@ -175,14 +175,14 @@
         "recentN": 10
       },
       "awayGoalie": {
-        "id": 8482193,
-        "name": "Dylan Garand",
-        "savePct": 0.90316,
-        "rawSavePct": 0.90316,
-        "priorWt": 0,
-        "gs": 18,
+        "id": 8476914,
+        "name": "Joonas Korpisalo",
+        "savePct": 0.89271,
+        "rawSavePct": 0.89169,
+        "priorWt": 0.4,
+        "gs": 9,
         "source": "report",
-        "status": "Unconfirmed"
+        "status": "Confirmed"
       },
       "homeGoalie": {
         "id": 8476945,
@@ -192,7 +192,7 @@
         "priorWt": 0,
         "gs": 17,
         "source": "report",
-        "status": "Unconfirmed"
+        "status": "Likely"
       }
     },
     {
@@ -200,9 +200,9 @@
       "away": "TBL",
       "home": "PIT",
       "pick": "PIT",
-      "winPctAway": 0.45851557921609487,
-      "winPctHome": 0.5414844207839051,
-      "lambdaAway": 2.877844649916266,
+      "winPctAway": 0.47885830244257077,
+      "winPctHome": 0.5211416975574292,
+      "lambdaAway": 3.004700916769008,
       "lambdaHome": 3.13893402521073,
       "confidence": "LOW CONFIDENCE",
       "awayB2B": false,
@@ -244,14 +244,14 @@
         "status": "Unconfirmed"
       },
       "homeGoalie": {
-        "id": 8483703,
-        "name": "Sergei Murashov",
-        "savePct": 0.8935613333333334,
-        "rawSavePct": 0.89303,
-        "priorWt": 0.06666666666666665,
-        "gs": 14,
+        "id": 8481668,
+        "name": "Arturs Silovs",
+        "savePct": 0.87854,
+        "rawSavePct": 0.87854,
+        "priorWt": 0,
+        "gs": 19,
         "source": "report",
-        "status": "Unconfirmed"
+        "status": "Confirmed"
       }
     },
     {
@@ -318,11 +318,11 @@
       "away": "LAK",
       "home": "DET",
       "pick": "LAK",
-      "winPctAway": 0.6082616129400643,
-      "winPctHome": 0.3917383870599357,
-      "lambdaAway": 3.438633183017753,
-      "lambdaHome": 2.741926601260356,
-      "confidence": "MEDIUM CONFIDENCE",
+      "winPctAway": 0.5770389626725352,
+      "winPctHome": 0.4229610373274648,
+      "lambdaAway": 3.368563201384615,
+      "lambdaHome": 2.8731755155424072,
+      "confidence": "LOW CONFIDENCE",
       "awayB2B": false,
       "homeB2B": false,
       "injAway": false,
@@ -352,24 +352,24 @@
         "recentN": 10
       },
       "awayGoalie": {
-        "id": 8476341,
-        "name": "Anton Forsberg",
-        "savePct": 0.9058393333333333,
-        "rawSavePct": 0.90445,
-        "priorWt": 0.2666666666666667,
-        "gs": 11,
+        "id": 8475311,
+        "name": "Darcy Kuemper",
+        "savePct": 0.88952,
+        "rawSavePct": 0.88952,
+        "priorWt": 0,
+        "gs": 19,
         "source": "report",
-        "status": "Unconfirmed"
+        "status": "Likely"
       },
       "homeGoalie": {
-        "id": 8480193,
-        "name": "Daniil Tarasov",
-        "savePct": 0.8938233333333333,
-        "rawSavePct": 0.89373,
-        "priorWt": 0.06666666666666665,
-        "gs": 14,
+        "id": 8485545,
+        "name": "Michal Postava",
+        "savePct": 0.9007620000000001,
+        "rawSavePct": 0.89743,
+        "priorWt": 0.9333333333333333,
+        "gs": 1,
         "source": "report",
-        "status": "Unconfirmed"
+        "status": "Confirmed"
       }
     },
     {

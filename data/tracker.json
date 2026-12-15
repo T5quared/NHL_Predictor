@@ -19960,11 +19960,11 @@
     "home": "BUF",
     "predWinner": "BUF",
     "predGoalsAway": 2.9,
-    "predGoalsHome": 3.3,
-    "winPctAway": 43,
-    "winPctHome": 57,
-    "confidence": "LOW CONFIDENCE",
-    "confidenceCls": "conf-low",
+    "predGoalsHome": 3.5,
+    "winPctAway": 40,
+    "winPctHome": 60,
+    "confidence": "MEDIUM CONFIDENCE",
+    "confidenceCls": "conf-med",
     "modelVer": "v8.3",
     "gpAway": 34,
     "gpHome": 33,
@@ -20005,26 +20005,30 @@
         "gamesMissed": 8
       }
     ],
-    "goalieAway": "Devin Cooley",
-    "goalieHome": "Colten Ellis",
+    "goalieAway": "Dustin Wolf",
+    "goalieHome": "Ukko-Pekka Luukkonen",
     "goalieInfoAway": {
-      "name": "Devin Cooley",
+      "name": "Dustin Wolf",
       "source": "report",
-      "status": "Unconfirmed",
-      "savePct": 0.898
+      "status": "Confirmed",
+      "savePct": 0.879
     },
     "goalieInfoHome": {
-      "name": "Colten Ellis",
+      "name": "Ukko-Pekka Luukkonen",
       "source": "report",
-      "status": "Unconfirmed",
-      "savePct": 0.882
+      "status": "Likely",
+      "savePct": 0.885
     },
     "actualGoalsAway": null,
     "actualGoalsHome": null,
     "actualWinner": null,
     "hit": null,
     "mae": null,
-    "saved": false
+    "saved": false,
+    "origPredWinner": "BUF",
+    "origWinPctAway": 43,
+    "origWinPctHome": 57,
+    "goalieUpdatedAt": "2026-12-15T22:30:26.725Z"
   },
   {
     "gameId": 2026020539,
@@ -20033,9 +20037,9 @@
     "home": "NJD",
     "predWinner": "NJD",
     "predGoalsAway": 2.5,
-    "predGoalsHome": 4.1,
-    "winPctAway": 27,
-    "winPctHome": 73,
+    "predGoalsHome": 4.3,
+    "winPctAway": 25,
+    "winPctHome": 75,
     "confidence": "HIGH CONFIDENCE",
     "confidenceCls": "conf-high",
     "modelVer": "v8.3",
@@ -20078,18 +20082,18 @@
         "gamesMissed": 33
       }
     ],
-    "goalieAway": "Dylan Garand",
+    "goalieAway": "Joonas Korpisalo",
     "goalieHome": "Connor Hellebuyck",
     "goalieInfoAway": {
-      "name": "Dylan Garand",
+      "name": "Joonas Korpisalo",
       "source": "report",
-      "status": "Unconfirmed",
-      "savePct": 0.903
+      "status": "Confirmed",
+      "savePct": 0.893
     },
     "goalieInfoHome": {
       "name": "Connor Hellebuyck",
       "source": "report",
-      "status": "Unconfirmed",
+      "status": "Likely",
       "savePct": 0.911
     },
     "actualGoalsAway": null,
@@ -20097,7 +20101,11 @@
     "actualWinner": null,
     "hit": null,
     "mae": null,
-    "saved": false
+    "saved": false,
+    "origPredWinner": "NJD",
+    "origWinPctAway": 27,
+    "origWinPctHome": 73,
+    "goalieUpdatedAt": "2026-12-15T22:30:26.725Z"
   },
   {
     "gameId": 2026020540,
@@ -20105,10 +20113,10 @@
     "away": "TBL",
     "home": "PIT",
     "predWinner": "PIT",
-    "predGoalsAway": 2.9,
+    "predGoalsAway": 3,
     "predGoalsHome": 3.1,
-    "winPctAway": 46,
-    "winPctHome": 54,
+    "winPctAway": 48,
+    "winPctHome": 52,
     "confidence": "LOW CONFIDENCE",
     "confidenceCls": "conf-low",
     "modelVer": "v8.3",
@@ -20139,7 +20147,7 @@
       }
     ],
     "goalieAway": "Andrei Vasilevskiy",
-    "goalieHome": "Sergei Murashov",
+    "goalieHome": "Arturs Silovs",
     "goalieInfoAway": {
       "name": "Andrei Vasilevskiy",
       "source": "report",
@@ -20147,17 +20155,21 @@
       "savePct": 0.899
     },
     "goalieInfoHome": {
-      "name": "Sergei Murashov",
+      "name": "Arturs Silovs",
       "source": "report",
-      "status": "Unconfirmed",
-      "savePct": 0.894
+      "status": "Confirmed",
+      "savePct": 0.879
     },
     "actualGoalsAway": null,
     "actualGoalsHome": null,
     "actualWinner": null,
     "hit": null,
     "mae": null,
-    "saved": false
+    "saved": false,
+    "origPredWinner": "PIT",
+    "origWinPctAway": 46,
+    "origWinPctHome": 54,
+    "goalieUpdatedAt": "2026-12-15T22:30:26.725Z"
   },
   {
     "gameId": 2026020541,
@@ -20212,11 +20224,11 @@
     "home": "DET",
     "predWinner": "LAK",
     "predGoalsAway": 3.4,
-    "predGoalsHome": 2.7,
-    "winPctAway": 61,
-    "winPctHome": 39,
-    "confidence": "MEDIUM CONFIDENCE",
-    "confidenceCls": "conf-med",
+    "predGoalsHome": 2.9,
+    "winPctAway": 58,
+    "winPctHome": 42,
+    "confidence": "LOW CONFIDENCE",
+    "confidenceCls": "conf-low",
     "modelVer": "v8.3",
     "gpAway": 30,
     "gpHome": 32,
@@ -20230,26 +20242,30 @@
     "injPlayersHome": [],
     "injSkippedAway": [],
     "injSkippedHome": [],
-    "goalieAway": "Anton Forsberg",
-    "goalieHome": "Daniil Tarasov",
+    "goalieAway": "Darcy Kuemper",
+    "goalieHome": "Michal Postava",
     "goalieInfoAway": {
-      "name": "Anton Forsberg",
+      "name": "Darcy Kuemper",
       "source": "report",
-      "status": "Unconfirmed",
-      "savePct": 0.906
+      "status": "Likely",
+      "savePct": 0.89
     },
     "goalieInfoHome": {
-      "name": "Daniil Tarasov",
+      "name": "Michal Postava",
       "source": "report",
-      "status": "Unconfirmed",
-      "savePct": 0.894
+      "status": "Confirmed",
+      "savePct": 0.901
     },
     "actualGoalsAway": null,
     "actualGoalsHome": null,
     "actualWinner": null,
     "hit": null,
     "mae": null,
-    "saved": false
+    "saved": false,
+    "origPredWinner": "LAK",
+    "origWinPctAway": 61,
+    "origWinPctHome": 39,
+    "goalieUpdatedAt": "2026-12-15T22:30:26.725Z"
   },
   {
     "gameId": 2026020542,
