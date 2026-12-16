@@ -313,40 +313,40 @@
   "date": "2026-12-16",
   "away": "NYR",
   "home": "PHI",
-  "pHome": 0.5816,
-  "homeOdds": -154,
-  "awayOdds": 130,
+  "pHome": 0.5885,
+  "homeOdds": -156,
+  "awayOdds": 134,
   "books": 8,
-  "at": "2026-12-16T18:07:12.735Z"
+  "at": "2026-12-16T22:41:44.007Z"
  },
  "2026020548": {
   "date": "2026-12-16",
   "away": "NYI",
   "home": "COL",
-  "pHome": 0.6951,
-  "homeOdds": -260,
-  "awayOdds": 215,
+  "pHome": 0.6988,
+  "homeOdds": -265,
+  "awayOdds": 220,
   "books": 8,
-  "at": "2026-12-16T18:07:12.735Z"
+  "at": "2026-12-16T22:41:44.007Z"
  },
  "2026020549": {
   "date": "2026-12-16",
   "away": "VAN",
   "home": "ANA",
-  "pHome": 0.7006,
-  "homeOdds": -270,
-  "awayOdds": 220,
+  "pHome": 0.6942,
+  "homeOdds": -256,
+  "awayOdds": 215,
   "books": 8,
-  "at": "2026-12-16T18:07:12.735Z"
+  "at": "2026-12-16T22:41:44.007Z"
  },
  "2026020550": {
   "date": "2026-12-16",
   "away": "SJS",
   "home": "VGK",
   "pHome": 0.6795,
-  "homeOdds": -240,
+  "homeOdds": -239,
   "awayOdds": 200,
   "books": 8,
-  "at": "2026-12-16T18:07:12.735Z"
+  "at": "2026-12-16T22:41:44.007Z"
  }
 }
