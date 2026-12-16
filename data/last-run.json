@@ -82,11 +82,11 @@
       "away": "NYI",
       "home": "COL",
       "pick": "COL",
-      "winPctAway": 0.32787128711069347,
-      "winPctHome": 0.6721287128893065,
-      "lambdaAway": 2.2444396853921926,
-      "lambdaHome": 3.316130566968809,
-      "confidence": "MEDIUM CONFIDENCE",
+      "winPctAway": 0.29812773567439876,
+      "winPctHome": 0.7018722643256012,
+      "lambdaAway": 2.227228886199122,
+      "lambdaHome": 3.518776582632746,
+      "confidence": "HIGH CONFIDENCE",
       "awayB2B": true,
       "homeB2B": false,
       "injAway": false,
@@ -116,24 +116,24 @@
         "recentN": 10
       },
       "awayGoalie": {
-        "id": 8478009,
-        "name": "Ilya Sorokin",
-        "savePct": 0.91729,
-        "rawSavePct": 0.91729,
-        "priorWt": 0,
-        "gs": 23,
+        "id": 8473575,
+        "name": "Semyon Varlamov",
+        "savePct": 0.8973133333333334,
+        "rawSavePct": 0.89547,
+        "priorWt": 0.33333333333333337,
+        "gs": 10,
         "source": "report",
-        "status": "Unconfirmed"
+        "status": "Likely"
       },
       "homeGoalie": {
-        "id": 8475809,
-        "name": "Scott Wedgewood",
-        "savePct": 0.8995226666666666,
-        "rawSavePct": 0.8916,
-        "priorWt": 0.2666666666666667,
-        "gs": 11,
+        "id": 8484996,
+        "name": "Ilya Nabokov",
+        "savePct": 0.90188,
+        "rawSavePct": 0.9054,
+        "priorWt": 0.8,
+        "gs": 3,
         "source": "report",
-        "status": "Unconfirmed"
+        "status": "Confirmed"
       }
     },
     {
@@ -141,10 +141,10 @@
       "away": "VAN",
       "home": "ANA",
       "pick": "ANA",
-      "winPctAway": 0.1909035975219061,
-      "winPctHome": 0.8090964024780939,
+      "winPctAway": 0.2281805973777209,
+      "winPctHome": 0.7718194026222791,
       "lambdaAway": 3.0031823836663345,
-      "lambdaHome": 5.574794611868134,
+      "lambdaHome": 5.1452444424450565,
       "confidence": "HIGH CONFIDENCE",
       "awayB2B": false,
       "homeB2B": false,
@@ -175,14 +175,14 @@
         "recentN": 10
       },
       "awayGoalie": {
-        "id": 8480947,
-        "name": "Kevin Lankinen",
-        "savePct": 0.844808,
-        "rawSavePct": 0.83714,
-        "priorWt": 0.19999999999999996,
-        "gs": 12,
+        "id": 8482447,
+        "name": "Leevi Merilainen",
+        "savePct": 0.87537,
+        "rawSavePct": 0.87537,
+        "priorWt": 0,
+        "gs": 22,
         "source": "report",
-        "status": "Unconfirmed"
+        "status": "Confirmed"
       },
       "homeGoalie": {
         "id": 8478024,
@@ -192,7 +192,7 @@
         "priorWt": 0.33333333333333337,
         "gs": 10,
         "source": "report",
-        "status": "Unconfirmed"
+        "status": "Confirmed"
       }
     },
     {

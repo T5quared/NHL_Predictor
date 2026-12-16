@@ -20662,11 +20662,11 @@
     "home": "COL",
     "predWinner": "COL",
     "predGoalsAway": 2.2,
-    "predGoalsHome": 3.3,
-    "winPctAway": 33,
-    "winPctHome": 67,
-    "confidence": "MEDIUM CONFIDENCE",
-    "confidenceCls": "conf-med",
+    "predGoalsHome": 3.5,
+    "winPctAway": 30,
+    "winPctHome": 70,
+    "confidence": "HIGH CONFIDENCE",
+    "confidenceCls": "conf-high",
     "modelVer": "v8.3",
     "gpAway": 33,
     "gpHome": 33,
@@ -20700,26 +20700,30 @@
         "gamesMissed": 13
       }
     ],
-    "goalieAway": "Ilya Sorokin",
-    "goalieHome": "Scott Wedgewood",
+    "goalieAway": "Semyon Varlamov",
+    "goalieHome": "Ilya Nabokov",
     "goalieInfoAway": {
-      "name": "Ilya Sorokin",
+      "name": "Semyon Varlamov",
       "source": "report",
-      "status": "Unconfirmed",
-      "savePct": 0.917
+      "status": "Likely",
+      "savePct": 0.897
     },
     "goalieInfoHome": {
-      "name": "Scott Wedgewood",
+      "name": "Ilya Nabokov",
       "source": "report",
-      "status": "Unconfirmed",
-      "savePct": 0.9
+      "status": "Confirmed",
+      "savePct": 0.902
     },
     "actualGoalsAway": null,
     "actualGoalsHome": null,
     "actualWinner": null,
     "hit": null,
     "mae": null,
-    "saved": false
+    "saved": false,
+    "origPredWinner": "COL",
+    "origWinPctAway": 33,
+    "origWinPctHome": 67,
+    "goalieUpdatedAt": "2026-12-16T22:30:29.285Z"
   },
   {
     "gameId": 2026020549,
@@ -20728,9 +20732,9 @@
     "home": "ANA",
     "predWinner": "ANA",
     "predGoalsAway": 3,
-    "predGoalsHome": 5.6,
-    "winPctAway": 19,
-    "winPctHome": 81,
+    "predGoalsHome": 5.1,
+    "winPctAway": 23,
+    "winPctHome": 77,
     "confidence": "HIGH CONFIDENCE",
     "confidenceCls": "conf-high",
     "modelVer": "v8.3",
@@ -20772,18 +20776,18 @@
         "gamesMissed": 21
       }
     ],
-    "goalieAway": "Kevin Lankinen",
+    "goalieAway": "Leevi Merilainen",
     "goalieHome": "Ville Husso",
     "goalieInfoAway": {
-      "name": "Kevin Lankinen",
+      "name": "Leevi Merilainen",
       "source": "report",
-      "status": "Unconfirmed",
-      "savePct": 0.845
+      "status": "Confirmed",
+      "savePct": 0.875
     },
     "goalieInfoHome": {
       "name": "Ville Husso",
       "source": "report",
-      "status": "Unconfirmed",
+      "status": "Confirmed",
       "savePct": 0.872
     },
     "actualGoalsAway": null,
@@ -20791,7 +20795,11 @@
     "actualWinner": null,
     "hit": null,
     "mae": null,
-    "saved": false
+    "saved": false,
+    "origPredWinner": "ANA",
+    "origWinPctAway": 19,
+    "origWinPctHome": 81,
+    "goalieUpdatedAt": "2026-12-16T22:30:29.285Z"
   },
   {
     "gameId": 2026020550,
