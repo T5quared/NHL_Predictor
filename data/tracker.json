@@ -20603,9 +20603,9 @@
     "home": "PHI",
     "predWinner": "PHI",
     "predGoalsAway": 2.8,
-    "predGoalsHome": 3,
-    "winPctAway": 47,
-    "winPctHome": 53,
+    "predGoalsHome": 2.9,
+    "winPctAway": 48,
+    "winPctHome": 52,
     "confidence": "LOW CONFIDENCE",
     "confidenceCls": "conf-low",
     "modelVer": "v8.3",
@@ -20634,18 +20634,18 @@
       }
     ],
     "injSkippedHome": [],
-    "goalieAway": "Joonas Korpisalo",
+    "goalieAway": "Dylan Garand",
     "goalieHome": "Joseph Woll",
     "goalieInfoAway": {
-      "name": "Joonas Korpisalo",
+      "name": "Dylan Garand",
       "source": "report",
-      "status": "Unconfirmed",
-      "savePct": 0.893
+      "status": "Confirmed",
+      "savePct": 0.903
     },
     "goalieInfoHome": {
       "name": "Joseph Woll",
       "source": "report",
-      "status": "Unconfirmed",
+      "status": "Confirmed",
       "savePct": 0.893
     },
     "actualGoalsAway": null,
@@ -20653,7 +20653,11 @@
     "actualWinner": null,
     "hit": null,
     "mae": null,
-    "saved": false
+    "saved": false,
+    "origPredWinner": "PHI",
+    "origWinPctAway": 47,
+    "origWinPctHome": 53,
+    "goalieUpdatedAt": "2026-12-16T23:15:09.104Z"
   },
   {
     "gameId": 2026020548,
