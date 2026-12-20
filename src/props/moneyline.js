@@ -8,13 +8,15 @@ const { FILTERS, ML } = require('./config');
 
 const logo = abbrev => `https://assets.nhle.com/logos/nhl/svg/${abbrev}_dark.svg`;
 
-// Moneyline odds per event: { eventId: { home: {...}, away: {...} } }
+// Moneyline odds per event. `games` is today's NHL schedule, or a function that maps an SGO team to our
+// abbreviation (NFL passes its resolver).
 function parseMoneylines(events, games, now = Date.now()) {
+  const resolve = typeof games === 'function' ? games : t => sgo.teamAbbrev(t, games);
   const out = [];
   for (const ev of events) {
     const start = Date.parse(ev.status?.startsAt);
     if (ev.status?.started || ev.status?.live || ev.status?.ended || !(start > now)) continue;
-    const home = sgo.teamAbbrev(ev.teams?.home, games), away = sgo.teamAbbrev(ev.teams?.away, games);
+    const home = resolve(ev.teams?.home), away = resolve(ev.teams?.away);
     if (!home || !away) continue;
     const side = s => ev.odds?.[`points-${s}-game-ml-${s}`];
     const h = side('home'), a = side('away');

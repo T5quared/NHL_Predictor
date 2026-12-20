@@ -255,3 +255,64 @@ test('line check: moneyline picks get the closing price of their side', () => {
   assert.equal(picks[1].closeOdds, -160);
   assert.equal(picks[2].closeOdds, undefined);
 });
+
+// ── NFL moneyline ────────────────────────────────────────────────────
+const nml = require('../src/props/nflMoneyline');
+const { quickResolve } = require('../src/props/nfl');
+const nflEvent = (homeOdds, awayOdds) => ({ ...mlEvent(homeOdds, awayOdds), eventID: 'N1', status: { startsAt: '2026-12-20T18:00:00Z' },
+  teams: { home: { teamID: 'CAR_T', names: { short: 'CAR' } }, away: { teamID: 'CIN_T', names: { short: 'CIN' } } } });
+const predCsv = 'season,week,game_date,home_team,away_team,predicted_home_win_prob,predicted_away_win_prob,predicted_margin,home_qb,away_qb,updated\n'
+  + '2026,15,2026-12-20,CAR,CIN,0.4245,0.5755,-2.53,Bryce Young,Joe Burrow,0\n';
+
+test('NFL moneyline: model win % from the NFL repo vs the no-vig price', () => {
+  const preds = nml.parsePredictions(predCsv);
+  assert.equal(preds.length, 1); near(preds[0].pAway, 0.5755);
+  const now = Date.parse('2026-12-20T15:00:00Z');
+  // Market has CIN ~52% (-115/-105 style) → CIN favourite with ~+5% edge, a value side
+  const sec = nml.build({ events: [nflEvent('-105', '-115')], resolve: quickResolve, predictions: preds, logos: { CIN: 'x.png' }, now });
+  assert.equal(sec.games, 1); assert.equal(sec.props.length, 2); assert.equal(sec.warning, null);
+  const cin = sec.props.find(p => p.team === 'CIN'), car = sec.props.find(p => p.team === 'CAR');
+  assert.ok(cin.topPick && cin.modelPick && cin.edge > 0.03, 'CIN is a value side');
+  assert.equal(cin.season, 2026); assert.equal(cin.week, 15); assert.equal(cin.gameDate, '2026-12-20');
+  assert.equal(cin.note, 'Joe Burrow vs Bryce Young'); assert.equal(cin.logo, 'x.png');
+  assert.ok(!car.topPick); near(cin.edge + car.edge, 0, 1e-9);
+  // Underdogs with an edge are not value picks (NFL_ML.ALLOW_UNDERDOGS false)
+  const dog = nml.build({ events: [nflEvent('-150', '+130')], resolve: quickResolve, predictions: preds, now });
+  assert.ok(dog.props.find(p => p.team === 'CIN').failed.includes('underdog'));
+});
+
+test('NFL moneyline: warns when the model has no picks or no token; games on another date are not matched', () => {
+  const now = Date.parse('2026-12-20T15:00:00Z');
+  const noTok = nml.build({ events: [nflEvent('-105', '-115')], resolve: quickResolve, predictions: null, error: 'needs the NFL_PREDICTIONS_TOKEN secret', now });
+  assert.equal(noTok.props.length, 0); assert.ok(/NFL_PREDICTIONS_TOKEN/.test(noTok.warning));
+  const other = nml.parsePredictions(predCsv.replace('2026-12-20,CAR', '2026-10-04,CAR'));
+  const sec = nml.build({ events: [nflEvent('-105', '-115')], resolve: quickResolve, predictions: other, now });
+  assert.equal(sec.games, 0); assert.ok(/hasn’t picked/.test(sec.warning));
+});
+
+test('NFL moneyline: graded from final scores; ties push; missing games void after 10 days', () => {
+  const t = [
+    { sport: 'NFL_ML', team: 'CIN', season: 2026, week: 15, startsAt: '2026-12-20T18:00:00Z', result: null },
+    { sport: 'NFL_ML', team: 'CAR', season: 2026, week: 15, startsAt: '2026-12-20T18:00:00Z', result: null },
+    { sport: 'NFL_ML', team: 'KC', season: 2026, week: 15, startsAt: '2026-12-20T18:00:00Z', result: null },
+    { sport: 'NFL_ML', team: 'DAL', season: 2026, week: 14, startsAt: '2026-12-01T18:00:00Z', result: null },
+  ];
+  const sched = [
+    { season: '2026', week: '15', home_team: 'CAR', away_team: 'CIN', home_score: '17', away_score: '24' },
+    { season: '2026', week: '15', home_team: 'KC', away_team: 'NE', home_score: '20', away_score: '20' },
+  ];
+  assert.equal(nml.grade(t, sched, Date.parse('2026-12-21T12:00:00Z')), 4);
+  assert.deepEqual(t.map(p => p.result), ['hit', 'miss', 'push', 'void']);
+  assert.equal(t[0].actual, '24-17');
+});
+
+test('NFL moneyline: Discord lists value sides for games within 30h', () => {
+  const { buildMessage } = require('../src/props/run-props');
+  const now = Date.parse('2026-12-20T15:00:00Z');
+  const p = { team: 'CIN', opp: 'CAR', home: false, bookOdds: -115, modelProb: 0.5755, implied: 0.52, edge: 0.0555, modelPick: true, topPick: true, startsAt: '2026-12-20T18:00:00Z' };
+  const later = { ...p, team: 'KC', startsAt: '2026-12-25T18:00:00Z' };
+  const msg = buildMessage('2026-12-20', { NFL: { sport: 'NFL', props: [], record: { n: 0 } }, NFL_ML: { props: [p, later], record: { hits: 3, n: 5 } } }, now);
+  assert.ok(msg.startsWith('💰 **NFL Moneyline value** (1)'), msg);
+  assert.ok(/CIN\*\* -115 @ CAR/.test(msg) && !/KC/.test(msg));
+  assert.ok(/NFL moneyline record: 3\/5/.test(msg));
+});
