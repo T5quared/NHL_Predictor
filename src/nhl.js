@@ -69,16 +69,91 @@ async function fetchTeamStats(season) {
   return lookup;
 }
 
+// ── Stats REST API (api.nhle.com/stats) ─────────────────────────────
+// Since about Dec 17 2026 this API answers HTTP 400 ("Unsupported request") unless the query has
+// the exact shape NHL.com's own stats pages send: gameTypeId first, then seasonId<= then seasonId>=,
+// and a JSON sort list. Short forms like `cayenneExp=seasonId=X` and `limit=-1` are refused.
+function statsUrl(report, season, { sort, dir = 'DESC', start = 0, limit = 100 } = {}) {
+  const q = new URLSearchParams({
+    isAggregate: 'false', isGame: 'false',
+    sort: JSON.stringify([{ property: sort, direction: dir }, ...(report === 'team' ? [] : [{ property: 'playerId', direction: 'ASC' }])]
+      .filter((x, i, a) => a.findIndex(y => y.property === x.property) === i)),
+    start: String(start), limit: String(limit),
+    factCayenneExp: 'gamesPlayed>=1',
+    cayenneExp: `gameTypeId=2 and seasonId<=${season} and seasonId>=${season}`,
+  });
+  return `${API_STATS}/${report}/summary?${q}`;
+}
+// Every row of a skater/goalie/team summary report for one regular season, 100 rows per call.
+async function fetchStatsReport(report, season, sort) {
+  const rows = [];
+  for (let start = 0; start < 3000; ) {
+    const data = await fetchJson(statsUrl(report, season, { sort, start }));
+    const page = data.data || [];
+    rows.push(...page);
+    start += page.length;
+    if (!page.length || page.length < 100 || (data.total != null && start >= data.total)) break;
+  }
+  return rows;
+}
+
+// ── Club stats (api-web.nhle.com) — backup when the stats API is down ─
+// One call per team. Rows are reshaped to look like stats-API summary rows so callers don't care.
+// A player traded mid-season appears once per team with that team's numbers only.
+async function fetchTeamAbbrevs() {
+  const data = await fetchJson(`${API_WEB}/standings/now`);
+  return (data.standings || []).map(t => t.teamAbbrev?.default).filter(Boolean);
+}
+async function fetchClubStats(season) {
+  const teams = await fetchTeamAbbrevs();
+  const out = await Promise.all(teams.map(abbrev =>
+    fetchJson(`${API_WEB}/club-stats/${abbrev}/${season}/2`, { tries: 2 }).then(d => ({ abbrev, d })).catch(() => null)));
+  const ok = out.filter(Boolean);
+  if (!ok.length) throw new Error(`club-stats unavailable for ${season}`);
+  const full = p => `${p.firstName?.default || ''} ${p.lastName?.default || ''}`.trim();
+  const skaters = [], goalies = [];
+  for (const { abbrev, d } of ok) {
+    for (const p of d.skaters || []) skaters.push({
+      playerId: p.playerId, skaterFullName: full(p), teamAbbrevs: abbrev, positionCode: p.positionCode,
+      gamesPlayed: p.gamesPlayed || 0, goals: p.goals || 0, assists: p.assists || 0, points: p.points || 0,
+      shots: p.shots || 0, timeOnIcePerGame: p.avgTimeOnIcePerGame || 0,
+    });
+    for (const g of d.goalies || []) goalies.push({
+      playerId: g.playerId, firstName: g.firstName, lastName: g.lastName, goalieFullName: full(g), teamAbbrevs: abbrev,
+      gamesPlayed: g.gamesPlayed || 0, gamesStarted: g.gamesStarted || 0, savePct: g.savePercentage ?? null,
+      shotsAgainst: g.shotsAgainst || 0,
+    });
+  }
+  return { skaters, goalies, teams: ok.length };
+}
+const clubCache = new Map();
+function clubStats(season) {
+  if (!clubCache.has(season)) clubCache.set(season, fetchClubStats(season).catch(e => { clubCache.delete(season); throw e; }));
+  return clubCache.get(season);
+}
+
+// Skater or goalie summary rows: stats API first, club stats if that fails.
+async function fetchPlayerRows(kind, season) {
+  try {
+    return await fetchStatsReport(kind, season, kind === 'goalie' ? 'gamesStarted' : 'playerId');
+  } catch (e) {
+    console.warn(`[stats] ${kind} ${season}: ${e.message} — using club stats instead`);
+    const c = await clubStats(season);
+    return kind === 'goalie' ? c.goalies : c.skaters;
+  }
+}
+
 // ── Goalies ──────────────────────────────────────────────────────────
 // Season goalie stats for every goalie, keyed by team and by player id. SV% is blended with
 // last season over a goalie's first PRIOR_GOALIE_FADE_STARTS starts (same rule as v8.2).
 async function fetchGoalieStats(season, prior) {
   const [cur, pri] = await Promise.all([
-    fetchJson(`${API_STATS}/goalie/summary?cayenneExp=seasonId=${season}&sort=gamesStarted&dir=DESC&limit=100`).catch(() => null),
-    fetchJson(`${API_STATS}/goalie/summary?cayenneExp=seasonId=${prior}%20and%20gameTypeId=2&sort=gamesStarted&dir=DESC&limit=100`).catch(() => null),
+    fetchPlayerRows('goalie', season).catch(() => null),
+    fetchPlayerRows('goalie', prior).catch(() => null),
   ]);
   if (!cur && !pri) throw new Error('goalie stats unavailable');
-  return goalieStatsFrom(cur?.data || [], pri?.data || []);
+  if (!cur) console.warn('[stats] this season\'s goalie stats unavailable — using last season only');
+  return goalieStatsFrom(cur || [], pri || []);
 }
 
 // Pure part of fetchGoalieStats (testable): rows are the stats API's goalie/summary rows.
@@ -216,6 +291,7 @@ function teamsPlayedOn(games, dateStr) {
 
 module.exports = {
   API_WEB, API_STATS, TZ, etDate, addDays, seasonFor, fetchJson,
+  statsUrl, fetchStatsReport, fetchPlayerRows, clubStats,
   fetchGamesOn, fetchTeamStats, fetchGoalies, fetchGoalieStats, goalieStatsFrom, sameGoalieName, fetchStartingGoalies, startersFromBoxscore,
   fetchRecentGames, recentFormFrom, teamsPlayedOn,
 };

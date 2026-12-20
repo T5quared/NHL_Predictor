@@ -6,10 +6,8 @@ const lastTeam = t => String(t || '').split(',').pop().trim();
 
 // One call per season: every skater's totals
 async function fetchSkaters(season) {
-  const url = `${nhl.API_STATS}/skater/summary?isAggregate=false&isGame=false&sort=playerId&start=0&limit=-1`
-    + `&cayenneExp=seasonId=${season}%20and%20gameTypeId=2`;
-  const data = await nhl.fetchJson(url);
-  return (data.data || []).map(s => ({
+  const rows = await nhl.fetchPlayerRows('skater', season);
+  return rows.map(s => ({
     id: s.playerId, name: s.skaterFullName, team: lastTeam(s.teamAbbrevs), pos: s.positionCode === 'D' ? 'D' : 'F',
     gp: s.gamesPlayed || 0, goals: s.goals || 0, assists: s.assists || 0, points: s.points || 0, shots: s.shots || 0,
     toi: s.timeOnIcePerGame || 0,
@@ -50,14 +48,23 @@ async function fetchGameLog(playerId, season) {
 
 // Shots against per game by team abbrev (team summary only has full names, so map through standings names)
 async function fetchShotsAgainst(season, teamStats) {
-  const url = `${nhl.API_STATS}/team/summary?isAggregate=false&isGame=false&sort=teamId&start=0&limit=50`
-    + `&cayenneExp=seasonId=${season}%20and%20gameTypeId=2`;
-  const data = await nhl.fetchJson(url);
+  let rows;
+  try {
+    rows = await nhl.fetchStatsReport('team', season, 'teamId');
+  } catch (e) {
+    // Backup: add up each team's goalies' shots against from club stats, per game played
+    console.warn(`[stats] team ${season}: ${e.message} — using club stats instead`);
+    const { goalies } = await nhl.clubStats(season);
+    const sa = {};
+    for (const g of goalies) sa[g.teamAbbrevs] = (sa[g.teamAbbrevs] || 0) + (g.shotsAgainst || 0);
+    rows = Object.entries(sa).filter(([a]) => teamStats[a]?.gp > 0)
+      .map(([a, n]) => ({ teamFullName: teamStats[a].name, shotsAgainstPerGame: n / teamStats[a].gp }));
+  }
   const byName = {};
   for (const [abbrev, t] of Object.entries(teamStats)) byName[norm(t.name)] = abbrev;
   const out = {};
   let sum = 0, n = 0;
-  for (const t of data.data || []) {
+  for (const t of rows) {
     const abbrev = byName[norm(t.teamFullName)];
     if (!abbrev || !t.shotsAgainstPerGame) continue;
     out[abbrev] = t.shotsAgainstPerGame; sum += t.shotsAgainstPerGame; n++;

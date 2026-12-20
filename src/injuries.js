@@ -16,7 +16,7 @@
 //  v8.3: the model now picks a healthy goalie (src/goalies.js), so the goalie
 //  it uses is never on the out list and no longer switches the toggle on.
 // ════════════════════════════════════════════════════════════════════
-const { API_WEB, API_STATS, fetchJson } = require('./nhl');
+const { API_WEB, fetchJson, fetchPlayerRows } = require('./nhl');
 
 const INJURY_RULES = {
   TOP_FORWARDS: 6,
@@ -65,14 +65,7 @@ async function fetchInjuryFeed(teamNameToAbbrev) {
 
 // ── League-wide skater ice time for one season: playerId -> row ──────
 async function fetchSkaterToi(season) {
-  const rows = [];
-  for (let start = 0; start < 3000; ) {
-    const data = await fetchJson(`${API_STATS}/skater/summary?limit=100&start=${start}&cayenneExp=seasonId=${season}%20and%20gameTypeId=2`);
-    const page = data.data || [];
-    rows.push(...page);
-    start += page.length;
-    if (!page.length || (data.total != null && start >= data.total)) break;
-  }
+  const rows = await fetchPlayerRows('skater', season);
   const byId = new Map();
   for (const r of rows) {
     const teams = String(r.teamAbbrevs || '');
