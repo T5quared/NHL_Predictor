@@ -91,7 +91,7 @@
       <div class="f"><label>Show</label><select id="view"><option value="top">Top picks</option><option value="all">All props</option></select></div>
     </div>
     <div class="filters" id="mlFilters" hidden>
-      <div class="f"><label>Show</label><select id="mlView"><option value="top">Value sides</option><option value="all">All games</option></select></div>
+      <div class="f"><label>Show</label><select id="mlView"><option value="top">Value picks</option><option value="all">All games</option></select></div>
     </div>
 
     <div class="card"><div class="scroll"><table>
@@ -215,7 +215,7 @@ function flag(p) {
   const f = p.failed || [];
   if (f.includes('role')) return '<div class="flag">⚠ Line far from his history — likely role/injury change</div>';
   if (f.includes('too-good')) return '<div class="flag">⚠ Edge too big — books likely know something</div>';
-  if (f.includes('underdog')) return sport === 'NFL_ML' ? '<div class="flag">Underdog — not a value pick (same rule as NHL for now)</div>' : '<div class="flag">Underdog — paused as a value pick (6-21 through Dec 11)</div>';
+  if (f.includes('underdog')) return sport === 'NFL_ML' ? '<div class="flag">Market underdog — not a value pick (same rule as NHL for now)</div>' : '<div class="flag">Market underdog — paused as a value pick (6-21 through Dec 11)</div>';
   return '';
 }
 
@@ -259,26 +259,28 @@ function renderSide(ml = false) {
 // ── Moneyline tabs (NHL + NFL) ────────────────────────────────────────────
 function loadML() {
   const when = new Date(S.generatedAt || DATA.generatedAt);
-  $('meta').textContent = `${S.counts.games} games · ${S.counts.topPicks} value sides · updated ${when.toLocaleString([], { weekday: 'short', hour: 'numeric', minute: '2-digit' })}`;
+  $('meta').textContent = `${S.counts.games} games · ${S.counts.topPicks} value picks · updated ${when.toLocaleString([], { weekday: 'short', hour: 'numeric', minute: '2-digit' })}`;
   $('warn').innerHTML = S.warning ? `<div class="warn">⚠️ ${esc(S.warning)}</div>` : '';
-  $('headRow').innerHTML = ['GAME', 'TEAM', 'MODEL WIN %', 'MARKET (NO-VIG)', 'EDGE', 'ODDS', 'MODEL FAIR ODDS'].map(h => `<th>${h}</th>`).join('');
+  $('headRow').innerHTML = ['GAME', 'MODEL PICK', 'MODEL WIN %', 'MARKET (NO-VIG)', 'EDGE', 'ODDS', 'MODEL FAIR ODDS'].map(h => `<th>${h}</th>`).join('');
   const nfl = sport === 'NFL_ML', M = (nfl ? DATA.settings.NFL_ML : DATA.settings.ML) || {};
   const src = nfl ? 'your NFL game model (Elo + QB, picks made Tuesday and re-checked Saturday)' : 'your game model (the 11 AM picks run)';
-  $('explain').innerHTML = `Model win % comes from ${src}. Market % is the consensus moneyline with the vig removed. A value side is one where the model beats the market by ${Math.round((M.MIN_EDGE ?? 0.03) * 100)}%+ at odds between ${M.MIN_ODDS ?? -250} and +${M.MAX_ODDS ?? 200} with 2+ books${M.ALLOW_UNDERDOGS === false ? ', favourites only for now' : ''}. Edges over 15% are flagged, not picked.`;
+  $('explain').innerHTML = `Model win % comes from ${src}. Market % is the consensus moneyline with the vig removed. Each game shows the team your model picks to win. It's marked VALUE when the model beats the market by ${Math.round((M.MIN_EDGE ?? 0.03) * 100)}%+ at odds between ${M.MIN_ODDS ?? -250} and +${M.MAX_ODDS ?? 200} with 2+ books${M.ALLOW_UNDERDOGS === false ? ', favourites only for now' : ''}. Edges over 15% are flagged, not picked.`;
   $('recTitle').textContent = `${nfl ? 'NFL' : 'NHL'} moneyline record`;
   renderSide(true); renderML();
 }
 function renderML() {
   const all = $('mlView').value === 'all';
-  const rows = S.props.filter(p => all || p.topPick);
-  if (!rows.length) { $('rows').innerHTML = `<tr><td colspan="7" class="empty">${all ? 'No moneylines yet.' : 'No value sides right now. Try “All games”.'}</td></tr>`; return; }
+  // One row per game: the model's pick to win (Tom, Dec 20 2026), value picks first, then by start time
+  const rows = S.props.filter(p => p.modelPick && (all || p.topPick))
+    .sort((a, b) => (b.topPick - a.topPick) || (Date.parse(a.startsAt) - Date.parse(b.startsAt)) || (b.edge - a.edge));
+  if (!rows.length) { $('rows').innerHTML = `<tr><td colspan="7" class="empty">${all ? 'No moneylines yet.' : 'No value picks right now. Try “All games”.'}</td></tr>`; return; }
   $('rows').innerHTML = rows.map(p => {
     const edge = `<span class="${p.edge >= 0 ? 'edge-pos' : 'edge-neg'}">${p.edge >= 0 ? '+' : ''}${(p.edge * 100).toFixed(1)}%</span>`;
     const tier = p.confidence ? String(p.confidence).split(' ')[0] : '';
     return `<tr>
       <td><div class="pname" style="font-size:14px">${esc(p.home ? `${p.opp} @ ${p.team}` : `${p.team} @ ${p.opp}`)}</div><div class="match">${esc(whenOf(p))}</div></td>
       <td><div class="player"><img src="${esc(p.logo)}" alt="" onerror="this.style.visibility='hidden'"><div>
-        <div class="pname">${p.topPick ? '<span class="top">VALUE</span>' : ''}${esc(p.team)}${p.modelPick ? `<span class="mp">MODEL PICK${tier ? ' · ' + tier : ''}</span>` : ''}</div>
+        <div class="pname">${p.topPick ? '<span class="top">VALUE</span>' : ''}${esc(p.team)}${tier ? `<span class="mp">${esc(tier)}</span>` : ''}</div>
         <div class="match">${p.home ? 'Home' : 'Away'}${p.note ? ' · ' + esc(p.note) : ''}</div>${flag(p)}</div></div></td>
       <td class="num">${pct(p.modelProb)}</td><td class="num">${pct(p.implied)}</td><td class="num">${edge}</td>
       <td><div class="odds">${fmtOdds(p.bookOdds)}</div><div class="books">consensus · ${p.books} books</div></td>
