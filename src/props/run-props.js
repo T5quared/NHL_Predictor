@@ -7,15 +7,17 @@
 //   DASHBOARD_URL          — optional link added to the Discord post
 //   DRY_RUN=1              — don't post or touch the tracker
 //   DATE=YYYY-MM-DD        — run for a specific date (testing)
+//   NFL_PREDICTIONS_TOKEN  — read-only GitHub token for the private NFL model repo (NFL moneyline tab)
 const fs = require('fs');
 const path = require('path');
 const nhl = require('../nhl');
 const nhlProps = require('./nhlProps');
 const nflProps = require('./nfl');
 const moneyline = require('./moneyline');
+const nflMoneyline = require('./nflMoneyline');
 const closing = require('./closing');
 const { probToAmerican } = require('./scoring');
-const { MARKETS, SPORTS, TOP_N_DISCORD, BLEND, FILTERS, NFL_RATE, MAX_TOP_PICKS, ML, RUN_AFTER_ET } = require('./config');
+const { MARKETS, SPORTS, TOP_N_DISCORD, BLEND, FILTERS, NFL_RATE, MAX_TOP_PICKS, ML, NFL_ML, RUN_AFTER_ET } = require('./config');
 
 const ROOT = path.join(__dirname, '..', '..');
 const PROPS_FILE = path.join(ROOT, 'data', 'props.json');
@@ -66,7 +68,7 @@ function logPicks(tracker, section, today, now) {
   const sport = section.sport;
   const live = new Set(section.props.map(p => p.eventId));
   const kept = tracker.filter(p => !((p.sport || 'NHL') === sport && p.result == null && live.has(p.eventId)));
-  const soon = p => sport !== 'NFL' || (p.startsAt && Date.parse(p.startsAt) - now < NFL_RATE.LOG_WITHIN_HOURS * 3600e3);
+  const soon = p => !sport.startsWith('NFL') || (p.startsAt && Date.parse(p.startsAt) - now < NFL_RATE.LOG_WITHIN_HOURS * 3600e3);
   for (const p of section.props.filter(x => x.topPick && soon(x))) kept.push(entry(p));
   return kept;
 }
@@ -95,7 +97,7 @@ function forDashboard(section, tracker) {
       implied: r4(p.implied), books: p.books, gp: p.gp, rates: p.rates, projection: p.projection ?? null,
       modelProb: r4(p.modelProb), hitShrunk: r4(p.hitShrunk), finalProb: r4(p.finalProb), edge: r4(p.edge),
       fairOdds: probToAmerican(p.finalProb), consistent: p.consistent, topPick: p.topPick, failed: p.failed,
-      ...(p.market === 'moneyline' ? { gameId: p.gameId, confidence: p.confidence, modelPick: p.modelPick } : {}),
+      ...(p.market === 'moneyline' ? { gameId: p.gameId, confidence: p.confidence, modelPick: p.modelPick, note: p.note ?? null } : {}),
     })),
   };
 }
@@ -117,6 +119,14 @@ function sectionLines(title, picks, total, sec) {
   if (sec.record.n) lines.push(`-# 📊 ${sec.sport} prop record: ${sec.record.hits}/${sec.record.n} (${pct(sec.record.hits / sec.record.n)})`);
   return lines;
 }
+// Moneyline value sides for one sport (starts with a blank line)
+function mlLines(sp, sec, picks) {
+  if (!picks.length) return [];
+  const lines = ['', `💰 **${sp} Moneyline value** (${picks.length})`];
+  picks.slice(0, TOP_N_DISCORD).forEach(p => lines.push(`• **${p.team}** ${fmtOdds(p.bookOdds)} ${p.home ? 'vs' : '@'} ${p.opp} · model ${pct(p.modelProb)} vs market ${pct(p.implied)} · edge +${(p.edge * 100).toFixed(1)}%${p.modelPick ? '' : ' · underdog value'}`));
+  if (sec.record.n) lines.push(`-# 📊 ${sp} moneyline record: ${sec.record.hits}/${sec.record.n} (${pct(sec.record.hits / sec.record.n)})`);
+  return lines;
+}
 function buildMessage(today, ran, now, skip = {}) {
   const dateStr = new Date(today + 'T12:00:00Z').toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric', timeZone: 'UTC' });
   const lines = [];
@@ -125,18 +135,15 @@ function buildMessage(today, ran, now, skip = {}) {
     const top = n.props.filter(p => p.topPick);
     lines.push(...sectionLines(`🏒 **NHL Props — ${dateStr}**`, top.slice(0, TOP_N_DISCORD), top.length, n));
     if (n.mode === 'standard-lines') lines.push('-# ⚠️ No odds feed: standard lines, ranked by probability (no edge)');
-    const ml = (ran.NHL_ML?.props || []).filter(p => p.topPick);
-    if (ml.length) {
-      lines.push('', `💰 **NHL Moneyline value** (${ml.length})`);
-      ml.slice(0, TOP_N_DISCORD).forEach(p => lines.push(`• **${p.team}** ${fmtOdds(p.bookOdds)} vs ${p.opp} · model ${pct(p.modelProb)} vs market ${pct(p.implied)} · edge +${(p.edge * 100).toFixed(1)}%${p.modelPick ? '' : ' · underdog value'}`));
-      const r = ran.NHL_ML.record;
-      if (r.n) lines.push(`-# 📊 Moneyline record: ${r.hits}/${r.n} (${pct(r.hits / r.n)})`);
-    }
+    lines.push(...mlLines('NHL', ran.NHL_ML, (ran.NHL_ML?.props || []).filter(p => p.topPick)));
   }
   const f = skip.NFL ? null : ran.NFL;
   if (f) {
     const soon = f.props.filter(p => p.topPick && p.startsAt && Date.parse(p.startsAt) - now < NFL_RATE.DISCORD_WITHIN_HOURS * 3600e3);
     if (soon.length) { if (lines.length) lines.push(''); lines.push(...sectionLines(`🏈 **NFL Props — next ${NFL_RATE.DISCORD_WITHIN_HOURS}h**`, soon.slice(0, TOP_N_DISCORD), soon.length, f)); }
+    const ml = (ran.NFL_ML?.props || []).filter(p => p.topPick && p.startsAt && Date.parse(p.startsAt) - now < NFL_RATE.DISCORD_WITHIN_HOURS * 3600e3);
+    const ml2 = mlLines('NFL', ran.NFL_ML, ml);
+    lines.push(...(lines.length ? ml2 : ml2.slice(1)));
   }
   if (lines.length && env('DASHBOARD_URL')) lines.push(`-# 📋 Full table: <${env('DASHBOARD_URL')}>`);
   return lines.join('\n');
@@ -205,6 +212,18 @@ async function main() {
           console.log(`[NHL ML] ${ml.games} games · ${ml.props.filter(p => p.topPick).length} value sides${ml.warning ? ' · ⚠️ ' + ml.warning : ''}`);
         }
       }
+      // NFL moneyline: the NFL game model's win % vs the same odds download. Never blocks the NFL props run.
+      if (sport === 'NFL') {
+        console.log(`[NFL ML] graded ${nflMoneyline.grade(tracker, section.schedule || [], now)} earlier pick(s)`);
+        if (section.events?.length) {
+          let predictions = null, error = null;
+          try { predictions = await nflMoneyline.loadPredictions(env('NFL_PREDICTIONS_TOKEN')); } catch (e) { error = e.message; }
+          const ml = nflMoneyline.build({ events: section.events, resolve: section.resolve, predictions, error, logos: section.logoOf, now });
+          if (!DRY_RUN && ml.props.length) tracker = logPicks(tracker, ml, today, now);
+          ran.NFL_ML = sports.NFL_ML = forDashboard(ml, tracker);
+          console.log(`[NFL ML] ${ml.games} games · ${ml.props.filter(p => p.topPick).length} value sides${ml.warning ? ' · ⚠️ ' + ml.warning : ''}`);
+        }
+      }
       // Counts as done only with real odds (NHL props often aren't posted yet in the morning → try again later)
       const good = section.mode === 'odds' && section.props.length > 0 && mlOk || (sport === 'NHL' && section.mode === 'none');
       if (good && !DRY_RUN) (state.done ||= {})[sport] = today;
@@ -218,7 +237,7 @@ async function main() {
     }
   }
 
-  const out = { date: today, generatedAt: new Date().toISOString(), settings: { BLEND, FILTERS, SPORTS, MAX_TOP_PICKS, ML }, sports };
+  const out = { date: today, generatedAt: new Date().toISOString(), settings: { BLEND, FILTERS, SPORTS, MAX_TOP_PICKS, ML, NFL_ML }, sports };
   writeJson(PROPS_FILE, out);
   const tpl = fs.readFileSync(TEMPLATE, 'utf8');
   fs.writeFileSync(DASHBOARD, tpl.replace('/*__PROPS_DATA__*/null', JSON.stringify(out).replace(/</g, '\\u003c')));

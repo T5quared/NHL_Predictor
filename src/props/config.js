@@ -20,6 +20,7 @@ const SPORTS = {
     marketWeight: 0,          // share of Final % taken straight from the no-vig market price
   },
   NHL_ML: { windows: [], weights: {}, consistent: [], shrinkGames: 0, minGames: 0, marketWeight: 0 },
+  NFL_ML: { windows: [], weights: {}, consistent: [], shrinkGames: 0, minGames: 0, marketWeight: 0 },
   NFL: {
     windows: [3, 5, 10],
     weights: { l3: 0.15, l5: 0.30, l10: 0.30, season: 0.25 },
@@ -55,6 +56,19 @@ const ML = {
   // The game model rates underdogs well above the market and the market has been right, so underdogs
   // are shown on the dashboard but are never value picks until this is re-checked with v8.3 goalie data.
   ALLOW_UNDERDOGS: false,
+};
+
+// NFL moneyline (Dec 20 2026): the NFL game model's win % (repo T5quared/nfl-predictions, written Tuesday and
+// re-checked Saturday) vs the no-vig consensus moneyline. That repo is private, so the props workflow reads the
+// file with the NFL_PREDICTIONS_TOKEN secret (a read-only GitHub token). Same value rules as NHL to start.
+const NFL_ML = {
+  MIN_EDGE: 0.03,
+  MIN_ODDS: -250,
+  MAX_ODDS: 200,
+  // No NFL track record yet. Underdogs stay off as value picks, like NHL, until graded results say otherwise.
+  ALLOW_UNDERDOGS: false,
+  PREDICTIONS_REPO: 'T5quared/nfl-predictions',
+  PREDICTIONS_PATH: 'data/predictions_current_week.csv',
 };
 
 // When a run may make the day's picks (Eastern time). GitHub's scheduler has been starting runs 10-16 hours
@@ -126,4 +140,4 @@ const FALLBACK = {
   LINES: { points: [0.5], assists: [0.5], goals: [0.5], shots: [1.5, 2.5, 3.5] },
 };
 
-module.exports = { RUN_AFTER_ET, CLOSE, ML, BLEND, SPORTS, FILTERS, TOP_N_DISCORD, MAX_TOP_PICKS, RATE, NFL_RATE, MARKETS, FALLBACK };
+module.exports = { RUN_AFTER_ET, CLOSE, ML, NFL_ML, BLEND, SPORTS, FILTERS, TOP_N_DISCORD, MAX_TOP_PICKS, RATE, NFL_RATE, MARKETS, FALLBACK };

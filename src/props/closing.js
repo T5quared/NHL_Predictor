@@ -4,6 +4,7 @@
 const nhl = require('../nhl');
 const sgo = require('./sgo');
 const moneyline = require('./moneyline');
+const { quickResolve } = require('./nfl');
 const { RUN_AFTER_ET, CLOSE } = require('./config');
 
 // Minutes after midnight, Eastern time
@@ -67,7 +68,8 @@ function applyMlCloses(picks, lines, now) {
 // One line check for a sport. Returns { checked, saved, events, games } or null when nothing is due.
 async function check({ sport, tracker, sgoKey, today, now }) {
   const props = pendingSoon(tracker, sport, now);
-  const mlPicks = sport === 'NHL' ? pendingSoon(tracker, 'NHL_ML', now) : [];
+  const mlSport = { NHL: 'NHL_ML', NFL: 'NFL_ML' }[sport];
+  const mlPicks = mlSport ? pendingSoon(tracker, mlSport, now) : [];
   if (!props.length && !mlPicks.length) return null;
   const last = Math.max(...[...props, ...mlPicks].map(p => Date.parse(p.startsAt)));
   const events = await sgo.fetchEvents({ apiKey: sgoKey, leagueID: sport,
@@ -76,7 +78,7 @@ async function check({ sport, tracker, sgoKey, today, now }) {
   const rows = sgo.parseProps(events, sport, t => t?.names?.short || t?.teamID || '?', now);
   let saved = applyPropCloses(props, rows, now);
   const games = sport === 'NHL' ? await nhl.fetchGamesOn(today).catch(() => []) : [];
-  if (mlPicks.length) saved += applyMlCloses(mlPicks, moneyline.parseMoneylines(events, games, now), now);
+  if (mlPicks.length) saved += applyMlCloses(mlPicks, moneyline.parseMoneylines(events, sport === 'NFL' ? quickResolve : games, now), now);
   return { checked: props.length + mlPicks.length, saved, events, games };
 }
 

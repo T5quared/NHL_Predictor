@@ -154,6 +154,8 @@ function teamResolver(teams, current) {
     return byName[norm(sgoTeam?.names?.long)] || byNick[norm(sgoTeam?.names?.medium)] || null;
   };
 }
+// Without the nflverse team list (pre-game line check): SGO short name + known aliases
+const quickResolve = sgoTeam => { const s = String(sgoTeam?.names?.short || '').toUpperCase(); return ALIASES[s] || s || null; };
 const etDate = iso => new Date(iso).toLocaleDateString('en-CA', { timeZone: 'America/New_York' });
 
 // ── Grading ──────────────────────────────────────────────────────────
@@ -187,14 +189,16 @@ async function run({ today, tracker, sgoKey, now = Date.now() }) {
   ]);
   console.log(`[NFL] graded ${grade(tracker, stats, now)} earlier pick(s)`);
 
-  const empty = (warning = null, mode = 'none') => ({ sport: 'NFL', mode, warning, objects: 0, games: 0, props: [] });
-  if (!sgoKey) return empty('NFL props need the SportsGameOdds key (lines are player-specific)', 'no-key');
-  if (!stats.length) return empty(`nflverse player stats unavailable: ${statsError || 'no rows'}`);
-
   const curGames = schedule.filter(g => num(g.season) === season);
   const current = new Set(curGames.flatMap(g => [g.away_team, g.home_team]));
   const resolve = teamResolver(teams, current);
   const logoOf = Object.fromEntries(teams.map(t => [t.team_abbr, t.team_logo_espn]));
+  // The NFL moneyline (run-props.js) reuses the odds download, team matching and schedule
+  const shared = { schedule: curGames, resolve, logoOf };
+
+  const empty = (warning = null, mode = 'none') => ({ sport: 'NFL', mode, warning, objects: 0, games: 0, props: [], ...shared });
+  if (!sgoKey) return empty('NFL props need the SportsGameOdds key (lines are player-specific)', 'no-key');
+  if (!stats.length) return empty(`nflverse player stats unavailable: ${statsError || 'no rows'}`);
 
   let events;
   try {
@@ -231,7 +235,7 @@ async function run({ today, tracker, sgoKey, now = Date.now() }) {
       projection: +model.mean.toFixed(1), modelProb: model.prob, rates, ...s });
   }
   if (unmatched) console.log(`[NFL] skipped ${unmatched} prop row(s) with no player match`);
-  return { sport: 'NFL', mode: 'odds', warning: null, objects: events.length, games: events.length, props: rankProps(scored) };
+  return { sport: 'NFL', mode: 'odds', warning: null, objects: events.length, games: events.length, props: rankProps(scored), events, ...shared };
 }
 
-module.exports = { run, parseCsv, normalizeStats, playerModel, defenseFactors, teamResolver, grade, nflSeasonFor };
+module.exports = { run, quickResolve, parseCsv, normalizeStats, playerModel, defenseFactors, teamResolver, grade, nflSeasonFor };

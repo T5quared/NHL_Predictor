@@ -50,6 +50,7 @@ jobs:
         env:
           SPORTSGAMEODDS_API_KEY: ${{ secrets.SPORTSGAMEODDS_API_KEY }}
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          NFL_PREDICTIONS_TOKEN: ${{ secrets.NFL_PREDICTIONS_TOKEN }}
           DASHBOARD_URL: ${{ vars.DASHBOARD_URL }}
           DRY_RUN: ${{ inputs.dry_run && '1' || '' }}
           SPORTS: ${{ (github.event.schedule == '7 12 * * 0' || github.event.schedule == '37 13 * * 0') && 'NFL' || inputs.sports || 'NHL,NFL' }}
