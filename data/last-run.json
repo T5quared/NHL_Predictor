@@ -141,9 +141,9 @@
       "away": "DAL",
       "home": "WPG",
       "pick": "DAL",
-      "winPctAway": 0.5066738900129013,
-      "winPctHome": 0.4933261099870987,
-      "lambdaAway": 2.8157086852801516,
+      "winPctAway": 0.5272321801807377,
+      "winPctHome": 0.4727678198192623,
+      "lambdaAway": 2.9423336055713825,
       "lambdaHome": 2.7752110491419666,
       "confidence": "LOW CONFIDENCE",
       "awayB2B": true,
@@ -185,14 +185,14 @@
         "status": "Confirmed"
       },
       "homeGoalie": {
-        "id": 8482076,
-        "name": "Nico Daws",
-        "savePct": 0.9054113333333333,
-        "rawSavePct": 0.90609,
-        "priorWt": 0.1333333333333333,
-        "gs": 13,
+        "id": 8479973,
+        "name": "Stuart Skinner",
+        "savePct": 0.89285,
+        "rawSavePct": 0.89285,
+        "priorWt": 0,
+        "gs": 24,
         "source": "report",
-        "status": "Unconfirmed"
+        "status": "Confirmed"
       }
     },
     {

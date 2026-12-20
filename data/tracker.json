@@ -21005,10 +21005,10 @@
     "away": "DAL",
     "home": "WPG",
     "predWinner": "DAL",
-    "predGoalsAway": 2.8,
+    "predGoalsAway": 2.9,
     "predGoalsHome": 2.8,
-    "winPctAway": 51,
-    "winPctHome": 49,
+    "winPctAway": 53,
+    "winPctHome": 47,
     "confidence": "LOW CONFIDENCE",
     "confidenceCls": "conf-low",
     "modelVer": "v8.3",
@@ -21046,7 +21046,7 @@
       }
     ],
     "goalieAway": "Casey DeSmith",
-    "goalieHome": "Nico Daws",
+    "goalieHome": "Stuart Skinner",
     "goalieInfoAway": {
       "name": "Casey DeSmith",
       "source": "report",
@@ -21054,17 +21054,21 @@
       "savePct": 0.888
     },
     "goalieInfoHome": {
-      "name": "Nico Daws",
+      "name": "Stuart Skinner",
       "source": "report",
-      "status": "Unconfirmed",
-      "savePct": 0.905
+      "status": "Confirmed",
+      "savePct": 0.893
     },
     "actualGoalsAway": null,
     "actualGoalsHome": null,
     "actualWinner": null,
     "hit": null,
     "mae": null,
-    "saved": false
+    "saved": false,
+    "origPredWinner": "DAL",
+    "origWinPctAway": 51,
+    "origWinPctHome": 49,
+    "goalieUpdatedAt": "2026-12-20T21:38:00.772Z"
   },
   {
     "gameId": 2026020579,
