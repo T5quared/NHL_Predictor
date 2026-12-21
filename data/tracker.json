@@ -21453,11 +21453,11 @@
     "home": "FLA",
     "predWinner": "FLA",
     "predGoalsAway": 3,
-    "predGoalsHome": 3.4,
-    "winPctAway": 45,
-    "winPctHome": 55,
-    "confidence": "LOW CONFIDENCE",
-    "confidenceCls": "conf-low",
+    "predGoalsHome": 4,
+    "winPctAway": 36,
+    "winPctHome": 64,
+    "confidence": "MEDIUM CONFIDENCE",
+    "confidenceCls": "conf-med",
     "modelVer": "v8.3",
     "gpAway": 37,
     "gpHome": 36,
@@ -21471,13 +21471,13 @@
     "injPlayersHome": [],
     "injSkippedAway": [],
     "injSkippedHome": [],
-    "goalieAway": "Joel Hofer",
+    "goalieAway": "Jordan Binnington",
     "goalieHome": "Jacob Markstrom",
     "goalieInfoAway": {
-      "name": "Joel Hofer",
+      "name": "Jordan Binnington",
       "source": "report",
-      "status": "Unconfirmed",
-      "savePct": 0.918
+      "status": "Confirmed",
+      "savePct": 0.856
     },
     "goalieInfoHome": {
       "name": "Jacob Markstrom",
@@ -21490,7 +21490,11 @@
     "actualWinner": null,
     "hit": null,
     "mae": null,
-    "saved": false
+    "saved": false,
+    "origPredWinner": "FLA",
+    "origWinPctAway": 45,
+    "origWinPctHome": 55,
+    "goalieUpdatedAt": "2026-12-21T22:29:13.836Z"
   },
   {
     "gameId": 2026020587,

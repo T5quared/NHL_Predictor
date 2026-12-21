@@ -82,11 +82,11 @@
       "away": "STL",
       "home": "FLA",
       "pick": "FLA",
-      "winPctAway": 0.44587792446367214,
-      "winPctHome": 0.5541220755363279,
+      "winPctAway": 0.3560664725264897,
+      "winPctHome": 0.6439335274735103,
       "lambdaAway": 3.0310330657894737,
-      "lambdaHome": 3.382620870122021,
-      "confidence": "LOW CONFIDENCE",
+      "lambdaHome": 4.027195779408458,
+      "confidence": "MEDIUM CONFIDENCE",
       "awayB2B": false,
       "homeB2B": false,
       "injAway": false,
@@ -116,14 +116,14 @@
         "recentN": 10
       },
       "awayGoalie": {
-        "id": 8480981,
-        "name": "Joel Hofer",
-        "savePct": 0.91823,
-        "rawSavePct": 0.91823,
-        "priorWt": 0,
-        "gs": 27,
+        "id": 8476412,
+        "name": "Jordan Binnington",
+        "savePct": 0.85616,
+        "rawSavePct": 0.84761,
+        "priorWt": 0.33333333333333337,
+        "gs": 10,
         "source": "report",
-        "status": "Unconfirmed"
+        "status": "Confirmed"
       },
       "homeGoalie": {
         "id": 8474593,
