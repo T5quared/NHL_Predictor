@@ -14024,7 +14024,11 @@
   "consistent": true,
   "loggedAt": "2026-12-22T18:07:25.174Z",
   "actual": null,
-  "result": null
+  "result": null,
+  "closeLine": 0.5,
+  "closeOdds": -242,
+  "closeImplied": 0.661,
+  "closeAt": "2026-12-22T20:54:19.565Z"
  },
  {
   "date": "2026-12-22",
@@ -14051,7 +14055,11 @@
   "consistent": true,
   "loggedAt": "2026-12-22T18:07:25.174Z",
   "actual": null,
-  "result": null
+  "result": null,
+  "closeLine": 1.5,
+  "closeOdds": -166,
+  "closeImplied": 0.5841,
+  "closeAt": "2026-12-22T20:54:19.565Z"
  },
  {
   "date": "2026-12-22",
@@ -14078,7 +14086,11 @@
   "consistent": true,
   "loggedAt": "2026-12-22T18:07:25.174Z",
   "actual": null,
-  "result": null
+  "result": null,
+  "closeLine": 0.5,
+  "closeOdds": -153,
+  "closeImplied": 0.5652,
+  "closeAt": "2026-12-22T20:54:19.565Z"
  },
  {
   "date": "2026-12-22",
@@ -14105,7 +14117,11 @@
   "consistent": true,
   "loggedAt": "2026-12-22T18:07:25.174Z",
   "actual": null,
-  "result": null
+  "result": null,
+  "closeLine": 0.5,
+  "closeOdds": -168,
+  "closeImplied": 0.5816,
+  "closeAt": "2026-12-22T20:54:19.565Z"
  },
  {
   "date": "2026-12-22",
@@ -14132,7 +14148,11 @@
   "consistent": true,
   "loggedAt": "2026-12-22T18:07:25.174Z",
   "actual": null,
-  "result": null
+  "result": null,
+  "closeLine": 0.5,
+  "closeOdds": -257,
+  "closeImplied": 0.6764,
+  "closeAt": "2026-12-22T20:54:19.565Z"
  },
  {
   "date": "2026-12-22",
@@ -14159,7 +14179,11 @@
   "consistent": true,
   "loggedAt": "2026-12-22T18:07:25.174Z",
   "actual": null,
-  "result": null
+  "result": null,
+  "closeLine": 1.5,
+  "closeOdds": -150,
+  "closeImplied": 0.5575,
+  "closeAt": "2026-12-22T20:54:19.565Z"
  },
  {
   "date": "2026-12-22",
@@ -14186,7 +14210,11 @@
   "consistent": true,
   "loggedAt": "2026-12-22T18:07:25.174Z",
   "actual": null,
-  "result": null
+  "result": null,
+  "closeLine": 1.5,
+  "closeOdds": -150,
+  "closeImplied": 0.5614,
+  "closeAt": "2026-12-22T20:54:19.565Z"
  },
  {
   "date": "2026-12-22",
@@ -14213,7 +14241,11 @@
   "consistent": true,
   "loggedAt": "2026-12-22T18:07:25.174Z",
   "actual": null,
-  "result": null
+  "result": null,
+  "closeLine": 0.5,
+  "closeOdds": -219,
+  "closeImplied": 0.6441,
+  "closeAt": "2026-12-22T20:54:19.565Z"
  },
  {
   "date": "2026-12-22",
@@ -14240,7 +14272,11 @@
   "consistent": true,
   "loggedAt": "2026-12-22T18:07:25.174Z",
   "actual": null,
-  "result": null
+  "result": null,
+  "closeLine": 0.5,
+  "closeOdds": -194,
+  "closeImplied": 0.6226,
+  "closeAt": "2026-12-22T20:54:19.565Z"
  },
  {
   "date": "2026-12-22",
@@ -14267,7 +14303,11 @@
   "consistent": true,
   "loggedAt": "2026-12-22T18:07:25.174Z",
   "actual": null,
-  "result": null
+  "result": null,
+  "closeLine": 0.5,
+  "closeOdds": -102,
+  "closeImplied": 0.4717,
+  "closeAt": "2026-12-22T20:54:19.565Z"
  },
  {
   "date": "2026-12-22",
@@ -14294,7 +14334,11 @@
   "consistent": true,
   "loggedAt": "2026-12-22T18:07:25.174Z",
   "actual": null,
-  "result": null
+  "result": null,
+  "closeLine": 1.5,
+  "closeOdds": -200,
+  "closeImplied": 0.6226,
+  "closeAt": "2026-12-22T20:54:19.565Z"
  },
  {
   "date": "2026-12-22",
@@ -14321,7 +14365,11 @@
   "consistent": true,
   "loggedAt": "2026-12-22T18:07:25.174Z",
   "actual": null,
-  "result": null
+  "result": null,
+  "closeLine": 0.5,
+  "closeOdds": -196,
+  "closeImplied": 0.6183,
+  "closeAt": "2026-12-22T20:54:19.565Z"
  },
  {
   "date": "2026-12-22",
@@ -14375,7 +14423,11 @@
   "consistent": true,
   "loggedAt": "2026-12-22T18:07:25.174Z",
   "actual": null,
-  "result": null
+  "result": null,
+  "closeLine": 1.5,
+  "closeOdds": -160,
+  "closeImplied": 0.5763,
+  "closeAt": "2026-12-22T20:54:19.565Z"
  },
  {
   "date": "2026-12-22",
@@ -14402,7 +14454,11 @@
   "consistent": true,
   "loggedAt": "2026-12-22T18:07:25.174Z",
   "actual": null,
-  "result": null
+  "result": null,
+  "closeLine": 1.5,
+  "closeOdds": -105,
+  "closeImplied": 0.4808,
+  "closeAt": "2026-12-22T20:54:19.565Z"
  },
  {
   "date": "2026-12-22",
@@ -14456,7 +14512,11 @@
   "consistent": true,
   "loggedAt": "2026-12-22T18:07:25.174Z",
   "actual": null,
-  "result": null
+  "result": null,
+  "closeLine": 0.5,
+  "closeOdds": -105,
+  "closeImplied": 0.4808,
+  "closeAt": "2026-12-22T20:54:19.565Z"
  },
  {
   "date": "2026-12-22",
@@ -14483,7 +14543,11 @@
   "consistent": true,
   "loggedAt": "2026-12-22T18:07:25.174Z",
   "actual": null,
-  "result": null
+  "result": null,
+  "closeLine": 1.5,
+  "closeOdds": 114,
+  "closeImplied": 0.4367,
+  "closeAt": "2026-12-22T20:54:19.565Z"
  },
  {
   "date": "2026-12-22",
@@ -14510,7 +14574,11 @@
   "consistent": true,
   "loggedAt": "2026-12-22T18:07:25.174Z",
   "actual": null,
-  "result": null
+  "result": null,
+  "closeLine": 0.5,
+  "closeOdds": 112,
+  "closeImplied": 0.4525,
+  "closeAt": "2026-12-22T20:54:19.565Z"
  },
  {
   "date": "2026-12-22",
@@ -14537,7 +14605,11 @@
   "consistent": true,
   "loggedAt": "2026-12-22T18:07:25.174Z",
   "actual": null,
-  "result": null
+  "result": null,
+  "closeLine": 0.5,
+  "closeOdds": -210,
+  "closeImplied": 0.6337,
+  "closeAt": "2026-12-22T20:54:19.565Z"
  },
  {
   "date": "2026-12-22",
@@ -14566,7 +14638,10 @@
   "consistent": false,
   "loggedAt": "2026-12-22T18:07:25.174Z",
   "actual": null,
-  "result": null
+  "result": null,
+  "closeOdds": -164,
+  "closeImplied": 0.5968,
+  "closeAt": "2026-12-22T20:54:19.565Z"
  },
  {
   "date": "2026-12-22",
@@ -14595,7 +14670,10 @@
   "consistent": false,
   "loggedAt": "2026-12-22T18:07:25.174Z",
   "actual": null,
-  "result": null
+  "result": null,
+  "closeOdds": -230,
+  "closeImplied": 0.6689,
+  "closeAt": "2026-12-22T20:54:19.565Z"
  },
  {
   "date": "2026-12-22",
@@ -14624,7 +14702,10 @@
   "consistent": false,
   "loggedAt": "2026-12-22T18:07:25.174Z",
   "actual": null,
-  "result": null
+  "result": null,
+  "closeOdds": -150,
+  "closeImplied": 0.5781,
+  "closeAt": "2026-12-22T20:54:19.565Z"
  },
  {
   "date": "2026-12-22",
@@ -14682,6 +14763,9 @@
   "consistent": false,
   "loggedAt": "2026-12-22T18:07:25.174Z",
   "actual": null,
-  "result": null
+  "result": null,
+  "closeOdds": -115,
+  "closeImplied": 0.5098,
+  "closeAt": "2026-12-22T20:54:19.565Z"
  }
 ]
