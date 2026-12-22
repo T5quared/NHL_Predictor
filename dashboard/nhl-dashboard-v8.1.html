@@ -889,11 +889,13 @@ const MODEL_WEIGHTS = {
 
   // Season GF/game weight
   // v3: shifted 0.10 weight to RECENT_FORM based on 15-game tracker analysis
-  SEASON_AVG_WEIGHT: 0.55,
+  // v8.4: 0.55 -> 0.80
+  SEASON_AVG_WEIGHT: 0.80,
 
   // Rolling last-10 games GF/game weight
   // v3: raised from 0.35 to 0.45 to better capture current team form late-season
-  RECENT_FORM_WEIGHT: 0.45,
+  // v8.4 (Dec 2026): 0.45 -> 0.20. L10 was over-weighted: held-out 2016-18 games Brier .2437 -> .2420
+  RECENT_FORM_WEIGHT: 0.20,
 
   // Home ice bonus
   // v5: reduced further from 0.12 -> 0.08; away teams still under-predicted by +0.53/game
@@ -2022,8 +2024,8 @@ const LS_MIGRATED_KEY = 'nhl_migrated_v8';
 // that shows up (proxy file, old keys) is parked here instead of being merged in.
 // Bumped whenever MODEL_WEIGHTS defaults change. Stored settings saved under an older
 // stamp are ignored once, so a stale slider value can't silently override a new default.
-const SETTINGS_STAMP = 'v8-backtest-2026-10';
-const MODEL_VERSION  = 'v8.1';
+const SETTINGS_STAMP = 'v8.4-recent-form-2026-12';
+const MODEL_VERSION  = 'v8.4';
 const LS_ARCHIVE_KEY  = 'nhl_archive_pre_' + SEASON_START_YEAR;
 const isCurrentSeasonEntry = e => String(e?.gameId ?? '').startsWith(String(SEASON_START_YEAR));
 

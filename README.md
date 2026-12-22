@@ -1,6 +1,6 @@
 # NHL Predictor
 
-Runs the v8.3 prediction model every day on GitHub, sets the injury toggle automatically,
+Runs the v8.4 prediction model every day on GitHub, sets the injury toggle automatically,
 posts the picks to Discord and saves picks and results in this repo. Nothing needs to be
 running on your PC.
 
@@ -22,8 +22,8 @@ Until that secret exists, runs fail on purpose and nothing is posted or saved.
 Each run:
 
 1. Fills in final scores for earlier picks.
-2. Picks tonight's starting goalie for each team, then predicts today's games with the v8.3 model
-   (v8.1 maths + smarter injury toggle + automatic starting goalie).
+2. Picks tonight's starting goalie for each team, then predicts today's games with the v8.4 model
+   (v8.1 maths + smarter injury toggle + automatic starting goalie + less weight on the last 10 games).
 3. Posts to Discord, in the same format as the dashboard's Send to Discord button, plus a line
    naming the players behind each 🏥 and a results line.
 4. Saves to `data/tracker.json` (same fields as the dashboard tracker) and `data/last-run.json`
@@ -95,6 +95,7 @@ How a prop is scored (settings are in `src/props/config.js`):
 3. **Final %** = 60% model + 40% hit rate. **Edge** = Final % minus the no-vig consensus price.
 4. **Top picks** need the minimum games (NHL 8, NFL 4), a Final % of 55% or more, an edge of +3% or more,
    odds between −250 and +150, and at least 2 books.
+   NHL edges over 8% and NFL rushing/passing yards are never top picks (review of Dec 21, 2026).
 
 Top picks are logged to `data/props-tracker.json` and graded automatically (NHL from game logs the next day,
 NFL from nflverse weekly stats). NFL lines move all week, so the last run before kickoff is the one that counts.
