@@ -17,6 +17,8 @@ const SPORTS = {
     consistent: ['l10', 'l25', 'season'],   // all must beat the price for the ✓ badge
     shrinkGames: 8,
     minGames: 8,
+    // Review 2 (Dec 21 2026): picks with an edge of 8%+ went 50-58 (-22.7 units), smaller edges 80-40 (+11.1).
+    maxEdge: 0.08,            // replaces FILTERS.MAX_EDGE for NHL props
     marketWeight: 0,          // share of Final % taken straight from the no-vig market price
   },
   NHL_ML: { windows: [], weights: {}, consistent: [], shrinkGames: 0, minGames: 0, marketWeight: 0 },
@@ -30,6 +32,9 @@ const SPORTS = {
     // New model, no track record yet and it disagrees with the books too often → anchor halfway to the market.
     // Lower toward 0 if the graded results show the model beating the market price.
     marketWeight: 0.5,
+    // Review 2 (Dec 21 2026): 18-22 as picks, and the model's own numbers were worse than a coin flip here.
+    // Still listed under All props, never a Top pick.
+    noTopPicks: ['rushing_yards', 'passing_yards'],
   },
 };
 
@@ -42,7 +47,7 @@ const FILTERS = {
   MIN_BOOKS: 2,              // books currently offering the line (odds-feed mode only)
   // "Too good to be true" guards — when we disagree this much with the books, they usually know
   // something the stats don't (injury, depth-chart or role change). Shown in All props, never a Top pick.
-  MAX_EDGE: 0.15,            // measured before the market anchor
+  MAX_EDGE: 0.15,            // measured before the market anchor; a sport's own maxEdge (SPORTS) wins
   ROLE_RATIO_MIN: 0.60,      // our projection below 60% of the line, or
   ROLE_RATIO_MAX: 1.60,      // above 160% of it (lines over 1.5 only)
 };
@@ -118,10 +123,12 @@ const NFL_RATE = {
 
 // Markets per sport. `match` tests a SportsGameOdds statID; `stat` is the game-log field.
 const MARKETS = {
+  // In this feed's hockey data statID 'points' means GOALS; hockey points are 'goals+assists'
+  // (https://sportsgameodds.com/docs/data-types/stats). Until Dec 21 2026 Points props used goal odds.
   NHL: [
-    { key: 'points',  label: 'Points',        short: 'PTS', stat: 'points',  match: s => s === 'points',  scoring: true },
+    { key: 'points',  label: 'Points',        short: 'PTS', stat: 'points',  match: s => s === 'goals+assists', scoring: true },
     { key: 'assists', label: 'Assists',       short: 'AST', stat: 'assists', match: s => s === 'assists', scoring: true },
-    { key: 'goals',   label: 'Goals',         short: 'G',   stat: 'goals',   match: s => s === 'goals',   scoring: true },
+    { key: 'goals',   label: 'Goals',         short: 'G',   stat: 'goals',   match: s => s === 'points',  scoring: true },
     { key: 'shots',   label: 'Shots on Goal', short: 'SOG', stat: 'shots',   match: s => /^shots_?on_?goal$/i.test(s), scoring: false },
   ],
   NFL: [

@@ -174,7 +174,7 @@ function load() {
   $('explain').innerHTML = (DATA.settings.SPORTS[sport].marketWeight ? `Final % = ${Math.round(DATA.settings.SPORTS[sport].marketWeight * 100)}% market price + ${100 - Math.round(DATA.settings.SPORTS[sport].marketWeight * 100)}% of (60% model + 40% hit rate) — anchored to the books until the model proves itself; ` : 'Final % = 60% model + 40% hit rate; ') + `hit rate windows weighted ${W.map(k => `${k === 'season' ? 'season' : 'L' + k.slice(1)} ${Math.round(wt[k] * 100)}%`).join(' · ')}, small samples pulled toward the market). `
     + (sport === 'NFL' ? 'Model: yardage uses the player\'s average and week-to-week spread; receptions and TDs use a count model; both adjusted for the opponent vs that position. ' : '')
     + `Edge = Final % minus the no-vig consensus price. Hit rates: green = 5+ points above the price, yellow = within 5, red = 5+ below. ✓ = ${cons.map(k => k === 'season' ? 'season' : 'L' + k.slice(1)).join(', ')} all beat the price. `
-    + `Top picks (best ${DATA.settings.MAX_TOP_PICKS || 20}): ${DATA.settings.SPORTS[sport].minGames}+ games, Final ${Math.round(F.MIN_FINAL_PROB * 100)}%+, edge +${Math.round(F.MIN_EDGE * 100)}%+, odds ${F.MIN_ODDS} to +${F.MAX_ODDS}, ${F.MIN_BOOKS}+ books. Excluded (shown under All props with a ⚠): edges over ${Math.round(F.MAX_EDGE * 100)}%, and lines far from the player's history — the books usually know about an injury or role change the stats don't.`;
+    + `Top picks (best ${DATA.settings.MAX_TOP_PICKS || 20}): ${DATA.settings.SPORTS[sport].minGames}+ games, Final ${Math.round(F.MIN_FINAL_PROB * 100)}%+, edge +${Math.round(F.MIN_EDGE * 100)}%+, odds ${F.MIN_ODDS} to +${F.MAX_ODDS}, ${F.MIN_BOOKS}+ books. Excluded (shown under All props with a ⚠): edges over ${Math.round((DATA.settings.SPORTS[sport].maxEdge ?? F.MAX_EDGE) * 100)}%, and lines far from the player's history — the books usually know about an injury or role change the stats don't.`;
   $('recTitle').textContent = `${sport} prop record`;
   renderSide(); render();
 }
@@ -214,6 +214,7 @@ function hitCell(r, ref) {
 function flag(p) {
   const f = p.failed || [];
   if (f.includes('role')) return '<div class="flag">⚠ Line far from his history — likely role/injury change</div>';
+  if (f.includes('market-off')) return '<div class="flag">⏸ Not picked: this market has been losing</div>';
   if (f.includes('too-good')) return '<div class="flag">⚠ Edge too big — books likely know something</div>';
   if (f.includes('underdog')) return sport === 'NFL_ML' ? '<div class="flag">Market underdog — not a value pick (same rule as NHL for now)</div>' : '<div class="flag">Market underdog — paused as a value pick (6-21 through Dec 11)</div>';
   return '';

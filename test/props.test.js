@@ -36,12 +36,12 @@ test('small samples are pulled toward the market price', () => {
   near(b.shrunk, (1 * 1 + 0.55 * 8) / 9);                    // ~60%, not 100%
 });
 
-test('worked example ranks as a top pick with the consistent badge', () => {
+test('worked example: consistent badge, but its 8%+ edge is no longer a top pick', () => {
   // Hughes-style: 9/10 L10, 19/22 season, -174 (≈61% no-vig)
   const log = [1,1,1,1,1,1,1,1,0,1, 1,1,0,1,1,1,1,1,1,0, 1,1];
   const rates = sc.hitRates(log, 0.5, 'over');
   const s = sc.scoreProp({ modelProb: 0.68, rates, implied: 0.61, bookOdds: -174, gamesPlayed: log.length });
-  assert.ok(s.topPick, 'should pass filters: ' + s.failed);
+  assert.deepEqual(s.failed, ['too-good']);                 // the only reason (NHL maxEdge, Review 2)
   assert.ok(s.consistent);
   assert.ok(s.edge > 0.08 && s.edge < 0.16, 'edge ' + s.edge);
 });
@@ -315,4 +315,31 @@ test('NFL moneyline: Discord lists value sides for games within 30h', () => {
   assert.ok(msg.startsWith('💰 **NFL Moneyline value** (1)'), msg);
   assert.ok(/CIN\*\* -115 @ CAR/.test(msg) && !/KC/.test(msg));
   assert.ok(/NFL moneyline record: 3\/5/.test(msg));
+});
+
+// ── Review 2 (Dec 21 2026) ───────────────────────────────────────────
+test('NHL edge cap is 8%; NFL keeps the general cap', () => {
+  const flat = { l5: { pct: null }, l10: { pct: null }, l25: { pct: null }, l3: { pct: null }, season: { pct: null, n: 0 } };
+  const pick = (sport, modelProb) => sc.scoreProp({ modelProb, rates: flat, implied: 0.55, bookOdds: -130, gamesPlayed: 30, books: 5, sport, projection: 3, line: 2.5 });
+  // no hit-rate data: final = 60% model + 40% price, so model .65 = +6% and .70 = +9%
+  assert.ok(pick('NHL', 0.65).topPick);
+  assert.deepEqual(pick('NHL', 0.70).failed, ['too-good']);
+  assert.ok(pick('NFL', 0.70).topPick);
+});
+
+test('NFL rushing and passing yards are scored but never top picks', () => {
+  const rates = sc.hitRates([60, 70, 20, 65, 30, 75], 50.5, 'over', 'NFL');
+  const s = market => sc.scoreProp({ modelProb: 0.66, rates, implied: 0.52, bookOdds: -112, gamesPlayed: 6, books: 5, sport: 'NFL', projection: 58, line: 50.5, market });
+  assert.ok(s('receiving_yards').topPick);
+  for (const m of ['rushing_yards', 'passing_yards']) assert.deepEqual(s(m).failed, ['market-off']);
+});
+
+test("NHL: feed 'points' is goals, 'goals+assists' is points", () => {
+  const odd = (statID, bookOdds) => ({ oddID: `${statID}-X-game-ou-over`, statID, playerID: 'X', periodID: 'game', betTypeID: 'ou', sideID: 'over', bookOdds, bookOverUnder: '0.5', byBookmaker: { a: {} } });
+  const ev = { eventID: 'G', status: { startsAt: '2026-12-22T00:00:00Z' }, teams: { home: { teamID: 'H' }, away: { teamID: 'A' } },
+    players: { X: { playerID: 'X', teamID: 'H', name: 'X Y' } }, odds: { a: odd('points', '+120'), b: odd('goals+assists', '-300') } };
+  const rows = parseProps([ev], 'NHL', t => t.teamID, 0);
+  assert.equal(rows.find(r => r.market === 'goals').bookOdds, 120);
+  assert.equal(rows.find(r => r.market === 'points').bookOdds, -300);
+  assert.equal(rows.find(r => r.market === 'points').stat, 'points');
 });
