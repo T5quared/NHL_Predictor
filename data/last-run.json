@@ -82,10 +82,10 @@
       "away": "BOS",
       "home": "NYI",
       "pick": "BOS",
-      "winPctAway": 0.5422319035363032,
-      "winPctHome": 0.4577680964636967,
+      "winPctAway": 0.5022650680287544,
+      "winPctHome": 0.4977349319712457,
       "lambdaAway": 2.7838272333333336,
-      "lambdaHome": 2.533201562500001,
+      "lambdaHome": 2.770126384014423,
       "confidence": "LOW CONFIDENCE",
       "awayB2B": false,
       "homeB2B": false,
@@ -116,14 +116,14 @@
         "recentN": 10
       },
       "awayGoalie": {
-        "id": 8480022,
-        "name": "Michael DiPietro",
-        "savePct": 0.9136666666666666,
-        "rawSavePct": 0.92,
-        "priorWt": 0.33333333333333337,
-        "gs": 10,
+        "id": 8480280,
+        "name": "Jeremy Swayman",
+        "savePct": 0.88587,
+        "rawSavePct": 0.88587,
+        "priorWt": 0,
+        "gs": 26,
         "source": "report",
-        "status": "Unconfirmed"
+        "status": "Confirmed"
       },
       "homeGoalie": {
         "id": 8473575,

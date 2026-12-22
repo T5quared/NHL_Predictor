@@ -21740,9 +21740,9 @@
     "home": "NYI",
     "predWinner": "BOS",
     "predGoalsAway": 2.8,
-    "predGoalsHome": 2.5,
-    "winPctAway": 54,
-    "winPctHome": 46,
+    "predGoalsHome": 2.8,
+    "winPctAway": 50,
+    "winPctHome": 50,
     "confidence": "LOW CONFIDENCE",
     "confidenceCls": "conf-low",
     "modelVer": "v8.3",
@@ -21804,13 +21804,13 @@
         "gamesMissed": 13
       }
     ],
-    "goalieAway": "Michael DiPietro",
+    "goalieAway": "Jeremy Swayman",
     "goalieHome": "Semyon Varlamov",
     "goalieInfoAway": {
-      "name": "Michael DiPietro",
+      "name": "Jeremy Swayman",
       "source": "report",
-      "status": "Unconfirmed",
-      "savePct": 0.914
+      "status": "Confirmed",
+      "savePct": 0.886
     },
     "goalieInfoHome": {
       "name": "Semyon Varlamov",
@@ -21823,7 +21823,11 @@
     "actualWinner": null,
     "hit": null,
     "mae": null,
-    "saved": false
+    "saved": false,
+    "origPredWinner": "BOS",
+    "origWinPctAway": 54,
+    "origWinPctHome": 46,
+    "goalieUpdatedAt": "2026-12-22T23:08:14.762Z"
   },
   {
     "gameId": 2026020592,
