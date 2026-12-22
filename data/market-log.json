@@ -453,20 +453,20 @@
   "date": "2026-12-21",
   "away": "UTA",
   "home": "VAN",
-  "pHome": 0.2833,
-  "homeOdds": 240,
+  "pHome": 0.2865,
+  "homeOdds": 235,
   "awayOdds": -290,
   "books": 8,
-  "at": "2026-12-21T22:40:33.131Z"
+  "at": "2026-12-22T00:58:50.960Z"
  },
  "2026020589": {
   "date": "2026-12-21",
   "away": "CAR",
   "home": "VGK",
-  "pHome": 0.4082,
-  "homeOdds": 135,
-  "awayOdds": -160,
+  "pHome": 0.4049,
+  "homeOdds": 137,
+  "awayOdds": -163,
   "books": 8,
-  "at": "2026-12-21T22:40:33.131Z"
+  "at": "2026-12-22T00:58:50.960Z"
  }
 }
