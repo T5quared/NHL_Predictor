@@ -6,15 +6,17 @@
 // ════════════════════════════════════════════════════════════════════
 // v8.2 = v8.1 model maths + injury toggle ignores long-absent skaters (src/injuries.js)
 // v8.3 = same maths + tonight's starting goalie picked automatically (src/goalies.js)
-const MODEL_VERSION = 'v8.3';
+// v8.4 = recent form 0.45 -> 0.20, season average 0.55 -> 0.80 (Review 2, Dec 21 2026). Held-out 2016-18 games:
+//        Brier .2437 -> .2420; this season replayed: .2387 -> .2375. Better percentages, about the same picks.
+const MODEL_VERSION = 'v8.4';
 
 const MODEL_WEIGHTS = {
   BASE_GOALS: 3.35,
   LEAGUE_AVG_GOALS: 3.12,
   SHRINK_GAMES: 20,
   DEFENSE_WEIGHT: 1.0,
-  SEASON_AVG_WEIGHT: 0.55,
-  RECENT_FORM_WEIGHT: 0.45,
+  SEASON_AVG_WEIGHT: 0.80,
+  RECENT_FORM_WEIGHT: 0.20,
   HOME_ICE_BONUS: 0.10,
   CONF_HIGH_THRESHOLD: 0.35,
   CONF_MED_THRESHOLD: 0.20,

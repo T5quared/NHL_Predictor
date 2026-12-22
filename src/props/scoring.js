@@ -74,7 +74,7 @@ function blendedHitRate(rates, prior, sport = 'NHL') {
 }
 
 // Combine model + hit rate, compare to the market, apply the Top-pick filters
-function scoreProp({ modelProb, rates, implied, bookOdds, gamesPlayed, books = null, sport = 'NHL', projection = null, line = null }) {
+function scoreProp({ modelProb, rates, implied, bookOdds, gamesPlayed, books = null, sport = 'NHL', projection = null, line = null, market = null }) {
   const cfg = SPORTS[sport];
   const hit = blendedHitRate(rates, implied ?? modelProb, sport);
   const blend = BLEND.MODEL_WEIGHT * modelProb + BLEND.HIT_WEIGHT * (hit.shrunk ?? modelProb);
@@ -91,7 +91,8 @@ function scoreProp({ modelProb, rates, implied, bookOdds, gamesPlayed, books = n
   if (bookOdds != null && books != null && books < FILTERS.MIN_BOOKS) reasons.push('books');
   if (finalProb < FILTERS.MIN_FINAL_PROB) reasons.push('prob');
   if (edge != null && edge < FILTERS.MIN_EDGE) reasons.push('edge');
-  if (rawEdge != null && rawEdge > FILTERS.MAX_EDGE) reasons.push('too-good');
+  if (rawEdge != null && rawEdge > (cfg.maxEdge ?? FILTERS.MAX_EDGE)) reasons.push('too-good');
+  if (cfg.noTopPicks?.includes(market)) reasons.push('market-off');
   if (projection != null && line > 1.5 && (projection < FILTERS.ROLE_RATIO_MIN * line || projection > FILTERS.ROLE_RATIO_MAX * line)) reasons.push('role');
   if (Number.isFinite(odds) && (odds < FILTERS.MIN_ODDS || odds > FILTERS.MAX_ODDS)) reasons.push('odds');
   return {
