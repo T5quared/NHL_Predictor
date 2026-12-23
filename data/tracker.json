@@ -21726,12 +21726,16 @@
       "status": "Likely",
       "savePct": 0.897
     },
-    "actualGoalsAway": null,
-    "actualGoalsHome": null,
-    "actualWinner": null,
-    "hit": null,
-    "mae": null,
-    "saved": false
+    "actualGoalsAway": 2,
+    "actualGoalsHome": 1,
+    "actualWinner": "STL",
+    "hit": true,
+    "mae": 1.5999999999999999,
+    "saved": true,
+    "actualGoalieAway": "J. Hofer",
+    "goalieOkAway": true,
+    "actualGoalieHome": "A. Vasilevskiy",
+    "goalieOkHome": true
   },
   {
     "gameId": 2026020591,
@@ -21818,16 +21822,20 @@
       "status": "Confirmed",
       "savePct": 0.897
     },
-    "actualGoalsAway": null,
-    "actualGoalsHome": null,
-    "actualWinner": null,
-    "hit": null,
-    "mae": null,
-    "saved": false,
+    "actualGoalsAway": 2,
+    "actualGoalsHome": 5,
+    "actualWinner": "NYI",
+    "hit": false,
+    "mae": 1.5,
+    "saved": true,
     "origPredWinner": "BOS",
     "origWinPctAway": 54,
     "origWinPctHome": 46,
-    "goalieUpdatedAt": "2026-12-22T23:08:14.762Z"
+    "goalieUpdatedAt": "2026-12-22T23:08:14.762Z",
+    "actualGoalieAway": "J. Swayman",
+    "goalieOkAway": true,
+    "actualGoalieHome": "S. Varlamov",
+    "goalieOkHome": true
   },
   {
     "gameId": 2026020592,
@@ -21875,12 +21883,16 @@
       "status": "Confirmed",
       "savePct": 0.889
     },
-    "actualGoalsAway": null,
-    "actualGoalsHome": null,
-    "actualWinner": null,
-    "hit": null,
-    "mae": null,
-    "saved": false
+    "actualGoalsAway": 2,
+    "actualGoalsHome": 3,
+    "actualWinner": "NYR",
+    "hit": false,
+    "mae": 1.3000000000000003,
+    "saved": true,
+    "actualGoalieAway": "C. Hellebuyck",
+    "goalieOkAway": true,
+    "actualGoalieHome": "J. Korpisalo",
+    "goalieOkHome": true
   },
   {
     "gameId": 2026020593,
@@ -21947,12 +21959,16 @@
       "status": "Likely",
       "savePct": 0.897
     },
-    "actualGoalsAway": null,
-    "actualGoalsHome": null,
-    "actualWinner": null,
-    "hit": null,
-    "mae": null,
-    "saved": false
+    "actualGoalsAway": 4,
+    "actualGoalsHome": 3,
+    "actualWinner": "BUF",
+    "hit": true,
+    "mae": 0.34999999999999987,
+    "saved": true,
+    "actualGoalieAway": "C. Ellis",
+    "goalieOkAway": true,
+    "actualGoalieHome": "S. Murashov",
+    "goalieOkHome": true
   },
   {
     "gameId": 2026020594,
@@ -22000,16 +22016,20 @@
       "status": "Unconfirmed",
       "savePct": 0.888
     },
-    "actualGoalsAway": null,
-    "actualGoalsHome": null,
-    "actualWinner": null,
-    "hit": null,
-    "mae": null,
-    "saved": false,
+    "actualGoalsAway": 3,
+    "actualGoalsHome": 4,
+    "actualWinner": "CBJ",
+    "hit": false,
+    "mae": 0.6000000000000001,
+    "saved": true,
     "origPredWinner": "CBJ",
     "origWinPctAway": 48,
     "origWinPctHome": 52,
-    "goalieUpdatedAt": "2026-12-22T20:46:38.119Z"
+    "goalieUpdatedAt": "2026-12-22T20:46:38.119Z",
+    "actualGoalieAway": "J. Fowler",
+    "goalieOkAway": true,
+    "actualGoalieHome": "J. Greaves",
+    "goalieOkHome": true
   },
   {
     "gameId": 2026020595,
@@ -22050,12 +22070,16 @@
       "status": "Confirmed",
       "savePct": 0.914
     },
-    "actualGoalsAway": null,
-    "actualGoalsHome": null,
-    "actualWinner": null,
-    "hit": null,
-    "mae": null,
-    "saved": false
+    "actualGoalsAway": 3,
+    "actualGoalsHome": 6,
+    "actualWinner": "DET",
+    "hit": true,
+    "mae": 2,
+    "saved": true,
+    "actualGoalieAway": "S. Bobrovsky",
+    "goalieOkAway": false,
+    "actualGoalieHome": "M. Postava",
+    "goalieOkHome": true
   },
   {
     "gameId": 2026020596,
@@ -22103,12 +22127,16 @@
       "status": "Unconfirmed",
       "savePct": 0.908
     },
-    "actualGoalsAway": null,
-    "actualGoalsHome": null,
-    "actualWinner": null,
-    "hit": null,
-    "mae": null,
-    "saved": false
+    "actualGoalsAway": 3,
+    "actualGoalsHome": 2,
+    "actualWinner": "WPG",
+    "hit": false,
+    "mae": 0.8,
+    "saved": true,
+    "actualGoalieAway": "S. Skinner",
+    "goalieOkAway": true,
+    "actualGoalieHome": "J. Saros",
+    "goalieOkHome": true
   },
   {
     "gameId": 2026020597,
@@ -22170,12 +22198,16 @@
       "status": "Unconfirmed",
       "savePct": 0.907
     },
-    "actualGoalsAway": null,
-    "actualGoalsHome": null,
-    "actualWinner": null,
-    "hit": null,
-    "mae": null,
-    "saved": false
+    "actualGoalsAway": 2,
+    "actualGoalsHome": 5,
+    "actualWinner": "DAL",
+    "hit": true,
+    "mae": 0.7000000000000002,
+    "saved": true,
+    "actualGoalieAway": "D. Wolf",
+    "goalieOkAway": true,
+    "actualGoalieHome": "J. Oettinger",
+    "goalieOkHome": true
   },
   {
     "gameId": 2026020598,
@@ -22216,12 +22248,16 @@
       "status": "Confirmed",
       "savePct": 0.907
     },
-    "actualGoalsAway": null,
-    "actualGoalsHome": null,
-    "actualWinner": null,
-    "hit": null,
-    "mae": null,
-    "saved": false
+    "actualGoalsAway": 9,
+    "actualGoalsHome": 3,
+    "actualWinner": "LAK",
+    "hit": false,
+    "mae": 3.4,
+    "saved": true,
+    "actualGoalieAway": "A. Forsberg",
+    "goalieOkAway": true,
+    "actualGoalieHome": "J. Wallstedt",
+    "goalieOkHome": true
   },
   {
     "gameId": 2026020600,
@@ -22269,12 +22305,16 @@
       "status": "Unconfirmed",
       "savePct": 0.871
     },
-    "actualGoalsAway": null,
-    "actualGoalsHome": null,
-    "actualWinner": null,
-    "hit": null,
-    "mae": null,
-    "saved": false
+    "actualGoalsAway": 1,
+    "actualGoalsHome": 3,
+    "actualWinner": "ANA",
+    "hit": false,
+    "mae": 1.8499999999999999,
+    "saved": true,
+    "actualGoalieAway": "C. Hart",
+    "goalieOkAway": true,
+    "actualGoalieHome": "V. Husso",
+    "goalieOkHome": true
   },
   {
     "gameId": 2026020599,
@@ -22315,11 +22355,15 @@
       "status": "Unconfirmed",
       "savePct": 0.895
     },
-    "actualGoalsAway": null,
-    "actualGoalsHome": null,
-    "actualWinner": null,
-    "hit": null,
-    "mae": null,
-    "saved": false
+    "actualGoalsAway": 5,
+    "actualGoalsHome": 2,
+    "actualWinner": "SJS",
+    "hit": false,
+    "mae": 1.95,
+    "saved": true,
+    "actualGoalieAway": "A. Nedeljkovic",
+    "goalieOkAway": true,
+    "actualGoalieHome": "P. Grubauer",
+    "goalieOkHome": true
   }
 ]
