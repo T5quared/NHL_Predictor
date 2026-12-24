@@ -14913,10 +14913,10 @@
   "loggedAt": "2026-12-24T18:07:25.952Z",
   "actual": null,
   "result": null,
-  "closeLine": 27.5,
+  "closeLine": 26.5,
   "closeOdds": -113,
-  "closeImplied": 0.499,
-  "closeAt": "2026-12-24T20:43:51.317Z"
+  "closeImplied": 0.501,
+  "closeAt": "2026-12-24T23:13:33.358Z"
  },
  {
   "date": "2026-12-25",
