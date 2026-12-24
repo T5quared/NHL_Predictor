@@ -14912,7 +14912,11 @@
   "consistent": true,
   "loggedAt": "2026-12-24T18:07:25.952Z",
   "actual": null,
-  "result": null
+  "result": null,
+  "closeLine": 27.5,
+  "closeOdds": -113,
+  "closeImplied": 0.499,
+  "closeAt": "2026-12-24T20:43:51.317Z"
  },
  {
   "date": "2026-12-25",
