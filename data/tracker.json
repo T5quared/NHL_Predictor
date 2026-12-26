@@ -22854,10 +22854,10 @@
     "away": "VAN",
     "home": "CGY",
     "predWinner": "CGY",
-    "predGoalsAway": 2.9,
+    "predGoalsAway": 3,
     "predGoalsHome": 3.5,
-    "winPctAway": 41,
-    "winPctHome": 59,
+    "winPctAway": 42,
+    "winPctHome": 58,
     "confidence": "LOW CONFIDENCE",
     "confidenceCls": "conf-low",
     "modelVer": "v8.3",
@@ -22906,25 +22906,29 @@
       }
     ],
     "goalieAway": "Leevi Merilainen",
-    "goalieHome": "Devin Cooley",
+    "goalieHome": "Dustin Wolf",
     "goalieInfoAway": {
       "name": "Leevi Merilainen",
       "source": "report",
-      "status": "Unconfirmed",
+      "status": "Likely",
       "savePct": 0.881
     },
     "goalieInfoHome": {
-      "name": "Devin Cooley",
+      "name": "Dustin Wolf",
       "source": "report",
-      "status": "Unconfirmed",
-      "savePct": 0.894
+      "status": "Confirmed",
+      "savePct": 0.88
     },
     "actualGoalsAway": null,
     "actualGoalsHome": null,
     "actualWinner": null,
     "hit": null,
     "mae": null,
-    "saved": false
+    "saved": false,
+    "origPredWinner": "CGY",
+    "origWinPctAway": 41,
+    "origWinPctHome": 59,
+    "goalieUpdatedAt": "2026-12-26T19:22:01.729Z"
   },
   {
     "gameId": 2026020610,

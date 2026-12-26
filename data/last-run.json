@@ -495,9 +495,9 @@
       "away": "VAN",
       "home": "CGY",
       "pick": "CGY",
-      "winPctAway": 0.4070077676645897,
-      "winPctHome": 0.5929922323354103,
-      "lambdaAway": 2.8535367332194403,
+      "winPctAway": 0.4247743100205097,
+      "winPctHome": 0.5752256899794903,
+      "lambdaAway": 2.9659205124196375,
       "lambdaHome": 3.456167003990021,
       "confidence": "LOW CONFIDENCE",
       "awayB2B": false,
@@ -536,17 +536,17 @@
         "priorWt": 0,
         "gs": 25,
         "source": "report",
-        "status": "Unconfirmed"
+        "status": "Likely"
       },
       "homeGoalie": {
-        "id": 8482445,
-        "name": "Devin Cooley",
-        "savePct": 0.89384,
-        "rawSavePct": 0.89384,
+        "id": 8481692,
+        "name": "Dustin Wolf",
+        "savePct": 0.88043,
+        "rawSavePct": 0.88043,
         "priorWt": 0,
-        "gs": 17,
+        "gs": 20,
         "source": "report",
-        "status": "Unconfirmed"
+        "status": "Confirmed"
       }
     },
     {
