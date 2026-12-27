@@ -23139,9 +23139,9 @@
     "home": "STL",
     "predWinner": "STL",
     "predGoalsAway": 2.6,
-    "predGoalsHome": 3.6,
-    "winPctAway": 35,
-    "winPctHome": 65,
+    "predGoalsHome": 3.7,
+    "winPctAway": 33,
+    "winPctHome": 67,
     "confidence": "MEDIUM CONFIDENCE",
     "confidenceCls": "conf-med",
     "modelVer": "v8.3",
@@ -23157,18 +23157,18 @@
     "injPlayersHome": [],
     "injSkippedAway": [],
     "injSkippedHome": [],
-    "goalieAway": "Dylan Garand",
+    "goalieAway": "Joonas Korpisalo",
     "goalieHome": "Joel Hofer",
     "goalieInfoAway": {
-      "name": "Dylan Garand",
+      "name": "Joonas Korpisalo",
       "source": "report",
-      "status": "Unconfirmed",
-      "savePct": 0.901
+      "status": "Confirmed",
+      "savePct": 0.891
     },
     "goalieInfoHome": {
       "name": "Joel Hofer",
       "source": "report",
-      "status": "Unconfirmed",
+      "status": "Confirmed",
       "savePct": 0.92
     },
     "actualGoalsAway": null,
@@ -23176,7 +23176,11 @@
     "actualWinner": null,
     "hit": null,
     "mae": null,
-    "saved": false
+    "saved": false,
+    "origPredWinner": "STL",
+    "origWinPctAway": 35,
+    "origWinPctHome": 65,
+    "goalieUpdatedAt": "2026-12-27T21:01:49.995Z"
   },
   {
     "gameId": 2026020613,
@@ -23184,10 +23188,10 @@
     "away": "EDM",
     "home": "CBJ",
     "predWinner": "EDM",
-    "predGoalsAway": 3.7,
+    "predGoalsAway": 3.5,
     "predGoalsHome": 2.8,
-    "winPctAway": 63,
-    "winPctHome": 37,
+    "winPctAway": 61,
+    "winPctHome": 39,
     "confidence": "MEDIUM CONFIDENCE",
     "confidenceCls": "conf-med",
     "modelVer": "v8.3",
@@ -23211,7 +23215,7 @@
     ],
     "injSkippedHome": [],
     "goalieAway": "Devon Levi",
-    "goalieHome": "Jet Greaves",
+    "goalieHome": "Cam Talbot",
     "goalieInfoAway": {
       "name": "Devon Levi",
       "source": "report",
@@ -23219,17 +23223,21 @@
       "savePct": 0.907
     },
     "goalieInfoHome": {
-      "name": "Jet Greaves",
+      "name": "Cam Talbot",
       "source": "report",
-      "status": "Unconfirmed",
-      "savePct": 0.884
+      "status": "Confirmed",
+      "savePct": 0.896
     },
     "actualGoalsAway": null,
     "actualGoalsHome": null,
     "actualWinner": null,
     "hit": null,
     "mae": null,
-    "saved": false
+    "saved": false,
+    "origPredWinner": "EDM",
+    "origWinPctAway": 63,
+    "origWinPctHome": 37,
+    "goalieUpdatedAt": "2026-12-27T21:01:49.995Z"
   },
   {
     "gameId": 2026020615,
