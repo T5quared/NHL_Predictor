@@ -16543,7 +16543,11 @@
   "consistent": true,
   "loggedAt": "2026-12-27T17:15:30.694Z",
   "actual": null,
-  "result": null
+  "result": null,
+  "closeLine": 0.5,
+  "closeOdds": -180,
+  "closeImplied": 0.5968,
+  "closeAt": "2026-12-27T18:07:25.595Z"
  },
  {
   "date": "2026-12-27",
@@ -16678,7 +16682,11 @@
   "consistent": true,
   "loggedAt": "2026-12-27T17:15:30.694Z",
   "actual": null,
-  "result": null
+  "result": null,
+  "closeLine": 0.5,
+  "closeOdds": -162,
+  "closeImplied": 0.5798,
+  "closeAt": "2026-12-27T18:07:25.595Z"
  },
  {
   "date": "2026-12-27",
@@ -16732,7 +16740,11 @@
   "consistent": true,
   "loggedAt": "2026-12-27T17:15:30.694Z",
   "actual": null,
-  "result": null
+  "result": null,
+  "closeLine": 0.5,
+  "closeOdds": 106,
+  "closeImplied": 0.4587,
+  "closeAt": "2026-12-27T18:07:25.595Z"
  },
  {
   "date": "2026-12-27",
@@ -16948,7 +16960,11 @@
   "consistent": true,
   "loggedAt": "2026-12-27T17:15:30.694Z",
   "actual": null,
-  "result": null
+  "result": null,
+  "closeLine": 1.5,
+  "closeOdds": -160,
+  "closeImplied": 0.5752,
+  "closeAt": "2026-12-27T18:07:25.595Z"
  },
  {
   "date": "2026-12-27",
@@ -16975,7 +16991,11 @@
   "consistent": true,
   "loggedAt": "2026-12-27T17:15:30.694Z",
   "actual": null,
-  "result": null
+  "result": null,
+  "closeLine": 0.5,
+  "closeOdds": -235,
+  "closeImplied": 0.6622,
+  "closeAt": "2026-12-27T18:07:25.595Z"
  },
  {
   "date": "2026-12-27",
@@ -17029,7 +17049,11 @@
   "consistent": true,
   "loggedAt": "2026-12-27T17:15:30.694Z",
   "actual": null,
-  "result": null
+  "result": null,
+  "closeLine": 0.5,
+  "closeOdds": -248,
+  "closeImplied": 0.6743,
+  "closeAt": "2026-12-27T18:07:25.595Z"
  },
  {
   "date": "2026-12-27",
@@ -17056,7 +17080,11 @@
   "consistent": true,
   "loggedAt": "2026-12-27T17:15:30.694Z",
   "actual": null,
-  "result": null
+  "result": null,
+  "closeLine": 0.5,
+  "closeOdds": -169,
+  "closeImplied": 0.6047,
+  "closeAt": "2026-12-27T18:07:25.595Z"
  },
  {
   "date": "2026-12-27",
@@ -17085,7 +17113,10 @@
   "consistent": false,
   "loggedAt": "2026-12-27T17:15:30.694Z",
   "actual": null,
-  "result": null
+  "result": null,
+  "closeOdds": -136,
+  "closeImplied": 0.5536,
+  "closeAt": "2026-12-27T18:07:25.595Z"
  },
  {
   "date": "2026-12-27",
@@ -17114,7 +17145,10 @@
   "consistent": false,
   "loggedAt": "2026-12-27T17:15:30.694Z",
   "actual": null,
-  "result": null
+  "result": null,
+  "closeOdds": -149,
+  "closeImplied": 0.5745,
+  "closeAt": "2026-12-27T18:07:25.595Z"
  },
  {
   "date": "2026-12-27",
