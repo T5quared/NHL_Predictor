@@ -23875,10 +23875,10 @@
     "away": "LAK",
     "home": "VAN",
     "predWinner": "LAK",
-    "predGoalsAway": 4.1,
+    "predGoalsAway": 4.6,
     "predGoalsHome": 2.6,
-    "winPctAway": 71,
-    "winPctHome": 29,
+    "winPctAway": 76,
+    "winPctHome": 24,
     "confidence": "HIGH CONFIDENCE",
     "confidenceCls": "conf-high",
     "modelVer": "v8.3",
@@ -23927,24 +23927,28 @@
       }
     ],
     "goalieAway": "Anton Forsberg",
-    "goalieHome": "Leevi Merilainen",
+    "goalieHome": "Kevin Lankinen",
     "goalieInfoAway": {
       "name": "Anton Forsberg",
       "source": "report",
-      "status": "Unconfirmed",
+      "status": "Likely",
       "savePct": 0.91
     },
     "goalieInfoHome": {
-      "name": "Leevi Merilainen",
+      "name": "Kevin Lankinen",
       "source": "report",
-      "status": "Unconfirmed",
-      "savePct": 0.882
+      "status": "Confirmed",
+      "savePct": 0.845
     },
     "actualGoalsAway": null,
     "actualGoalsHome": null,
     "actualWinner": null,
     "hit": null,
     "mae": null,
-    "saved": false
+    "saved": false,
+    "origPredWinner": "LAK",
+    "origWinPctAway": 71,
+    "origWinPctHome": 29,
+    "goalieUpdatedAt": "2026-12-28T22:30:41.517Z"
   }
 ]

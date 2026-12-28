@@ -377,9 +377,9 @@
       "away": "LAK",
       "home": "VAN",
       "pick": "LAK",
-      "winPctAway": 0.7090568169286611,
-      "winPctHome": 0.2909431830713389,
-      "lambdaAway": 4.095456749519232,
+      "winPctAway": 0.7605346635324477,
+      "winPctHome": 0.2394653364675523,
+      "lambdaAway": 4.565236958461539,
       "lambdaHome": 2.6459458863095247,
       "confidence": "HIGH CONFIDENCE",
       "awayB2B": false,
@@ -418,17 +418,17 @@
         "priorWt": 0.06666666666666665,
         "gs": 14,
         "source": "report",
-        "status": "Unconfirmed"
+        "status": "Likely"
       },
       "homeGoalie": {
-        "id": 8482447,
-        "name": "Leevi Merilainen",
-        "savePct": 0.88242,
-        "rawSavePct": 0.88242,
-        "priorWt": 0,
-        "gs": 26,
+        "id": 8480947,
+        "name": "Kevin Lankinen",
+        "savePct": 0.844808,
+        "rawSavePct": 0.83714,
+        "priorWt": 0.19999999999999996,
+        "gs": 12,
         "source": "report",
-        "status": "Unconfirmed"
+        "status": "Confirmed"
       }
     }
   ],
