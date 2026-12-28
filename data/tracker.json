@@ -23125,12 +23125,16 @@
       "status": "Unconfirmed",
       "savePct": 0.884
     },
-    "actualGoalsAway": null,
-    "actualGoalsHome": null,
-    "actualWinner": null,
-    "hit": null,
-    "mae": null,
-    "saved": false
+    "actualGoalsAway": 1,
+    "actualGoalsHome": 3,
+    "actualWinner": "CHI",
+    "hit": false,
+    "mae": 1.55,
+    "saved": true,
+    "actualGoalieAway": "J. Woll",
+    "goalieOkAway": true,
+    "actualGoalieHome": "S. Knight",
+    "goalieOkHome": true
   },
   {
     "gameId": 2026020614,
@@ -23171,16 +23175,20 @@
       "status": "Confirmed",
       "savePct": 0.92
     },
-    "actualGoalsAway": null,
-    "actualGoalsHome": null,
-    "actualWinner": null,
-    "hit": null,
-    "mae": null,
-    "saved": false,
+    "actualGoalsAway": 4,
+    "actualGoalsHome": 2,
+    "actualWinner": "NYR",
+    "hit": false,
+    "mae": 1.55,
+    "saved": true,
     "origPredWinner": "STL",
     "origWinPctAway": 35,
     "origWinPctHome": 65,
-    "goalieUpdatedAt": "2026-12-27T21:01:49.995Z"
+    "goalieUpdatedAt": "2026-12-27T21:01:49.995Z",
+    "actualGoalieAway": "J. Korpisalo",
+    "goalieOkAway": true,
+    "actualGoalieHome": "J. Hofer",
+    "goalieOkHome": true
   },
   {
     "gameId": 2026020613,
@@ -23228,16 +23236,20 @@
       "status": "Confirmed",
       "savePct": 0.896
     },
-    "actualGoalsAway": null,
-    "actualGoalsHome": null,
-    "actualWinner": null,
-    "hit": null,
-    "mae": null,
-    "saved": false,
+    "actualGoalsAway": 4,
+    "actualGoalsHome": 3,
+    "actualWinner": "EDM",
+    "hit": true,
+    "mae": 0.3500000000000001,
+    "saved": true,
     "origPredWinner": "EDM",
     "origWinPctAway": 63,
     "origWinPctHome": 37,
-    "goalieUpdatedAt": "2026-12-27T21:01:49.995Z"
+    "goalieUpdatedAt": "2026-12-27T21:01:49.995Z",
+    "actualGoalieAway": "D. Levi",
+    "goalieOkAway": true,
+    "actualGoalieHome": "C. Talbot",
+    "goalieOkHome": true
   },
   {
     "gameId": 2026020615,
@@ -23305,12 +23317,16 @@
       "status": "Unconfirmed",
       "savePct": 0.907
     },
-    "actualGoalsAway": null,
-    "actualGoalsHome": null,
-    "actualWinner": null,
-    "hit": null,
-    "mae": null,
-    "saved": false
+    "actualGoalsAway": 2,
+    "actualGoalsHome": 3,
+    "actualWinner": "MTL",
+    "hit": false,
+    "mae": 0.5999999999999999,
+    "saved": true,
+    "actualGoalieAway": "J. Oettinger",
+    "goalieOkAway": true,
+    "actualGoalieHome": "J. Fowler",
+    "goalieOkHome": true
   },
   {
     "gameId": 2026020616,
@@ -23384,12 +23400,16 @@
       "status": "Unconfirmed",
       "savePct": 0.883
     },
-    "actualGoalsAway": null,
-    "actualGoalsHome": null,
-    "actualWinner": null,
-    "hit": null,
-    "mae": null,
-    "saved": false
+    "actualGoalsAway": 4,
+    "actualGoalsHome": 1,
+    "actualWinner": "BOS",
+    "hit": false,
+    "mae": 2.05,
+    "saved": true,
+    "actualGoalieAway": "M. DiPietro",
+    "goalieOkAway": true,
+    "actualGoalieHome": "J. Allen",
+    "goalieOkHome": true
   },
   {
     "gameId": 2026020617,
@@ -23457,12 +23477,16 @@
       "status": "Unconfirmed",
       "savePct": 0.891
     },
-    "actualGoalsAway": null,
-    "actualGoalsHome": null,
-    "actualWinner": null,
-    "hit": null,
-    "mae": null,
-    "saved": false
+    "actualGoalsAway": 1,
+    "actualGoalsHome": 2,
+    "actualWinner": "NYI",
+    "hit": false,
+    "mae": 1.05,
+    "saved": true,
+    "actualGoalieAway": "L. Ullmark",
+    "goalieOkAway": true,
+    "actualGoalieHome": "S. Varlamov",
+    "goalieOkHome": true
   },
   {
     "gameId": 2026020618,
@@ -23509,6 +23533,412 @@
       "source": "report",
       "status": "Unconfirmed",
       "savePct": 0.876
+    },
+    "actualGoalsAway": 3,
+    "actualGoalsHome": 4,
+    "actualWinner": "ANA",
+    "hit": false,
+    "mae": 0.8999999999999999,
+    "saved": true,
+    "actualGoalieAway": "S. Wedgewood",
+    "goalieOkAway": true,
+    "actualGoalieHome": "V. Husso",
+    "goalieOkHome": true
+  },
+  {
+    "gameId": 2026020619,
+    "date": "2026-12-28",
+    "away": "VGK",
+    "home": "MIN",
+    "predWinner": "MIN",
+    "predGoalsAway": 3.2,
+    "predGoalsHome": 3.3,
+    "winPctAway": 48,
+    "winPctHome": 52,
+    "confidence": "LOW CONFIDENCE",
+    "confidenceCls": "conf-low",
+    "modelVer": "v8.3",
+    "gpAway": 39,
+    "gpHome": 40,
+    "injAway": false,
+    "injHome": false,
+    "auto": true,
+    "injuryMode": "auto",
+    "awayB2B": false,
+    "homeB2B": false,
+    "injPlayersAway": [],
+    "injPlayersHome": [],
+    "injSkippedAway": [],
+    "injSkippedHome": [],
+    "goalieAway": "Carter Hart",
+    "goalieHome": "Filip Gustavsson",
+    "goalieInfoAway": {
+      "name": "Carter Hart",
+      "source": "report",
+      "status": "Unconfirmed",
+      "savePct": 0.887
+    },
+    "goalieInfoHome": {
+      "name": "Filip Gustavsson",
+      "source": "report",
+      "status": "Confirmed",
+      "savePct": 0.882
+    },
+    "actualGoalsAway": null,
+    "actualGoalsHome": null,
+    "actualWinner": null,
+    "hit": null,
+    "mae": null,
+    "saved": false
+  },
+  {
+    "gameId": 2026020620,
+    "date": "2026-12-28",
+    "away": "DET",
+    "home": "BUF",
+    "predWinner": "BUF",
+    "predGoalsAway": 3.2,
+    "predGoalsHome": 3.5,
+    "winPctAway": 46,
+    "winPctHome": 54,
+    "confidence": "LOW CONFIDENCE",
+    "confidenceCls": "conf-low",
+    "modelVer": "v8.3",
+    "gpAway": 38,
+    "gpHome": 38,
+    "injAway": false,
+    "injHome": false,
+    "auto": true,
+    "injuryMode": "auto",
+    "awayB2B": false,
+    "homeB2B": false,
+    "injPlayersAway": [],
+    "injPlayersHome": [],
+    "injSkippedAway": [],
+    "injSkippedHome": [
+      {
+        "name": "Mattias Samuelsson",
+        "role": "D3",
+        "status": "Injured Reserve",
+        "gamesMissed": 10
+      },
+      {
+        "name": "Noah Ostlund",
+        "role": "F4",
+        "status": "Injured Reserve",
+        "gamesMissed": 13
+      }
+    ],
+    "goalieAway": "Michal Postava",
+    "goalieHome": "Colten Ellis",
+    "goalieInfoAway": {
+      "name": "Michal Postava",
+      "source": "report",
+      "status": "Unconfirmed",
+      "savePct": 0.916
+    },
+    "goalieInfoHome": {
+      "name": "Colten Ellis",
+      "source": "report",
+      "status": "Likely",
+      "savePct": 0.886
+    },
+    "actualGoalsAway": null,
+    "actualGoalsHome": null,
+    "actualWinner": null,
+    "hit": null,
+    "mae": null,
+    "saved": false
+  },
+  {
+    "gameId": 2026020621,
+    "date": "2026-12-28",
+    "away": "NSH",
+    "home": "FLA",
+    "predWinner": "FLA",
+    "predGoalsAway": 3.2,
+    "predGoalsHome": 3.4,
+    "winPctAway": 48,
+    "winPctHome": 52,
+    "confidence": "LOW CONFIDENCE",
+    "confidenceCls": "conf-low",
+    "modelVer": "v8.3",
+    "gpAway": 38,
+    "gpHome": 38,
+    "injAway": false,
+    "injHome": false,
+    "auto": true,
+    "injuryMode": "auto",
+    "awayB2B": false,
+    "homeB2B": false,
+    "injPlayersAway": [],
+    "injPlayersHome": [],
+    "injSkippedAway": [],
+    "injSkippedHome": [],
+    "goalieAway": "Juuse Saros",
+    "goalieHome": "Akira Schmid",
+    "goalieInfoAway": {
+      "name": "Juuse Saros",
+      "source": "report",
+      "status": "Unconfirmed",
+      "savePct": 0.91
+    },
+    "goalieInfoHome": {
+      "name": "Akira Schmid",
+      "source": "report",
+      "status": "Confirmed",
+      "savePct": 0.886
+    },
+    "actualGoalsAway": null,
+    "actualGoalsHome": null,
+    "actualWinner": null,
+    "hit": null,
+    "mae": null,
+    "saved": false
+  },
+  {
+    "gameId": 2026020622,
+    "date": "2026-12-28",
+    "away": "EDM",
+    "home": "WSH",
+    "predWinner": "EDM",
+    "predGoalsAway": 3.4,
+    "predGoalsHome": 3,
+    "winPctAway": 56,
+    "winPctHome": 44,
+    "confidence": "LOW CONFIDENCE",
+    "confidenceCls": "conf-low",
+    "modelVer": "v8.3",
+    "gpAway": 40,
+    "gpHome": 35,
+    "injAway": false,
+    "injHome": true,
+    "auto": true,
+    "injuryMode": "auto",
+    "awayB2B": true,
+    "homeB2B": false,
+    "injPlayersAway": [],
+    "injPlayersHome": [
+      {
+        "name": "Boone Jenner",
+        "role": "F6",
+        "status": "Injured Reserve",
+        "gamesMissed": 4
+      }
+    ],
+    "injSkippedAway": [
+      {
+        "name": "Zach Hyman",
+        "role": "F3",
+        "status": "Injured Reserve",
+        "gamesMissed": 26
+      }
+    ],
+    "injSkippedHome": [
+      {
+        "name": "Jakob Chychrun",
+        "role": "D1",
+        "status": "Injured Reserve",
+        "gamesMissed": 11
+      }
+    ],
+    "goalieAway": "Tristan Jarry",
+    "goalieHome": "Logan Thompson",
+    "goalieInfoAway": {
+      "name": "Tristan Jarry",
+      "source": "report",
+      "status": "Confirmed",
+      "savePct": 0.908
+    },
+    "goalieInfoHome": {
+      "name": "Logan Thompson",
+      "source": "report",
+      "status": "Likely",
+      "savePct": 0.892
+    },
+    "actualGoalsAway": null,
+    "actualGoalsHome": null,
+    "actualWinner": null,
+    "hit": null,
+    "mae": null,
+    "saved": false
+  },
+  {
+    "gameId": 2026020623,
+    "date": "2026-12-28",
+    "away": "TBL",
+    "home": "CAR",
+    "predWinner": "CAR",
+    "predGoalsAway": 2.2,
+    "predGoalsHome": 3.9,
+    "winPctAway": 24,
+    "winPctHome": 76,
+    "confidence": "HIGH CONFIDENCE",
+    "confidenceCls": "conf-high",
+    "modelVer": "v8.3",
+    "gpAway": 38,
+    "gpHome": 37,
+    "injAway": false,
+    "injHome": false,
+    "auto": true,
+    "injuryMode": "auto",
+    "awayB2B": false,
+    "homeB2B": false,
+    "injPlayersAway": [],
+    "injPlayersHome": [],
+    "injSkippedAway": [],
+    "injSkippedHome": [],
+    "goalieAway": "Andrei Vasilevskiy",
+    "goalieHome": "Pyotr Kochetkov",
+    "goalieInfoAway": {
+      "name": "Andrei Vasilevskiy",
+      "source": "report",
+      "status": "Unconfirmed",
+      "savePct": 0.901
+    },
+    "goalieInfoHome": {
+      "name": "Pyotr Kochetkov",
+      "source": "report",
+      "status": "Unconfirmed",
+      "savePct": 0.912
+    },
+    "actualGoalsAway": null,
+    "actualGoalsHome": null,
+    "actualWinner": null,
+    "hit": null,
+    "mae": null,
+    "saved": false
+  },
+  {
+    "gameId": 2026020624,
+    "date": "2026-12-28",
+    "away": "SJS",
+    "home": "WPG",
+    "predWinner": "SJS",
+    "predGoalsAway": 3.4,
+    "predGoalsHome": 3.4,
+    "winPctAway": 50,
+    "winPctHome": 50,
+    "confidence": "LOW CONFIDENCE",
+    "confidenceCls": "conf-low",
+    "modelVer": "v8.3",
+    "gpAway": 41,
+    "gpHome": 40,
+    "injAway": false,
+    "injHome": true,
+    "auto": true,
+    "injuryMode": "auto",
+    "awayB2B": false,
+    "homeB2B": false,
+    "injPlayersAway": [],
+    "injPlayersHome": [
+      {
+        "name": "Gabriel Vilardi",
+        "role": "F3",
+        "status": "Injured Reserve",
+        "gamesMissed": 1
+      }
+    ],
+    "injSkippedAway": [],
+    "injSkippedHome": [
+      {
+        "name": "Dylan DeMelo",
+        "role": "D4",
+        "status": "Injured Reserve",
+        "gamesMissed": 20
+      }
+    ],
+    "goalieAway": "Alex Nedeljkovic",
+    "goalieHome": "Stuart Skinner",
+    "goalieInfoAway": {
+      "name": "Alex Nedeljkovic",
+      "source": "report",
+      "status": "Unconfirmed",
+      "savePct": 0.886
+    },
+    "goalieInfoHome": {
+      "name": "Stuart Skinner",
+      "source": "report",
+      "status": "Confirmed",
+      "savePct": 0.897
+    },
+    "actualGoalsAway": null,
+    "actualGoalsHome": null,
+    "actualWinner": null,
+    "hit": null,
+    "mae": null,
+    "saved": false
+  },
+  {
+    "gameId": 2026020625,
+    "date": "2026-12-28",
+    "away": "LAK",
+    "home": "VAN",
+    "predWinner": "LAK",
+    "predGoalsAway": 4.1,
+    "predGoalsHome": 2.6,
+    "winPctAway": 71,
+    "winPctHome": 29,
+    "confidence": "HIGH CONFIDENCE",
+    "confidenceCls": "conf-high",
+    "modelVer": "v8.3",
+    "gpAway": 36,
+    "gpHome": 40,
+    "injAway": true,
+    "injHome": false,
+    "auto": true,
+    "injuryMode": "auto",
+    "awayB2B": false,
+    "homeB2B": false,
+    "injPlayersAway": [
+      {
+        "name": "Mikey Anderson",
+        "role": "D3",
+        "status": "Injured Reserve",
+        "gamesMissed": 0
+      }
+    ],
+    "injPlayersHome": [],
+    "injSkippedAway": [],
+    "injSkippedHome": [
+      {
+        "name": "Elias Pettersson",
+        "role": "F1",
+        "status": "Injured Reserve",
+        "gamesMissed": 13
+      },
+      {
+        "name": "Jake DeBrusk",
+        "role": "F5",
+        "status": "Injured Reserve",
+        "gamesMissed": 11
+      },
+      {
+        "name": "Zeev Buium",
+        "role": "D2",
+        "status": "Injured Reserve",
+        "gamesMissed": 11
+      },
+      {
+        "name": "Filip Chytil",
+        "role": "F4",
+        "status": "Injured Reserve",
+        "gamesMissed": 25
+      }
+    ],
+    "goalieAway": "Anton Forsberg",
+    "goalieHome": "Leevi Merilainen",
+    "goalieInfoAway": {
+      "name": "Anton Forsberg",
+      "source": "report",
+      "status": "Unconfirmed",
+      "savePct": 0.91
+    },
+    "goalieInfoHome": {
+      "name": "Leevi Merilainen",
+      "source": "report",
+      "status": "Unconfirmed",
+      "savePct": 0.882
     },
     "actualGoalsAway": null,
     "actualGoalsHome": null,
