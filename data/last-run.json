@@ -141,9 +141,9 @@
       "away": "NSH",
       "home": "TBL",
       "pick": "NSH",
-      "winPctAway": 0.6455912296391537,
-      "winPctHome": 0.3544087703608463,
-      "lambdaAway": 3.1099967432619566,
+      "winPctAway": 0.6460585459461783,
+      "winPctHome": 0.35394145405382166,
+      "lambdaAway": 3.113196290334343,
       "lambdaHome": 2.2284050792415235,
       "confidence": "MEDIUM CONFIDENCE",
       "awayB2B": true,
@@ -185,14 +185,14 @@
         "status": "Unconfirmed"
       },
       "homeGoalie": {
-        "id": 8476883,
-        "name": "Andrei Vasilevskiy",
-        "savePct": 0.89639,
-        "rawSavePct": 0.89639,
-        "priorWt": 0,
-        "gs": 28,
+        "id": 8483710,
+        "name": "Dennis Hildeby",
+        "savePct": 0.8960633333333333,
+        "rawSavePct": 0.88698,
+        "priorWt": 0.33333333333333337,
+        "gs": 10,
         "source": "report",
-        "status": "Unconfirmed"
+        "status": "Confirmed"
       }
     },
     {
@@ -436,9 +436,9 @@
       "away": "STL",
       "home": "COL",
       "pick": "COL",
-      "winPctAway": 0.47058632018277213,
-      "winPctHome": 0.5294136798172279,
-      "lambdaAway": 3.1636143447968217,
+      "winPctAway": 0.48284599626228886,
+      "winPctHome": 0.5171540037377111,
+      "lambdaAway": 3.243134375218173,
       "lambdaHome": 3.35582394246139,
       "confidence": "LOW CONFIDENCE",
       "awayB2B": false,
@@ -480,14 +480,14 @@
         "status": "Unconfirmed"
       },
       "homeGoalie": {
-        "id": 8484996,
-        "name": "Ilya Nabokov",
-        "savePct": 0.8999366666666667,
-        "rawSavePct": 0.89781,
-        "priorWt": 0.6666666666666667,
-        "gs": 5,
+        "id": 8475809,
+        "name": "Scott Wedgewood",
+        "savePct": 0.8915313333333335,
+        "rawSavePct": 0.88695,
+        "priorWt": 0.1333333333333333,
+        "gs": 13,
         "source": "report",
-        "status": "Unconfirmed"
+        "status": "Confirmed"
       }
     },
     {

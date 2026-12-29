@@ -24151,7 +24151,7 @@
     "injSkippedAway": [],
     "injSkippedHome": [],
     "goalieAway": "Juuse Saros",
-    "goalieHome": "Andrei Vasilevskiy",
+    "goalieHome": "Dennis Hildeby",
     "goalieInfoAway": {
       "name": "Juuse Saros",
       "source": "report",
@@ -24159,9 +24159,9 @@
       "savePct": 0.91
     },
     "goalieInfoHome": {
-      "name": "Andrei Vasilevskiy",
+      "name": "Dennis Hildeby",
       "source": "report",
-      "status": "Unconfirmed",
+      "status": "Confirmed",
       "savePct": 0.896
     },
     "actualGoalsAway": null,
@@ -24169,7 +24169,11 @@
     "actualWinner": null,
     "hit": null,
     "mae": null,
-    "saved": false
+    "saved": false,
+    "origPredWinner": "NSH",
+    "origWinPctAway": 65,
+    "origWinPctHome": 35,
+    "goalieUpdatedAt": "2026-12-29T21:47:07.715Z"
   },
   {
     "gameId": 2026020629,
@@ -24396,8 +24400,8 @@
     "predWinner": "COL",
     "predGoalsAway": 3.2,
     "predGoalsHome": 3.4,
-    "winPctAway": 47,
-    "winPctHome": 53,
+    "winPctAway": 48,
+    "winPctHome": 52,
     "confidence": "LOW CONFIDENCE",
     "confidenceCls": "conf-low",
     "modelVer": "v8.3",
@@ -24414,7 +24418,7 @@
     "injSkippedAway": [],
     "injSkippedHome": [],
     "goalieAway": "Joel Hofer",
-    "goalieHome": "Ilya Nabokov",
+    "goalieHome": "Scott Wedgewood",
     "goalieInfoAway": {
       "name": "Joel Hofer",
       "source": "report",
@@ -24422,17 +24426,21 @@
       "savePct": 0.918
     },
     "goalieInfoHome": {
-      "name": "Ilya Nabokov",
+      "name": "Scott Wedgewood",
       "source": "report",
-      "status": "Unconfirmed",
-      "savePct": 0.9
+      "status": "Confirmed",
+      "savePct": 0.892
     },
     "actualGoalsAway": null,
     "actualGoalsHome": null,
     "actualWinner": null,
     "hit": null,
     "mae": null,
-    "saved": false
+    "saved": false,
+    "origPredWinner": "COL",
+    "origWinPctAway": 47,
+    "origWinPctHome": 53,
+    "goalieUpdatedAt": "2026-12-29T21:47:07.715Z"
   },
   {
     "gameId": 2026020634,
