@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "modelVer": "v8.3",
   "weights": {
     "BASE_GOALS": 3.35,
@@ -19,585 +19,221 @@
   },
   "games": [
     {
-      "gameId": 2026020626,
-      "away": "CBJ",
-      "home": "MTL",
-      "pick": "CBJ",
-      "winPctAway": 0.5318102834410233,
-      "winPctHome": 0.4681897165589767,
-      "lambdaAway": 3.4009614250386826,
-      "lambdaHome": 3.1919425943910267,
-      "confidence": "LOW CONFIDENCE",
-      "awayB2B": false,
-      "homeB2B": false,
-      "injAway": false,
-      "injHome": true,
-      "awayStats": {
-        "name": "Columbus Blue Jackets",
-        "gfPG": 2.8421052631578947,
-        "gaPG": 3.3421052631578947,
-        "gf": 108,
-        "ga": 127,
-        "gp": 38,
-        "ppPct": 0,
-        "pkPct": 0,
-        "recentGF": 3.7,
-        "recentN": 10
-      },
-      "homeStats": {
-        "name": "Montréal Canadiens",
-        "gfPG": 2.925,
-        "gaPG": 2.975,
-        "gf": 117,
-        "ga": 119,
-        "gp": 40,
-        "ppPct": 0,
-        "pkPct": 0,
-        "recentGF": 3.2,
-        "recentN": 10
-      },
-      "awayGoalie": {
-        "id": 8482982,
-        "name": "Jet Greaves",
-        "savePct": 0.88411,
-        "rawSavePct": 0.88411,
-        "priorWt": 0,
-        "gs": 19,
-        "source": "report",
-        "status": "Unconfirmed"
-      },
-      "homeGoalie": {
-        "id": 8482487,
-        "name": "Jakub Dobes",
-        "savePct": 0.87775,
-        "rawSavePct": 0.87775,
-        "priorWt": 0,
-        "gs": 16,
-        "source": "report",
-        "status": "Likely"
-      }
-    },
-    {
-      "gameId": 2026020627,
-      "away": "DAL",
-      "home": "OTT",
-      "pick": "OTT",
-      "winPctAway": 0.447044552470906,
-      "winPctHome": 0.552955447529094,
-      "lambdaAway": 2.4625160615216886,
-      "lambdaHome": 2.7748301338091,
+      "gameId": 2026020637,
+      "away": "WSH",
+      "home": "NYI",
+      "pick": "WSH",
+      "winPctAway": 0.5377538219884245,
+      "winPctHome": 0.4622461780115755,
+      "lambdaAway": 3.06280166747377,
+      "lambdaHome": 2.827648959012387,
       "confidence": "LOW CONFIDENCE",
       "awayB2B": false,
       "homeB2B": false,
       "injAway": true,
-      "injHome": false,
-      "awayStats": {
-        "name": "Dallas Stars",
-        "gfPG": 3.108108108108108,
-        "gaPG": 2.7027027027027026,
-        "gf": 115,
-        "ga": 100,
-        "gp": 37,
-        "ppPct": 0,
-        "pkPct": 0,
-        "recentGF": 3.5,
-        "recentN": 10
-      },
-      "homeStats": {
-        "name": "Ottawa Senators",
-        "gfPG": 3.1538461538461537,
-        "gaPG": 2.717948717948718,
-        "gf": 123,
-        "ga": 106,
-        "gp": 39,
-        "ppPct": 0,
-        "pkPct": 0,
-        "recentGF": 2.8,
-        "recentN": 10
-      },
-      "awayGoalie": {
-        "id": 8479979,
-        "name": "Jake Oettinger",
-        "savePct": 0.9076,
-        "rawSavePct": 0.9076,
-        "priorWt": 0,
-        "gs": 28,
-        "source": "report",
-        "status": "Unconfirmed"
-      },
-      "homeGoalie": {
-        "id": 8476999,
-        "name": "Linus Ullmark",
-        "savePct": 0.92808,
-        "rawSavePct": 0.92808,
-        "priorWt": 0,
-        "gs": 24,
-        "source": "report",
-        "status": "Likely"
-      }
-    },
-    {
-      "gameId": 2026020628,
-      "away": "NSH",
-      "home": "TBL",
-      "pick": "NSH",
-      "winPctAway": 0.6460585459461783,
-      "winPctHome": 0.35394145405382166,
-      "lambdaAway": 3.113196290334343,
-      "lambdaHome": 2.2284050792415235,
-      "confidence": "MEDIUM CONFIDENCE",
-      "awayB2B": true,
-      "homeB2B": true,
-      "injAway": false,
       "injHome": true,
       "awayStats": {
-        "name": "Nashville Predators",
-        "gfPG": 3.2051282051282053,
-        "gaPG": 2.948717948717949,
-        "gf": 125,
-        "ga": 115,
+        "name": "Washington Capitals",
+        "gfPG": 3.638888888888889,
+        "gaPG": 3.2777777777777777,
+        "gf": 131,
+        "ga": 118,
+        "gp": 36,
+        "ppPct": 0,
+        "pkPct": 0,
+        "recentGF": 4.1,
+        "recentN": 10
+      },
+      "homeStats": {
+        "name": "New York Islanders",
+        "gfPG": 2.923076923076923,
+        "gaPG": 2.871794871794872,
+        "gf": 114,
+        "ga": 112,
         "gp": 39,
         "ppPct": 0,
         "pkPct": 0,
-        "recentGF": 3.4,
-        "recentN": 10
-      },
-      "homeStats": {
-        "name": "Tampa Bay Lightning",
-        "gfPG": 3.0256410256410255,
-        "gaPG": 3.1025641025641026,
-        "gf": 118,
-        "ga": 121,
-        "gp": 39,
-        "ppPct": 0,
-        "pkPct": 0,
-        "recentGF": 2.5,
+        "recentGF": 2.7,
         "recentN": 10
       },
       "awayGoalie": {
-        "id": 8477424,
-        "name": "Juuse Saros",
-        "savePct": 0.91042,
-        "rawSavePct": 0.91042,
-        "priorWt": 0,
-        "gs": 28,
-        "source": "report",
-        "status": "Unconfirmed"
-      },
-      "homeGoalie": {
-        "id": 8483710,
-        "name": "Dennis Hildeby",
-        "savePct": 0.8960633333333333,
-        "rawSavePct": 0.88698,
-        "priorWt": 0.33333333333333337,
-        "gs": 10,
-        "source": "report",
-        "status": "Confirmed"
-      }
-    },
-    {
-      "gameId": 2026020629,
-      "away": "DET",
-      "home": "NYR",
-      "pick": "DET",
-      "winPctAway": 0.5141391928636094,
-      "winPctHome": 0.48586080713639057,
-      "lambdaAway": 2.9529231993348506,
-      "lambdaHome": 2.8654697267805456,
-      "confidence": "LOW CONFIDENCE",
-      "awayB2B": true,
-      "homeB2B": false,
-      "injAway": false,
-      "injHome": false,
-      "awayStats": {
-        "name": "Detroit Red Wings",
-        "gfPG": 2.769230769230769,
-        "gaPG": 3.076923076923077,
-        "gf": 108,
-        "ga": 120,
-        "gp": 39,
-        "ppPct": 0,
-        "pkPct": 0,
-        "recentGF": 3.5,
-        "recentN": 10
-      },
-      "homeStats": {
-        "name": "New York Rangers",
-        "gfPG": 2.8205128205128207,
-        "gaPG": 3.1025641025641026,
-        "gf": 110,
-        "ga": 121,
-        "gp": 39,
-        "ppPct": 0,
-        "pkPct": 0,
-        "recentGF": 2.5,
-        "recentN": 10
-      },
-      "awayGoalie": {
-        "id": 8480193,
-        "name": "Daniil Tarasov",
-        "savePct": 0.8938233333333333,
-        "rawSavePct": 0.89373,
-        "priorWt": 0.06666666666666665,
-        "gs": 14,
-        "source": "report",
-        "status": "Unconfirmed"
-      },
-      "homeGoalie": {
-        "id": 8482193,
-        "name": "Dylan Garand",
-        "savePct": 0.90088,
-        "rawSavePct": 0.90088,
-        "priorWt": 0,
-        "gs": 20,
-        "source": "report",
-        "status": "Confirmed"
-      }
-    },
-    {
-      "gameId": 2026020630,
-      "away": "CAR",
-      "home": "PIT",
-      "pick": "CAR",
-      "winPctAway": 0.7907932033064992,
-      "winPctHome": 0.20920679669350084,
-      "lambdaAway": 4.333590118265802,
-      "lambdaHome": 2.2428448431183123,
-      "confidence": "HIGH CONFIDENCE",
-      "awayB2B": true,
-      "homeB2B": false,
-      "injAway": false,
-      "injHome": true,
-      "awayStats": {
-        "name": "Carolina Hurricanes",
-        "gfPG": 4.131578947368421,
-        "gaPG": 2.1315789473684212,
-        "gf": 157,
-        "ga": 81,
-        "gp": 38,
-        "ppPct": 0,
-        "pkPct": 0,
-        "recentGF": 4.4,
-        "recentN": 10
-      },
-      "homeStats": {
-        "name": "Pittsburgh Penguins",
-        "gfPG": 3.0789473684210527,
-        "gaPG": 3.5526315789473686,
-        "gf": 117,
-        "ga": 135,
-        "gp": 38,
-        "ppPct": 0,
-        "pkPct": 0,
-        "recentGF": 3.2,
-        "recentN": 10
-      },
-      "awayGoalie": {
-        "id": 8483548,
-        "name": "Brandon Bussi",
-        "savePct": 0.90721,
-        "rawSavePct": 0.90721,
-        "priorWt": 0,
-        "gs": 15,
-        "source": "report",
-        "status": "Likely"
-      },
-      "homeGoalie": {
-        "id": 8483703,
-        "name": "Sergei Murashov",
-        "savePct": 0.89316,
-        "rawSavePct": 0.89316,
-        "priorWt": 0,
-        "gs": 16,
-        "source": "report",
-        "status": "Likely"
-      }
-    },
-    {
-      "gameId": 2026020631,
-      "away": "VGK",
-      "home": "CHI",
-      "pick": "VGK",
-      "winPctAway": 0.6541279440957168,
-      "winPctHome": 0.34587205590428316,
-      "lambdaAway": 3.487729048931624,
-      "lambdaHome": 2.499314801208952,
-      "confidence": "MEDIUM CONFIDENCE",
-      "awayB2B": true,
-      "homeB2B": false,
-      "injAway": false,
-      "injHome": false,
-      "awayStats": {
-        "name": "Vegas Golden Knights",
-        "gfPG": 3.375,
-        "gaPG": 3.05,
-        "gf": 135,
-        "ga": 122,
-        "gp": 40,
-        "ppPct": 0,
-        "pkPct": 0,
-        "recentGF": 2.9,
-        "recentN": 10
-      },
-      "homeStats": {
-        "name": "Chicago Blackhawks",
-        "gfPG": 2.5135135135135136,
-        "gaPG": 3.7567567567567566,
-        "gf": 93,
-        "ga": 139,
-        "gp": 37,
-        "ppPct": 0,
-        "pkPct": 0,
-        "recentGF": 2.1,
-        "recentN": 10
-      },
-      "awayGoalie": {
-        "id": 8478499,
-        "name": "Adin Hill",
-        "savePct": 0.90219,
-        "rawSavePct": 0.90219,
-        "priorWt": 0,
-        "gs": 19,
-        "source": "report",
-        "status": "Unconfirmed"
-      },
-      "homeGoalie": {
-        "id": 8481519,
-        "name": "Spencer Knight",
-        "savePct": 0.88582,
-        "rawSavePct": 0.88582,
-        "priorWt": 0,
-        "gs": 27,
-        "source": "report",
-        "status": "Unconfirmed"
-      }
-    },
-    {
-      "gameId": 2026020632,
-      "away": "SJS",
-      "home": "CGY",
-      "pick": "SJS",
-      "winPctAway": 0.6241535497983893,
-      "winPctHome": 0.37584645020161067,
-      "lambdaAway": 3.8003685607835314,
-      "lambdaHome": 2.963035900476301,
-      "confidence": "MEDIUM CONFIDENCE",
-      "awayB2B": true,
-      "homeB2B": false,
-      "injAway": false,
-      "injHome": false,
-      "awayStats": {
-        "name": "San Jose Sharks",
-        "gfPG": 3,
-        "gaPG": 3.5952380952380953,
-        "gf": 126,
-        "ga": 151,
-        "gp": 42,
-        "ppPct": 0,
-        "pkPct": 0,
-        "recentGF": 4,
-        "recentN": 10
-      },
-      "homeStats": {
-        "name": "Calgary Flames",
-        "gfPG": 2.4615384615384617,
-        "gaPG": 3.5641025641025643,
-        "gf": 96,
-        "ga": 139,
-        "gp": 39,
-        "ppPct": 0,
-        "pkPct": 0,
-        "recentGF": 2.3,
-        "recentN": 10
-      },
-      "awayGoalie": {
-        "id": 8477480,
-        "name": "Eric Comrie",
-        "savePct": 0.8899,
-        "rawSavePct": null,
-        "priorWt": 1,
-        "gs": 0,
-        "source": "report",
-        "status": "Unconfirmed"
-      },
-      "homeGoalie": {
-        "id": 8481692,
-        "name": "Dustin Wolf",
-        "savePct": 0.88323,
-        "rawSavePct": 0.88323,
-        "priorWt": 0,
-        "gs": 21,
-        "source": "report",
-        "status": "Unconfirmed"
-      }
-    },
-    {
-      "gameId": 2026020633,
-      "away": "STL",
-      "home": "COL",
-      "pick": "COL",
-      "winPctAway": 0.48284599626228886,
-      "winPctHome": 0.5171540037377111,
-      "lambdaAway": 3.243134375218173,
-      "lambdaHome": 3.35582394246139,
-      "confidence": "LOW CONFIDENCE",
-      "awayB2B": false,
-      "homeB2B": false,
-      "injAway": false,
-      "injHome": false,
-      "awayStats": {
-        "name": "St. Louis Blues",
-        "gfPG": 3.35,
-        "gaPG": 3.275,
-        "gf": 134,
-        "ga": 131,
-        "gp": 40,
-        "ppPct": 0,
-        "pkPct": 0,
-        "recentGF": 3.4,
-        "recentN": 10
-      },
-      "homeStats": {
-        "name": "Colorado Avalanche",
-        "gfPG": 3.8378378378378377,
-        "gaPG": 2.864864864864865,
-        "gf": 142,
-        "ga": 106,
-        "gp": 37,
-        "ppPct": 0,
-        "pkPct": 0,
-        "recentGF": 3,
-        "recentN": 10
-      },
-      "awayGoalie": {
-        "id": 8480981,
-        "name": "Joel Hofer",
-        "savePct": 0.91814,
-        "rawSavePct": 0.91814,
+        "id": 8480313,
+        "name": "Logan Thompson",
+        "savePct": 0.8925,
+        "rawSavePct": 0.8925,
         "priorWt": 0,
         "gs": 29,
         "source": "report",
-        "status": "Unconfirmed"
+        "status": "Confirmed"
       },
       "homeGoalie": {
-        "id": 8475809,
-        "name": "Scott Wedgewood",
-        "savePct": 0.8915313333333335,
-        "rawSavePct": 0.88695,
-        "priorWt": 0.1333333333333333,
-        "gs": 13,
+        "id": 8478009,
+        "name": "Ilya Sorokin",
+        "savePct": 0.91836,
+        "rawSavePct": 0.91836,
+        "priorWt": 0,
+        "gs": 25,
         "source": "report",
-        "status": "Confirmed"
+        "status": "Likely"
       }
     },
     {
-      "gameId": 2026020634,
-      "away": "NJD",
-      "home": "UTA",
-      "pick": "NJD",
-      "winPctAway": 0.7010528709954299,
-      "winPctHome": 0.2989471290045701,
-      "lambdaAway": 3.957029437763532,
-      "lambdaHome": 2.5877377096937324,
-      "confidence": "HIGH CONFIDENCE",
+      "gameId": 2026020638,
+      "away": "BUF",
+      "home": "FLA",
+      "pick": "FLA",
+      "winPctAway": 0.39705751174522885,
+      "winPctHome": 0.6029424882547711,
+      "lambdaAway": 3.1677587715805213,
+      "lambdaHome": 3.87225169139431,
+      "confidence": "MEDIUM CONFIDENCE",
       "awayB2B": false,
       "homeB2B": false,
       "injAway": false,
       "injHome": false,
       "awayStats": {
-        "name": "New Jersey Devils",
-        "gfPG": 3.85,
-        "gaPG": 2.875,
-        "gf": 154,
-        "ga": 115,
-        "gp": 40,
+        "name": "Buffalo Sabres",
+        "gfPG": 3.282051282051282,
+        "gaPG": 3.282051282051282,
+        "gf": 128,
+        "ga": 128,
+        "gp": 39,
         "ppPct": 0,
         "pkPct": 0,
-        "recentGF": 3.6,
+        "recentGF": 3.5,
         "recentN": 10
       },
       "homeStats": {
-        "name": "Utah Mammoth",
-        "gfPG": 3.1,
-        "gaPG": 3.35,
-        "gf": 124,
-        "ga": 134,
-        "gp": 40,
+        "name": "Florida Panthers",
+        "gfPG": 3.358974358974359,
+        "gaPG": 2.871794871794872,
+        "gf": 131,
+        "ga": 112,
+        "gp": 39,
         "ppPct": 0,
         "pkPct": 0,
-        "recentGF": 2.1,
+        "recentGF": 3.8,
         "recentN": 10
       },
       "awayGoalie": {
-        "id": 8476945,
-        "name": "Connor Hellebuyck",
-        "savePct": 0.90458,
-        "rawSavePct": 0.90458,
+        "id": 8480045,
+        "name": "Ukko-Pekka Luukkonen",
+        "savePct": 0.88827,
+        "rawSavePct": 0.88827,
         "priorWt": 0,
-        "gs": 22,
+        "gs": 20,
         "source": "report",
         "status": "Unconfirmed"
       },
       "homeGoalie": {
-        "id": 8478872,
-        "name": "Karel Vejmelka",
-        "savePct": 0.88546,
-        "rawSavePct": 0.88546,
+        "id": 8474593,
+        "name": "Jacob Markstrom",
+        "savePct": 0.90163,
+        "rawSavePct": 0.90163,
         "priorWt": 0,
-        "gs": 27,
+        "gs": 24,
         "source": "report",
-        "status": "Unconfirmed"
+        "status": "Confirmed"
       }
     },
     {
-      "gameId": 2026020635,
-      "away": "PHI",
-      "home": "SEA",
-      "pick": "SEA",
-      "winPctAway": 0.4955247412908912,
-      "winPctHome": 0.5044752587091088,
-      "lambdaAway": 3.5866379730406748,
-      "lambdaHome": 3.6172945314789393,
+      "gameId": 2026020639,
+      "away": "EDM",
+      "home": "BOS",
+      "pick": "EDM",
+      "winPctAway": 0.5244817903163199,
+      "winPctHome": 0.4755182096836801,
+      "lambdaAway": 3.1003345947763266,
+      "lambdaHome": 2.946052701733388,
       "confidence": "LOW CONFIDENCE",
       "awayB2B": false,
       "homeB2B": false,
       "injAway": false,
-      "injHome": true,
+      "injHome": false,
       "awayStats": {
-        "name": "Philadelphia Flyers",
-        "gfPG": 2.725,
-        "gaPG": 3.15,
-        "gf": 109,
-        "ga": 126,
-        "gp": 40,
+        "name": "Edmonton Oilers",
+        "gfPG": 3.5853658536585367,
+        "gaPG": 2.731707317073171,
+        "gf": 147,
+        "ga": 112,
+        "gp": 41,
         "ppPct": 0,
         "pkPct": 0,
         "recentGF": 3.1,
         "recentN": 10
       },
       "homeStats": {
-        "name": "Seattle Kraken",
-        "gfPG": 3.388888888888889,
-        "gaPG": 3.6944444444444446,
-        "gf": 122,
-        "ga": 133,
-        "gp": 36,
+        "name": "Boston Bruins",
+        "gfPG": 3.3846153846153846,
+        "gaPG": 3.128205128205128,
+        "gf": 132,
+        "ga": 122,
+        "gp": 39,
         "ppPct": 0,
         "pkPct": 0,
-        "recentGF": 3.9,
+        "recentGF": 3,
         "recentN": 10
       },
       "awayGoalie": {
-        "id": 8478435,
-        "name": "Dan Vladar",
-        "savePct": 0.87979,
-        "rawSavePct": 0.87979,
+        "id": 8482221,
+        "name": "Devon Levi",
+        "savePct": 0.90694,
+        "rawSavePct": 0.90694,
         "priorWt": 0,
-        "gs": 15,
+        "gs": 24,
         "source": "report",
         "status": "Unconfirmed"
       },
       "homeGoalie": {
+        "id": 8480022,
+        "name": "Michael DiPietro",
+        "savePct": 0.920096,
+        "rawSavePct": 0.92487,
+        "priorWt": 0.19999999999999996,
+        "gs": 12,
+        "source": "report",
+        "status": "Confirmed"
+      }
+    },
+    {
+      "gameId": 2026020640,
+      "away": "SEA",
+      "home": "VAN",
+      "pick": "SEA",
+      "winPctAway": 0.6450818047557898,
+      "winPctHome": 0.35491819524421026,
+      "lambdaAway": 4.035600829907893,
+      "lambdaHome": 3.030606895815358,
+      "confidence": "MEDIUM CONFIDENCE",
+      "awayB2B": true,
+      "homeB2B": false,
+      "injAway": true,
+      "injHome": false,
+      "awayStats": {
+        "name": "Seattle Kraken",
+        "gfPG": 3.3783783783783785,
+        "gaPG": 3.6216216216216215,
+        "gf": 125,
+        "ga": 134,
+        "gp": 37,
+        "ppPct": 0,
+        "pkPct": 0,
+        "recentGF": 3.8,
+        "recentN": 10
+      },
+      "homeStats": {
+        "name": "Vancouver Canucks",
+        "gfPG": 2.5609756097560976,
+        "gaPG": 4.146341463414634,
+        "gf": 105,
+        "ga": 170,
+        "gp": 41,
+        "ppPct": 0,
+        "pkPct": 0,
+        "recentGF": 2.1,
+        "recentN": 10
+      },
+      "awayGoalie": {
         "id": 8478916,
         "name": "Joey Daccord",
         "savePct": 0.87393,
@@ -606,63 +242,73 @@
         "gs": 16,
         "source": "report",
         "status": "Unconfirmed"
+      },
+      "homeGoalie": {
+        "id": 8482447,
+        "name": "Leevi Merilainen",
+        "savePct": 0.88242,
+        "rawSavePct": 0.88242,
+        "priorWt": 0,
+        "gs": 26,
+        "source": "report",
+        "status": "Unconfirmed"
       }
     },
     {
-      "gameId": 2026020636,
+      "gameId": 2026020641,
       "away": "TOR",
-      "home": "ANA",
-      "pick": "ANA",
-      "winPctAway": 0.44132068301344773,
-      "winPctHome": 0.5586793169865523,
-      "lambdaAway": 3.0968997511111116,
-      "lambdaHome": 3.4829832191453,
-      "confidence": "LOW CONFIDENCE",
-      "awayB2B": false,
+      "home": "LAK",
+      "pick": "LAK",
+      "winPctAway": 0.313610770030214,
+      "winPctHome": 0.686389229969786,
+      "lambdaAway": 2.329182456736761,
+      "lambdaHome": 3.5248988944381763,
+      "confidence": "HIGH CONFIDENCE",
+      "awayB2B": true,
       "homeB2B": false,
       "injAway": false,
-      "injHome": false,
+      "injHome": true,
       "awayStats": {
         "name": "Toronto Maple Leafs",
-        "gfPG": 2.75,
-        "gaPG": 3.4,
-        "gf": 110,
-        "ga": 136,
-        "gp": 40,
+        "gfPG": 2.8048780487804876,
+        "gaPG": 3.3658536585365852,
+        "gf": 115,
+        "ga": 138,
+        "gp": 41,
         "ppPct": 0,
         "pkPct": 0,
-        "recentGF": 1.9,
+        "recentGF": 2.1,
         "recentN": 10
       },
       "homeStats": {
-        "name": "Anaheim Ducks",
-        "gfPG": 3.6,
-        "gaPG": 3.6,
-        "gf": 144,
-        "ga": 144,
-        "gp": 40,
+        "name": "Los Angeles Kings",
+        "gfPG": 3.1621621621621623,
+        "gaPG": 3.2162162162162162,
+        "gf": 117,
+        "ga": 119,
+        "gp": 37,
         "ppPct": 0,
         "pkPct": 0,
-        "recentGF": 3,
+        "recentGF": 3.6,
         "recentN": 10
       },
       "awayGoalie": {
-        "id": 8476932,
-        "name": "Anthony Stolarz",
-        "savePct": 0.90614,
-        "rawSavePct": 0.90614,
+        "id": 8475683,
+        "name": "Sergei Bobrovsky",
+        "savePct": 0.88245,
+        "rawSavePct": 0.88245,
         "priorWt": 0,
         "gs": 20,
         "source": "report",
         "status": "Unconfirmed"
       },
       "homeGoalie": {
-        "id": 8480843,
-        "name": "Lukas Dostal",
-        "savePct": 0.84988,
-        "rawSavePct": 0.84988,
+        "id": 8476341,
+        "name": "Anton Forsberg",
+        "savePct": 0.90951,
+        "rawSavePct": 0.90951,
         "priorWt": 0,
-        "gs": 18,
+        "gs": 15,
         "source": "report",
         "status": "Unconfirmed"
       }
@@ -670,92 +316,44 @@
   ],
   "goalieReport": {
     "byTeam": {
-      "TBL": {
-        "name": "Andrei Vasilevskiy",
-        "status": "Unconfirmed"
+      "NYI": {
+        "name": "Ilya Sorokin",
+        "status": "Likely"
       },
-      "NSH": {
-        "name": "Juuse Saros",
-        "status": "Unconfirmed"
-      },
-      "NYR": {
-        "name": "Dylan Garand",
+      "WSH": {
+        "name": "Logan Thompson",
         "status": "Confirmed"
       },
-      "DET": {
-        "name": "Daniil Tarasov",
+      "FLA": {
+        "name": "Jacob Markstrom",
+        "status": "Confirmed"
+      },
+      "BUF": {
+        "name": "Ukko-Pekka Luukkonen",
         "status": "Unconfirmed"
       },
-      "MTL": {
-        "name": "Jakub Dobes",
-        "status": "Likely"
+      "BOS": {
+        "name": "Michael DiPietro",
+        "status": "Confirmed"
       },
-      "CBJ": {
-        "name": "Jet Greaves",
+      "EDM": {
+        "name": "Devon Levi",
         "status": "Unconfirmed"
       },
-      "OTT": {
-        "name": "Linus Ullmark",
-        "status": "Likely"
-      },
-      "DAL": {
-        "name": "Jake Oettinger",
-        "status": "Unconfirmed"
-      },
-      "PIT": {
-        "name": "Sergei Murashov",
-        "status": "Likely"
-      },
-      "CAR": {
-        "name": "Brandon Bussi",
-        "status": "Likely"
-      },
-      "CGY": {
-        "name": "Dustin Wolf",
-        "status": "Unconfirmed"
-      },
-      "SJS": {
-        "name": "Eric Comrie",
-        "status": "Unconfirmed"
-      },
-      "CHI": {
-        "name": "Spencer Knight",
-        "status": "Unconfirmed"
-      },
-      "VGK": {
-        "name": "Adin Hill",
-        "status": "Unconfirmed"
-      },
-      "UTA": {
-        "name": "Karel Vejmelka",
-        "status": "Unconfirmed"
-      },
-      "NJD": {
-        "name": "Connor Hellebuyck",
-        "status": "Unconfirmed"
-      },
-      "COL": {
-        "name": "Ilya Nabokov",
-        "status": "Unconfirmed"
-      },
-      "STL": {
-        "name": "Joel Hofer",
+      "VAN": {
+        "name": "Leevi Merilainen",
         "status": "Unconfirmed"
       },
       "SEA": {
         "name": "Joey Daccord",
         "status": "Unconfirmed"
       },
-      "PHI": {
-        "name": "Dan Vladar",
-        "status": "Unconfirmed"
-      },
-      "ANA": {
-        "name": "Lukas Dostal",
+      "LAK": {
+        "name": "Anton Forsberg",
         "status": "Unconfirmed"
       },
       "TOR": {
-        "name": "Anthony Stolarz",
+        "name": "Sergei Bobrovsky",
         "status": "Unconfirmed"
       }
     },
@@ -763,218 +361,106 @@
   },
   "injuries": {
     "byTeam": {
-      "CBJ": {
-        "active": false,
-        "players": [],
-        "skipped": [],
-        "outCount": 1
-      },
-      "MTL": {
+      "WSH": {
         "active": true,
         "players": [
           {
-            "name": "Juraj Slafkovsky",
-            "role": "F4",
-            "status": "Out",
-            "gamesMissed": 1
+            "name": "Boone Jenner",
+            "role": "F6",
+            "status": "Injured Reserve",
+            "gamesMissed": 5
+          }
+        ],
+        "skipped": [],
+        "outCount": 1
+      },
+      "NYI": {
+        "active": true,
+        "players": [
+          {
+            "name": "Bo Horvat",
+            "role": "F1",
+            "status": "Injured Reserve",
+            "gamesMissed": 4
           }
         ],
         "skipped": [
           {
-            "name": "Dylan Larkin",
-            "role": "F2",
-            "status": "Injured Reserve",
-            "gamesMissed": 15
-          },
-          {
-            "name": "Kaiden Guhle",
-            "role": "D4",
+            "name": "Kyle Palmieri",
+            "role": "F4",
             "status": "Injured Reserve",
             "gamesMissed": 16
           }
         ],
         "outCount": 4
       },
-      "DAL": {
-        "active": true,
-        "players": [
-          {
-            "name": "Jason Robertson",
-            "role": "F3",
-            "status": "Injured Reserve",
-            "gamesMissed": 1
-          },
-          {
-            "name": "Mikko Rantanen",
-            "role": "F1",
-            "status": "Injured Reserve",
-            "gamesMissed": 3
-          }
-        ],
-        "skipped": [
-          {
-            "name": "Matt Duchene",
-            "role": "F5",
-            "status": "Injured Reserve",
-            "gamesMissed": 37
-          }
-        ],
-        "outCount": 6
-      },
-      "OTT": {
+      "BUF": {
         "active": false,
         "players": [],
         "skipped": [
           {
-            "name": "William Eklund",
-            "role": "F3",
-            "status": "Injured Reserve",
-            "gamesMissed": 35
-          }
-        ],
-        "outCount": 2
-      },
-      "NSH": {
-        "active": false,
-        "players": [],
-        "outCount": 0
-      },
-      "TBL": {
-        "active": true,
-        "players": [
-          {
-            "name": "Jake Guentzel",
-            "role": "F2",
-            "status": "Out",
-            "gamesMissed": 0
-          }
-        ],
-        "skipped": [],
-        "outCount": 6
-      },
-      "DET": {
-        "active": false,
-        "players": [],
-        "skipped": [],
-        "outCount": 2
-      },
-      "NYR": {
-        "active": false,
-        "players": [],
-        "skipped": [],
-        "outCount": 3
-      },
-      "CAR": {
-        "active": false,
-        "players": [],
-        "outCount": 0
-      },
-      "PIT": {
-        "active": true,
-        "players": [
-          {
-            "name": "Samuel Girard",
+            "name": "Mattias Samuelsson",
             "role": "D3",
-            "status": "Injured Reserve",
-            "gamesMissed": 5
-          },
-          {
-            "name": "Rickard Rakell",
-            "role": "F2",
-            "status": "Injured Reserve",
-            "gamesMissed": 4
-          }
-        ],
-        "skipped": [],
-        "outCount": 5
-      },
-      "VGK": {
-        "active": false,
-        "players": [],
-        "skipped": [],
-        "outCount": 1
-      },
-      "CHI": {
-        "active": false,
-        "players": [],
-        "skipped": [
-          {
-            "name": "Bowen Byram",
-            "role": "D1",
-            "status": "Injured Reserve",
-            "gamesMissed": 31
-          },
-          {
-            "name": "Connor Bedard",
-            "role": "F1",
-            "status": "Injured Reserve",
-            "gamesMissed": 22
-          }
-        ],
-        "outCount": 2
-      },
-      "SJS": {
-        "active": false,
-        "players": [],
-        "skipped": [],
-        "outCount": 2
-      },
-      "CGY": {
-        "active": false,
-        "players": [],
-        "skipped": [
-          {
-            "name": "Kevin Bahl",
-            "role": "D1",
-            "status": "Injured Reserve",
-            "gamesMissed": 23
-          }
-        ],
-        "outCount": 1
-      },
-      "STL": {
-        "active": false,
-        "players": [],
-        "skipped": [],
-        "outCount": 1
-      },
-      "COL": {
-        "active": false,
-        "players": [],
-        "skipped": [],
-        "outCount": 4
-      },
-      "NJD": {
-        "active": false,
-        "players": [],
-        "skipped": [
-          {
-            "name": "Brett Pesce",
-            "role": "D3",
-            "status": "Injured Reserve",
-            "gamesMissed": 12
-          }
-        ],
-        "outCount": 2
-      },
-      "UTA": {
-        "active": false,
-        "players": [],
-        "skipped": [],
-        "outCount": 2
-      },
-      "PHI": {
-        "active": false,
-        "players": [],
-        "skipped": [
-          {
-            "name": "Owen Tippett",
-            "role": "F6",
             "status": "Injured Reserve",
             "gamesMissed": 11
+          },
+          {
+            "name": "Noah Ostlund",
+            "role": "F4",
+            "status": "Injured Reserve",
+            "gamesMissed": 14
           }
         ],
-        "outCount": 1
+        "outCount": 4
+      },
+      "FLA": {
+        "active": false,
+        "players": [],
+        "outCount": 0
+      },
+      "EDM": {
+        "active": false,
+        "players": [],
+        "skipped": [
+          {
+            "name": "Zach Hyman",
+            "role": "F3",
+            "status": "Injured Reserve",
+            "gamesMissed": 27
+          }
+        ],
+        "outCount": 5
+      },
+      "BOS": {
+        "active": false,
+        "players": [],
+        "skipped": [
+          {
+            "name": "Will Borgen",
+            "role": "D4",
+            "status": "Injured Reserve",
+            "gamesMissed": 6
+          },
+          {
+            "name": "Hampus Lindholm",
+            "role": "D2",
+            "status": "Injured Reserve",
+            "gamesMissed": 8
+          },
+          {
+            "name": "Nikita Zadorov",
+            "role": "D3",
+            "status": "Injured Reserve",
+            "gamesMissed": 10
+          },
+          {
+            "name": "Elias Lindholm",
+            "role": "F3",
+            "status": "Injured Reserve",
+            "gamesMissed": 13
+          }
+        ],
+        "outCount": 4
       },
       "SEA": {
         "active": true,
@@ -983,11 +469,42 @@
             "name": "Ryker Evans",
             "role": "D4",
             "status": "Injured Reserve",
-            "gamesMissed": 0
+            "gamesMissed": 1
           }
         ],
         "skipped": [],
-        "outCount": 3
+        "outCount": 2
+      },
+      "VAN": {
+        "active": false,
+        "players": [],
+        "skipped": [
+          {
+            "name": "Elias Pettersson",
+            "role": "F1",
+            "status": "Injured Reserve",
+            "gamesMissed": 14
+          },
+          {
+            "name": "Jake DeBrusk",
+            "role": "F5",
+            "status": "Injured Reserve",
+            "gamesMissed": 12
+          },
+          {
+            "name": "Zeev Buium",
+            "role": "D2",
+            "status": "Injured Reserve",
+            "gamesMissed": 12
+          },
+          {
+            "name": "Filip Chytil",
+            "role": "F4",
+            "status": "Injured Reserve",
+            "gamesMissed": 26
+          }
+        ],
+        "outCount": 7
       },
       "TOR": {
         "active": false,
@@ -995,22 +512,22 @@
         "skipped": [],
         "outCount": 3
       },
-      "ANA": {
-        "active": false,
-        "players": [],
-        "skipped": [
+      "LAK": {
+        "active": true,
+        "players": [
           {
-            "name": "Troy Terry",
-            "role": "F5",
+            "name": "Mikey Anderson",
+            "role": "D3",
             "status": "Injured Reserve",
-            "gamesMissed": 26
+            "gamesMissed": 1
           }
         ],
-        "outCount": 3
+        "skipped": [],
+        "outCount": 2
       }
     },
     "warning": null,
-    "feedTimestamp": "2026-12-29T16:07:28Z"
+    "feedTimestamp": "2026-12-30T16:07:25Z"
   },
-  "message": "🏒 **NHL Picks — Tue, Dec 29** (11 games)\n⚪ CBJ @ MTL → **CBJ** 53% · LOW · 🏥 MTL · 7:00 PM\n⚪ DAL @ OTT → **OTT** 55% · LOW · 🏥 DAL · 7:00 PM\n🟡 NSH @ TBL → **NSH** 65% · MED · 🏥 TBL · 7:00 PM\n⚪ DET @ NYR → **DET** 51% · LOW · 7:00 PM\n🟢 CAR @ PIT → **CAR** 79% · HIGH · 🏥 PIT · 7:00 PM\n🟡 VGK @ CHI → **VGK** 65% · MED · 8:00 PM\n🟡 SJS @ CGY → **SJS** 62% · MED · 8:00 PM\n⚪ STL @ COL → **COL** 53% · LOW · 9:00 PM\n🟢 NJD @ UTA → **NJD** 70% · HIGH · 9:00 PM\n⚪ PHI @ SEA → **SEA** 50% · LOW · 🏥 SEA · 9:40 PM\n⚪ TOR @ ANA → **ANA** 56% · LOW · 10:00 PM\n-# 🏥 MTL: Slafkovsky (F4) · DAL: Robertson (F3), Rantanen (F1) · TBL: Guentzel (F2) · PIT: Girard (D3), Rakell (F2) · SEA: Evans (D4)\n-# 🥅 CBJ Greaves ❔ · MTL Dobes ☑️ · DAL Oettinger ❔ · OTT Ullmark ☑️ · NSH Saros ❔ · TBL Vasilevskiy ❔ · DET Tarasov ❔ · NYR Garand ✅ · CAR Bussi ☑️ · PIT Murashov ☑️ · VGK Hill ❔ · CHI Knight ❔ · SJS Comrie ❔ · CGY Wolf ❔ · STL Hofer ❔ · COL Nabokov ❔ · NJD Hellebuyck ❔ · UTA Vejmelka ❔ · PHI Vladar ❔ · SEA Daccord ❔ · TOR Stolarz ❔ · ANA Dostal ❔  (✅ confirmed ☑️ likely ❔ projected)\n-# 📊 Last results: 5/7 · Auto-run record: 301/503 (60%) · Goalie calls: 133/146 right"
+  "message": "🏒 **NHL Picks — Wed, Dec 30** (5 games)\n⚪ WSH @ NYI → **WSH** 54% · LOW · 🏥 WSH, NYI · 4:00 PM\n🟡 BUF @ FLA → **FLA** 60% · MED · 7:00 PM\n⚪ EDM @ BOS → **EDM** 52% · LOW · 7:30 PM\n🟡 SEA @ VAN → **SEA** 65% · MED · 🏥 SEA · 9:30 PM\n🟢 TOR @ LAK → **LAK** 69% · HIGH · 🏥 LAK · 10:00 PM\n-# 🏥 WSH: Jenner (F6) · NYI: Horvat (F1) · SEA: Evans (D4) · LAK: Anderson (D3)\n-# 🥅 WSH Thompson ✅ · NYI Sorokin ☑️ · BUF Luukkonen ❔ · FLA Markstrom ✅ · EDM Levi ❔ · BOS DiPietro ✅ · SEA Daccord ❔ · VAN Merilainen ❔ · TOR Bobrovsky ❔ · LAK Forsberg ❔  (✅ confirmed ☑️ likely ❔ projected)\n-# 📊 Last results: 7/11 · Auto-run record: 308/514 (60%) · Goalie calls: 154/168 right"
 }
