@@ -25411,10 +25411,10 @@
     "away": "NYR",
     "home": "DAL",
     "predWinner": "DAL",
-    "predGoalsAway": 2.6,
+    "predGoalsAway": 2.8,
     "predGoalsHome": 3.1,
-    "winPctAway": 43,
-    "winPctHome": 57,
+    "winPctAway": 45,
+    "winPctHome": 55,
     "confidence": "LOW CONFIDENCE",
     "confidenceCls": "conf-low",
     "modelVer": "v8.3",
@@ -25451,24 +25451,28 @@
       }
     ],
     "goalieAway": "Joonas Korpisalo",
-    "goalieHome": "Jake Oettinger",
+    "goalieHome": "Casey DeSmith",
     "goalieInfoAway": {
       "name": "Joonas Korpisalo",
       "source": "report",
-      "status": "Unconfirmed",
+      "status": "Likely",
       "savePct": 0.893
     },
     "goalieInfoHome": {
-      "name": "Jake Oettinger",
+      "name": "Casey DeSmith",
       "source": "report",
-      "status": "Unconfirmed",
-      "savePct": 0.904
+      "status": "Confirmed",
+      "savePct": 0.886
     },
     "actualGoalsAway": null,
     "actualGoalsHome": null,
     "actualWinner": null,
     "hit": null,
     "mae": null,
-    "saved": false
+    "saved": false,
+    "origPredWinner": "DAL",
+    "origWinPctAway": 43,
+    "origWinPctHome": 57,
+    "goalieUpdatedAt": "2026-12-31T21:18:13.046Z"
   }
 ]

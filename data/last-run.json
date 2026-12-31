@@ -436,9 +436,9 @@
       "away": "NYR",
       "home": "DAL",
       "pick": "DAL",
-      "winPctAway": 0.42544528059097053,
-      "winPctHome": 0.5745547194090295,
-      "lambdaAway": 2.6469077562831567,
+      "winPctAway": 0.4487111529142044,
+      "winPctHome": 0.5512888470857956,
+      "lambdaAway": 2.7879583385610074,
       "lambdaHome": 3.1079111293070296,
       "confidence": "LOW CONFIDENCE",
       "awayB2B": false,
@@ -477,17 +477,17 @@
         "priorWt": 0.1333333333333333,
         "gs": 13,
         "source": "report",
-        "status": "Unconfirmed"
+        "status": "Likely"
       },
       "homeGoalie": {
-        "id": 8479979,
-        "name": "Jake Oettinger",
-        "savePct": 0.90387,
-        "rawSavePct": 0.90387,
-        "priorWt": 0,
-        "gs": 29,
+        "id": 8479193,
+        "name": "Casey DeSmith",
+        "savePct": 0.88626,
+        "rawSavePct": 0.87272,
+        "priorWt": 0.4,
+        "gs": 9,
         "source": "report",
-        "status": "Unconfirmed"
+        "status": "Confirmed"
       }
     }
   ],
