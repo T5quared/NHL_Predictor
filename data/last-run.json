@@ -613,9 +613,9 @@
       "away": "NJD",
       "home": "LAK",
       "pick": "LAK",
-      "winPctAway": 0.43921372123443636,
-      "winPctHome": 0.5607862787655636,
-      "lambdaAway": 2.7285781903325628,
+      "winPctAway": 0.47365487612514445,
+      "winPctHome": 0.5263451238748555,
+      "lambdaAway": 2.940233493126265,
       "lambdaHome": 3.106274021407334,
       "confidence": "LOW CONFIDENCE",
       "awayB2B": true,
@@ -657,14 +657,14 @@
         "status": "Unconfirmed"
       },
       "homeGoalie": {
-        "id": 8476341,
-        "name": "Anton Forsberg",
-        "savePct": 0.91125,
-        "rawSavePct": 0.91125,
+        "id": 8475311,
+        "name": "Darcy Kuemper",
+        "savePct": 0.8879,
+        "rawSavePct": 0.8879,
         "priorWt": 0,
-        "gs": 16,
+        "gs": 21,
         "source": "report",
-        "status": "Unconfirmed"
+        "status": "Confirmed"
       }
     },
     {

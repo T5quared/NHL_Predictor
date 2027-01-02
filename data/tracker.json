@@ -26435,10 +26435,10 @@
     "away": "NJD",
     "home": "LAK",
     "predWinner": "LAK",
-    "predGoalsAway": 2.7,
+    "predGoalsAway": 2.9,
     "predGoalsHome": 3.1,
-    "winPctAway": 44,
-    "winPctHome": 56,
+    "winPctAway": 47,
+    "winPctHome": 53,
     "confidence": "LOW CONFIDENCE",
     "confidenceCls": "conf-low",
     "modelVer": "v8.3",
@@ -26469,7 +26469,7 @@
     ],
     "injSkippedHome": [],
     "goalieAway": "Jake Allen",
-    "goalieHome": "Anton Forsberg",
+    "goalieHome": "Darcy Kuemper",
     "goalieInfoAway": {
       "name": "Jake Allen",
       "source": "report",
@@ -26477,17 +26477,21 @@
       "savePct": 0.877
     },
     "goalieInfoHome": {
-      "name": "Anton Forsberg",
+      "name": "Darcy Kuemper",
       "source": "report",
-      "status": "Unconfirmed",
-      "savePct": 0.911
+      "status": "Confirmed",
+      "savePct": 0.888
     },
     "actualGoalsAway": null,
     "actualGoalsHome": null,
     "actualWinner": null,
     "hit": null,
     "mae": null,
-    "saved": false
+    "saved": false,
+    "origPredWinner": "LAK",
+    "origWinPctAway": 44,
+    "origWinPctHome": 56,
+    "goalieUpdatedAt": "2027-01-02T19:56:36.565Z"
   },
   {
     "gameId": 2026020666,
